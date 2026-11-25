@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:storage_blocks/paradoxium"
+  },
+  "material": "kubejs:paradoxium",
+  "needed": 1,
+  "value": 9
+}

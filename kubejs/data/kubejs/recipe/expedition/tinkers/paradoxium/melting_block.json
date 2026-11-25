@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/paradoxium"
+  },
+  "result": {
+    "amount": 810,
+    "tag": "c:molten_paradoxium"
+  },
+  "temperature": 1400,
+  "time": 216
+}

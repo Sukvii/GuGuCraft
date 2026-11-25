@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "tag": "c:nuggets/riftsteel"
+  },
+  "material": "kubejs:riftsteel",
+  "needed": 9,
+  "value": 1
+}

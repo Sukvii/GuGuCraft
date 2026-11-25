@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3db84a6dd4fa1261"
+	group: "5B35751FF01CB70D"
+	hide_quest_details_until_startable: false
+	icon: {
+		id: "guguaddons:expedition_gate"
+	}
+	id: "3DB84A6DD4FA1261"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "guguaddons:expedition_gate"
+			}
+			id: "4BE8E51992D28673"
+			shape: "gear"
+			size: 1.4d
+			tasks: [{
+				id: "3230BA32F044D7C0"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["4BE8E51992D28673"]
+			icon: {
+				id: "tconstruct:sword"
+			}
+			id: "2BD8425718F26192"
+			shape: "square"
+			tasks: [{
+				id: "35F1052956600AB6"
+				item: { count: 1, id: "tconstruct:sword" }
+				type: "item"
+			}]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["2BD8425718F26192"]
+			icon: {
+				id: "guguaddons:expedition_gate"
+			}
+			id: "4E064A28EE873D41"
+			rewards: [{
+				id: "3288C2F08A5D54A0"
+				item: { count: 3, id: "guguaddons:expedition_permit_1" }
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2C65539DB5114D28"
+				item: { count: 1, id: "guguaddons:expedition_gate" }
+				type: "item"
+			}]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["4E064A28EE873D41"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "2223A543CB0B44FF"
+			shape: "square"
+			tasks: [{
+				icon: {
+					id: "minecraft:compass"
+				}
+				id: "7CD5C96C09BE2E9B"
+				stat: "guguaddons:expedition_runs_entered"
+				type: "stat"
+				value: 1
+			}]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["2223A543CB0B44FF"]
+			icon: {
+				id: "guguaddons:extraction_point"
+			}
+			id: "7822DA63C3BEE7D0"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				icon: {
+					id: "guguaddons:extraction_point"
+				}
+				id: "74C5A36C87D0B269"
+				stat: "guguaddons:expedition_extractions"
+				type: "stat"
+				value: 1
+			}]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["7822DA63C3BEE7D0"]
+			icon: {
+				id: "guguaddons:permit_workbench"
+			}
+			id: "2374B96C0875D558"
+			optional: true
+			shape: "square"
+			tasks: [{
+				id: "558C47396748AE7E"
+				item: { count: 1, id: "guguaddons:permit_workbench" }
+				type: "item"
+			}]
+			x: 8d
+			y: -2d
+		}
+		{
+			dependencies: ["7822DA63C3BEE7D0"]
+			icon: {
+				id: "kubejs:institute_trophy"
+			}
+			id: "128CE3DBA24EE854"
+			shape: "square"
+			tasks: [{
+				icon: {
+					id: "kubejs:institute_trophy"
+				}
+				id: "17098A72AE7F88DB"
+				stat: "guguaddons:expedition_valuables_sold"
+				type: "stat"
+				value: 1
+			}]
+			x: 10d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7822DA63C3BEE7D0"]
+			icon: {
+				id: "kubejs:riftsteel_ingot"
+			}
+			id: "6E994AE7456FA6BE"
+			shape: "square"
+			tasks: [{
+				id: "6CACEEBE361F1E8B"
+				item: { count: 1, id: "kubejs:riftsteel_ingot" }
+				type: "item"
+			}]
+			x: 10d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6E994AE7456FA6BE"]
+			icon: {
+				id: "kubejs:expansion_matrix"
+			}
+			id: "5529228951A736A8"
+			shape: "square"
+			tasks: [{
+				id: "4832E48AC94BF065"
+				item: { count: 1, id: "kubejs:expansion_matrix" }
+				type: "item"
+			}]
+			x: 12d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7822DA63C3BEE7D0"]
+			icon: {
+				id: "guguaddons:expedition_permit_2"
+			}
+			id: "4D08D8E2D46D1BDD"
+			shape: "square"
+			tasks: [{
+				id: "74A471BCD7FCBE80"
+				item: { count: 1, id: "guguaddons:expedition_permit_2" }
+				type: "item"
+			}]
+			x: 12d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4D08D8E2D46D1BDD"]
+			icon: {
+				id: "guguaddons:expedition_permit_3"
+			}
+			id: "185044A41DFF0A22"
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "574B2A0D307FE031"
+				item: { count: 1, id: "guguaddons:expedition_permit_3" }
+				type: "item"
+			}]
+			x: 14d
+			y: -1.5d
+		}
+	]
+}

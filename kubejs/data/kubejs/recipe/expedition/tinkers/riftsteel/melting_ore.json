@@ -1,0 +1,13 @@
+{
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "item": "kubejs:riftsteel_ore"
+  },
+  "rate": "metal",
+  "result": {
+    "amount": 180,
+    "tag": "c:molten_riftsteel"
+  },
+  "temperature": 1250,
+  "time": 120
+}

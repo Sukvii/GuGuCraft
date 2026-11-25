@@ -1,0 +1,165 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:branch_coordinates_t3",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:vault_keycard",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:expansion_matrix",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:safecracker_module",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:vein_resonator",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:bounty_tracker",
+          "weight": 3
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:riftsteel_ingot",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:paradoxium_ingot",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:lab_notebook",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:brass_pocket_watch",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:sealed_sample_vial",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:legacy_data_drive",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:precision_gauge",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:gugu_commemorative_badge",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:institute_trophy",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:gugu_bird_figurine",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

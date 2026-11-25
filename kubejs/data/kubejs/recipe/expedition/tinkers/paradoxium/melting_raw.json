@@ -1,0 +1,13 @@
+{
+  "type": "tconstruct:ore_melting",
+  "ingredient": {
+    "item": "kubejs:raw_paradoxium"
+  },
+  "rate": "metal",
+  "result": {
+    "amount": 90,
+    "tag": "c:molten_paradoxium"
+  },
+  "temperature": 1400,
+  "time": 90
+}

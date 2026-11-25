@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:nuggets/riftsteel"
+  },
+  "result": {
+    "amount": 10,
+    "tag": "c:molten_riftsteel"
+  },
+  "temperature": 1250,
+  "time": 24
+}

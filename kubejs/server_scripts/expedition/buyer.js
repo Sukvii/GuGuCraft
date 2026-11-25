@@ -1,0 +1,70 @@
+// Expedition loot buyer (D4): an Easy NPC humanoid carrying the entity tag global.EXPEDITION.BUYER_TAG
+// (/tag <npc> add gugu_expedition_buyer) buys listed valuables for Numismatics coins.
+// Right-click with a listed item: sells the held stack. Sneak + right-click: sells every listed item in the inventory.
+// Unextracted expedition loot (it still carries guguaddons:expedition_loot) is refused.
+const EXPEDITION_BUYER = global.EXPEDITION
+const EXPEDITION_LOOT_MARK = Java.loadClass('com.gugucraft.guguaddons.registry.ModDataComponents').DUNGEON_LOOT.get()
+// Custom stat read by the expedition quest chapter ("first sale")
+const EXPEDITION_SOLD_STAT = Java.loadClass('net.minecraft.stats.Stats').CUSTOM
+    .get(Java.loadClass('com.gugucraft.guguaddons.registry.ModStats').DUNGEON_VALUABLES_SOLD.get())
+
+function expeditionPay(player, amount) {
+    let left = amount
+    for (const [coin, value] of EXPEDITION_BUYER.COIN_DENOMS) {
+        const count = Math.floor(left / value)
+        if (count > 0) {
+            player.give(Item.of(coin, count))
+            left -= count * value
+        }
+    }
+}
+
+function expeditionPrice(stack) {
+    if (stack == null || stack.isEmpty()) return 0
+    if (stack.has(EXPEDITION_LOOT_MARK)) return -1
+    const price = EXPEDITION_BUYER.BUY_PRICES[String(stack.id)]
+    return price ? price * stack.count : 0
+}
+
+ItemEvents.entityInteracted(event => {
+    const target = event.target
+    if (target == null || !target.getTags().contains(EXPEDITION_BUYER.BUYER_TAG)) return
+    const player = event.player
+    if (String(event.hand) != 'MAIN_HAND' || player.level.isClientSide()) return
+
+    let total = 0
+    let refused = false
+    if (player.isShiftKeyDown()) {
+        const inventory = player.inventory
+        for (let slot = 0; slot < inventory.getContainerSize(); slot++) {
+            const stack = inventory.getItem(slot)
+            const price = expeditionPrice(stack)
+            if (price < 0) refused = true
+            if (price > 0) {
+                total += price
+                inventory.setItem(slot, Item.empty)
+            }
+        }
+    } else {
+        const stack = player.mainHandItem
+        const price = expeditionPrice(stack)
+        if (price < 0) refused = true
+        if (price > 0) {
+            total += price
+            stack.setCount(0)
+        }
+    }
+    if (refused) {
+        player.tell(Text.translatable('message.kubejs.expedition_buyer.unextracted').red())
+    }
+    if (total > 0) {
+        expeditionPay(player, total)
+        player['awardStat(net.minecraft.stats.Stat)'](EXPEDITION_SOLD_STAT)
+        player.tell(Text.translatable('message.kubejs.expedition_buyer.sold', String(total)).gold())
+        player.level.playSound(null, player.blockPosition(), 'minecraft:entity.villager.yes', 'neutral', 1.0, 1.0)
+    } else if (!refused) {
+        player.tell(Text.translatable('message.kubejs.expedition_buyer.nothing').gray())
+    }
+    // cancel() throws immediately, so it comes last
+    event.cancel()
+})

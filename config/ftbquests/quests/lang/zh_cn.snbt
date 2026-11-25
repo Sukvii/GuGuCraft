@@ -1,6 +1,7 @@
 {
 	chapter.09933CE28D084DB1.title: "奥术工业"
 	chapter.22892B39A985EC54.title: "农贸市场"
+	chapter.3DB84A6DD4FA1261.title: "失联分部"
 	chapter.55595EF0B9EB9CF1.title: "幽匿声学"
 	chapter.58AD5AF80722331D.title: "欢迎来到GuGuCraft！"
 	chapter.725884AB89488808.title: "基础研究"
@@ -136,6 +137,13 @@
 	]
 	quest.128A83BF0B506781.quest_subtitle: "拯救你的鼠标"
 	quest.128A83BF0B506781.title: "另一种研究方式"
+	quest.128CE3DBA24EE854.quest_desc: [
+		"带出来的贵重品可以卖给&a收购商人&f换钱：手持贵重品对他右键卖掉一组，潜行右键卖掉背包里所有能卖的。"
+		""
+		"&7他只收已经带出来的东西。"
+	]
+	quest.128CE3DBA24EE854.quest_subtitle: "他认得这些东西"
+	quest.128CE3DBA24EE854.title: "变现"
 	quest.12ECA55559922DE4.quest_desc: ["再请一只幻翼来做客。它在罐子里也照样只上夜班。"]
 	quest.12ECA55559922DE4.quest_subtitle: "夜班同事"
 	quest.12ECA55559922DE4.title: "收容：幻翼"
@@ -188,6 +196,9 @@
 	quest.15F92C8B6180BBCD.quest_desc: ["将提交速度提升至 &a8 / tick"]
 	quest.15F92C8B6180BBCD.quest_subtitle: "Tier 2"
 	quest.15F92C8B6180BBCD.title: "输入速率升级 II"
+	quest.185044A41DFF0A22.quest_desc: ["核心区坐标数据盘只来自 2 级副本。去过核心区的人都说那里不对劲——但没人愿意细说。"]
+	quest.185044A41DFF0A22.quest_subtitle: "3 级凭证"
+	quest.185044A41DFF0A22.title: "核心区"
 	quest.18E11475BADF6250.quest_desc: ["发酵釜的第一份成果。和幽匿之盐、幽匿之硫是一家人，脾气介于两者之间。"]
 	quest.18E11475BADF6250.quest_subtitle: "酿出来的"
 	quest.18E11475BADF6250.title: "幽匿之硝"
@@ -243,6 +254,13 @@
 	quest.21486D4A2E6BF8A7.quest_desc: ["将提交速度提升至 &a16 / tick"]
 	quest.21486D4A2E6BF8A7.quest_subtitle: "Tier 3"
 	quest.21486D4A2E6BF8A7.title: "输入速率升级 III"
+	quest.2223A543CB0B44FF.quest_desc: [
+		"欢迎来到失联分部。左上角是剩余时间和撤离点的方向。"
+		""
+		"越往外圈越危险，东西也越好。箱子打开后要等一会儿才看得清里面有什么，越值钱的东西越慢。"
+	]
+	quest.2223A543CB0B44FF.quest_subtitle: "进去了"
+	quest.2223A543CB0B44FF.title: "第一次出外勤"
 	quest.226D1B22A27EDBAD.quest_desc: [
 		"德格米每轮要一整罐魔源，财务部的电费单已经撑不住了。工程部给魔源转化器设计了一块扩容组件：装上去，一次处理四倍的液态魔源。"
 		""
@@ -252,6 +270,13 @@
 	]
 	quest.226D1B22A27EDBAD.quest_subtitle: "部门电费（二期）"
 	quest.226D1B22A27EDBAD.title: "魔源转化器强化"
+	quest.2374B96C0875D558.quest_desc: [
+		"在凭证上加点料：好词条要芯片、占容量；坏词条不要材料，还能换出容量。"
+		""
+		"&7鉴定芯片、信标芯片、计时芯片可以在产线上做；更强的芯片只能从保险箱里带出来。"
+	]
+	quest.2374B96C0875D558.quest_subtitle: "风险自选"
+	quest.2374B96C0875D558.title: "凭证工作台"
 	quest.247990E6EDCB18F4.quest_desc: ["深渊催化釜交出的第一份订单。它没有变成一摊淤渣——恭喜，你听懂了它在喊什么。"]
 	quest.247990E6EDCB18F4.quest_subtitle: "第一份订单"
 	quest.247990E6EDCB18F4.title: "灵魂水晶"
@@ -304,6 +329,13 @@
 	]
 	quest.2B99EF870C236588.quest_subtitle: "它醒了"
 	quest.2B99EF870C236588.title: "活化幽匿催发体"
+	quest.2BD8425718F26192.quest_desc: [
+		"分部里只认匠魂造的家伙。去匠魂的工坊打一把剑——锋利一点，你会用到的。"
+		""
+		"&7其他匠魂武器当然也行，这里只是先从剑开始。"
+	]
+	quest.2BD8425718F26192.quest_subtitle: "匠魂的时代"
+	quest.2BD8425718F26192.title: "趁手的家伙"
 	quest.2DB4B26CBBA3605F.quest_desc: [
 		"勘探部花了大半年，终于在地下找到了天然的&b秘银溶剂脉&f。只要把乙醇灌进钻井，就能把它抽上来，秘银混合物总算不用再往搅拌机里扔了。"
 		""
@@ -455,6 +487,18 @@
 	]
 	quest.49FF3C14FEECCAE6.quest_subtitle: "安保外包"
 	quest.49FF3C14FEECCAE6.title: "战斗法术"
+	quest.4BE8E51992D28673.quest_desc: [
+		"研究所第七分部失联了。上一个进去的人带回了一箱比本部仓库还好的东西——还有一张很长的医药费单。"
+		""
+		"外勤守则："
+		"&a进门只带匠魂&f：武器、工具、护甲都得是匠魂造的。鞘翅、喷气背包、不死图腾请留在家里。背包最多带一个，别装堆叠升级。"
+		"&a死了只丢这一局捡的东西&f：带进去的装备重生后还给你；捡到的东西留在尸体上，队友可以替你带出来。"
+		"&a找到撤离点才算回来&f：站上去读条 10 秒。时间到了还没出来，就算阵亡。"
+		""
+		"&c分部里不能合成、不能挖墙、只能放火把。这不是我们定的规矩，是分部的。"
+	]
+	quest.4BE8E51992D28673.quest_subtitle: "我们又丢了一个分部"
+	quest.4BE8E51992D28673.title: "外勤探险部"
 	quest.4C43CCE55964AED1.quest_desc: [
 		"往探知仪式里多丢一份操纵之精华，透视的时间能从 5 分钟拉长到 15 分钟。"
 		""
@@ -462,6 +506,13 @@
 	]
 	quest.4C43CCE55964AED1.quest_subtitle: "加时赛"
 	quest.4C43CCE55964AED1.title: "操纵之精华"
+	quest.4D08D8E2D46D1BDD.quest_desc: [
+		"从 1 级副本带出&a分部坐标数据盘&f，就能在产线上做出 2 级凭证。"
+		""
+		"敌人更硬，东西更值钱，还能挖到悖论金。"
+	]
+	quest.4D08D8E2D46D1BDD.quest_subtitle: "2 级凭证"
+	quest.4D08D8E2D46D1BDD.title: "更深处"
 	quest.4DC3F9B9DBE61B72.quest_desc: [
 		"催化釜的新用法：把奥术工业部的魔源醪液直接送进去，跳过分馏和真空处理，萃取出比老路线多将近一半的液态魔源。代价是乙醇没了——秘银线还等着用它。留多少醪液走老路，你自己算。"
 		""
@@ -473,6 +524,13 @@
 	quest.4DC3F9B9DBE61B72.title: "深渊萃取"
 	quest.4E02622DDA832F7F.quest_desc: ["如果你是被其他朋友介绍进服的，别忘了加入我们的&a官方QQ群：613726820"]
 	quest.4E02622DDA832F7F.title: "交流群指南"
+	quest.4E064A28EE873D41.quest_desc: [
+		"副本入口复刻了研究所当年的接驳站。把它放在主世界，手持&a入场凭证&f对它右键，5 秒后站在附近的队友会和你一起进去。"
+		""
+		"&e外勤部先垫付三张 1 级凭证。以后请自己在机械动力产线上做——配方在 EMI 里。"
+	]
+	quest.4E064A28EE873D41.quest_subtitle: "仿制的旧入口"
+	quest.4E064A28EE873D41.title: "接驳站"
 	quest.4F377A7938A923EC.quest_desc: [
 		"七种精华里，只有火之精华一直在仓库吃灰。材料部发现，它的火能把幽匿块直接 “煅” 成幽匿之盐，而且是一锅一锅地煅，不用再排队等煅烧炉。"
 		""
@@ -544,6 +602,9 @@
 	]
 	quest.54EAE16EABEE8F0F.quest_subtitle: "逐步解锁"
 	quest.54EAE16EABEE8F0F.title: "研究练习1"
+	quest.5529228951A736A8.quest_desc: ["扩展矩阵只能从保险箱、宝库和首领那里拿到。在匠魂的工匠台上用它，给工具多开一个强化槽，最多两次。"]
+	quest.5529228951A736A8.quest_subtitle: "强化不够用了"
+	quest.5529228951A736A8.title: "再开一个槽"
 	quest.55ACC7FD61FCE3F2.quest_desc: ["第一颗共鸣核心。把它放在桌上，桌子也跟着轻轻地跳。"]
 	quest.55ACC7FD61FCE3F2.quest_subtitle: "它在跳"
 	quest.55ACC7FD61FCE3F2.title: "共鸣核心"
@@ -788,6 +849,13 @@
 	]
 	quest.6E8CFF8B28880B50.quest_subtitle: "隔墙有眼"
 	quest.6E8CFF8B28880B50.title: "探知"
+	quest.6E994AE7456FA6BE.quest_desc: [
+		"分部里的矿石只能用匠魂工具挖。原矿带回主世界，用机械动力粉碎、洗涤，或者直接丢进冶炼炉。"
+		""
+		"裂隙钢做出来的匠魂部件，比远古那堆老古董还离谱。"
+	]
+	quest.6E994AE7456FA6BE.quest_subtitle: "只此一家"
+	quest.6E994AE7456FA6BE.title: "副本货"
 	quest.6FDBC03781D6DC78.quest_desc: ["回响树的木头。树苗只认幽冥的土，木头却可以在哪儿都长——前提是你带够了土。"]
 	quest.6FDBC03781D6DC78.quest_subtitle: "幽冥的糖分"
 	quest.6FDBC03781D6DC78.title: "回响原木"
@@ -831,6 +899,13 @@
 	]
 	quest.76FDE6739638FE0F.quest_subtitle: "本章终点"
 	quest.76FDE6739638FE0F.title: "深渊之心"
+	quest.7822DA63C3BEE7D0.quest_desc: [
+		"没在时限内撤离的人，我们一般只找回一具尸体。恭喜你不是。"
+		""
+		"撤离成功后，身上那些「未带出」的东西才真正归你。"
+	]
+	quest.7822DA63C3BEE7D0.quest_subtitle: "这次是你"
+	quest.7822DA63C3BEE7D0.title: "活着回来"
 	quest.796CDED810364F15.quest_desc: ["德格米的第一批战利品。它们还都是原料，别急着用。"]
 	quest.796CDED810364F15.quest_subtitle: "第一批战利品"
 	quest.796CDED810364F15.title: "幽匿催发体"

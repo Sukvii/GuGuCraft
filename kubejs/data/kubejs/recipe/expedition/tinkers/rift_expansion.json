@@ -1,0 +1,17 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "kubejs:expansion_matrix"
+    }
+  ],
+  "level": {
+    "min": 1,
+    "max": 2
+  },
+  "result": "kubejs:rift_expansion",
+  "tools": {
+    "tag": "tconstruct:modifiable"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:ingots/riftsteel"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "c:molten_riftsteel"
+  },
+  "temperature": 1250,
+  "time": 72
+}

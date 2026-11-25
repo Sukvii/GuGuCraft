@@ -1525,6 +1525,10 @@ file = "config/ftbquests/quests/chapters/09933ce28d084db1.snbt"
 hash = "c698c4f0dae87250225083f607d87d5910b72e49066cdaaca3fb161fc7a8c84a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/3db84a6dd4fa1261.snbt"
+hash = "f49e1a4e820bff16289e6fb48a7c46b76f1a2232fe2df4cabab110997bb8bd9a"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/55595ef0b9eb9cf1.snbt"
 hash = "b326773e01bcc92cd1285caebb5bb1850ce0be297ad5bcbc76f32f50eba01371"
 
@@ -1558,7 +1562,7 @@ hash = "1d6faa9e1a76d13f3ab8558a3640158b1f0a54f624a4e37ddc3ef41ed4191058"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "9698c0586e24750e785857da256f022027d5d95f5abd5575d4a2421ed2671491"
+hash = "8314d662b9f9e7c51aff12abb74ea292e6e64e9dada0737b4a919a7fc15bb1e4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/49185b525cf28733.snbt"
@@ -5134,11 +5138,11 @@ hash = "c035dc0d63411415222c29630a4ef8f94f64b62af28b51cfd5953f44404911b3"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "1b3a6ca5e4974cb78b6d8898190b1460090c75580aea7a52fa7272960624d98f"
+hash = "3e734754740ae0497eb912d67ea592e704c2a6c4f9ed760f8cd4a3d6fbe184e6"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/zh_cn.json"
-hash = "e1b43f8d29390f4cb8bb7d234db4744ccdba1f60ec5ba6ea1f49bada6eb8aeca"
+hash = "7d395a9ee7a470133803ae99e6c8f49215c433eaefbb5da28890294fa5402a60"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/alchemical_frame.json"
@@ -5175,6 +5179,10 @@ hash = "c58da8f6084917eeb0f855fc74db1aa8d219be7942c9149d3bcdb67a449d0c61"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/archwood_sap_bucket.json"
 hash = "e034d233bf1cf68aef03e32175286981ab52d8dbe6049d56c233a4c8e1973472"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/brass_pocket_watch.json"
+hash = "92910ce04dd047d356baff2fa1eead6fc45bac6412fc9e0e0194d6ee011b85df"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/counter.json"
@@ -5219,6 +5227,14 @@ hash = "ed8db974b25f339960b343462ed468e1dd4e1dd148a98080a5a08a154bd43d4a"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/incomplete_dormant_arcane_core.json"
 hash = "295961d975a561adb8cf6abcd533d61439f6787154b91809d7503e20a9823741"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/incomplete_expedition_chip.json"
+hash = "17954c3b3b2dca3535c4d273aba891fd3aa02e2a83f3e87f3424e26bdc58f0a4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/incomplete_expedition_permit.json"
+hash = "5d27d7a3bd9a0808132c4b133c169cce9883231ec4ad8c68e76468d8d173f68f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/incomplete_mob_jar.json"
@@ -5279,6 +5295,14 @@ hash = "e06e90641f5dd75793429d2b86d64fde6d0eee7c7b8c118f036a593a566752b8"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/otherside_slurry_bucket.json"
 hash = "f0b31f493cedf5d64d2c9855ee8e3d212f6b1aeabd008a464c1e12939b67ba19"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/precision_gauge.json"
+hash = "baa4b4f7ef19b54e1a2ce7de8812cb07341c250363ec24eaa6fbb74481a2a876"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/sealed_sample_vial.json"
+hash = "4bf7da2e0296ac90c931e1a7e78144bb8a3c5152e621faa99585d7abebdb0fe6"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/source_mash_bucket.json"
@@ -5349,12 +5373,44 @@ file = "kubejs/assets/kubejs/textures/block/mythril_ore.png"
 hash = "aab685df2c8563ef4207efd1f2e0d39d5d039b502c7da09640c0b5836aeb1c03"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/paradoxium_block.png"
+hash = "d83371b2d8a4a50c73fe2a845577a8da90fb1235c2ee70e775e9a14be7dedd0b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/paradoxium_block.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/paradoxium_ore.png"
+hash = "10b7ddd418d4f0daf4af09dbdd073294ffa4f3c0af4c40d85bd5f311be5db351"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/paradoxium_ore.png.mcmeta"
+hash = "1e76adc71b9ae1317929fe8fc7c097ba444ca463bb70f2d6d1046a7206329db8"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/resonant_casing.png"
 hash = "c5e9a16a0a44a40c5d0e2e22934b9498404204fae4ab8c9b1b937cb8e94fb147"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/resonant_casing_connected.png"
 hash = "11c8cb8e7881d8f9bf5462a1e4bfc5dcb9d5056e92aac119ac5c73191efb03ff"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/riftsteel_block.png"
+hash = "19fa1809433e5b14332ff92f9270172dd5f10969a33f00950962cab14fe3c0b4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/riftsteel_block.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/riftsteel_ore.png"
+hash = "753d5f96f3a5adc7747d2967747cbad66414ca413c96ffd618608cbc414c6f14"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/riftsteel_ore.png.mcmeta"
+hash = "1e76adc71b9ae1317929fe8fc7c097ba444ca463bb70f2d6d1046a7206329db8"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/sculk_spreader.png"
@@ -5541,6 +5597,10 @@ file = "kubejs/assets/kubejs/textures/item/alchemy_seal.png"
 hash = "d14400b100c0b439bf8e3822b7ff6556493873df0cf98f178248ad952cddc0f9"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/appraisal_chip.png"
+hash = "6a3c3c49ddfba94ad7006ae98282346093881dfa2991eafdaaadcf70426d9fde"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/arcane_ingot.png"
 hash = "cd152db05348604b91a56e9c42cb3b4faba244bc34b87c2e326676f382d78ffa"
 
@@ -5561,12 +5621,36 @@ file = "kubejs/assets/kubejs/textures/item/archwood_sap_bucket.png"
 hash = "9b7155faf53ad46b0b6bf639b217d58cf984e5063d16226f482c2af7130d7812"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/beacon_chip.png"
+hash = "3a37a5a9b2d8cfcf978ea7c0470bb57ffd77e06071d8b7e1204d2bcd83400aeb"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/blank_seal.png"
 hash = "47f2b8092eb7e0c37fca20067c5263e8a0d7ef75e36a0a0d8c9c2b100a208159"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/bounty_tracker.png"
+hash = "917f7537b794450f834ea1c5ef8869cb8b2da2e97acd67b039e4a36ba98a91fc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/bounty_tracker.png.mcmeta"
+hash = "b88e0256c91f5736f562c77d4f905e65bc5b34f6b4a987e587921bf845cf8431"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/branch_coordinates_t2.png"
+hash = "af2f3c81e7b283d1724253d3ea67a25fe2f3217a83279541da25bc9596fb7212"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/branch_coordinates_t3.png"
+hash = "422f2a6d138319c23cdd3d38e538fe09f72773322f887e8aa159dbd6c284f9ed"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/carapace_fragments.png"
 hash = "f5806d4d6de825595a6551758605d10c0f39e86bc563a281cc8f252240ef5449"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/chrono_chip.png"
+hash = "0f702df11769e9c9fd726af23b3215486dc2f25f14f3f51627bfcde2dec744a5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/crushed_mythril_ore.png"
@@ -5575,6 +5659,18 @@ hash = "4bfe79bd2b686a700bbac077dd9d0650044457c89b92a9733c5abf23aeaef361"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/crushed_raw_netherite.png"
 hash = "a6403db8ecfb5a22d21984dfc24d1e251be55adbcaa08449600fa841461c3787"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/crushed_raw_paradoxium.png"
+hash = "71c851eabf7c7416d461600cc6dc2ffe2d009051f36c10f730c4bd8b370348f1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/crushed_raw_paradoxium.png.mcmeta"
+hash = "449c709b976a3b76f6eefeb2e095f490c7c86b0ef843c0ff32d882add6ea510c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/crushed_raw_riftsteel.png"
+hash = "21026485a4d2afa54ae50e049498f217704b430bc179e75cd4df49997d573484"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/dilute_liquid_source_bucket.png"
@@ -5601,8 +5697,28 @@ file = "kubejs/assets/kubejs/textures/item/echo_spirit_bucket.png"
 hash = "68aaa2c8f7f34a53d43e02ef53b59fb5794db55fc8c094cf0872267e17cb2f2c"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/expansion_matrix.png"
+hash = "da1a82c2b2b741ec91eeba3fe783883bcfa89e6668dbe013c785d151418b2e84"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/expansion_matrix.png.mcmeta"
+hash = "86b1ecc0f571f31c4aebded84e16f69dc0a8f38c2cafa051e986ad22298ba751"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/extraction_keycard.png"
+hash = "33a9415ddfdfccd5a623c6dc9b607d64f87a3605d976669366f3755a3dd8e07e"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/gleam_lubricant_bucket.png"
 hash = "bcf7fddef40b32a89790140c4d54b197c680e8207e30e897c727f9ac4a55f10c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gugu_bird_figurine.png"
+hash = "2d97df628f9acdbdd5b2669aecb4685edfc08afd63f35de5e9d2190338bbe636"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gugu_commemorative_badge.png"
+hash = "25fd843df67b3c1e45aa2e9e956b5474f014e4f32816ab82b2beb4102e55cf35"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/hallowed_gold_ingot.png"
@@ -5657,8 +5773,20 @@ file = "kubejs/assets/kubejs/textures/item/inscribed_draft.png"
 hash = "f5507bf8ecd4851ff72bd0a279f78052fbaa730b86384a603c53c2e57f7da982"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/institute_trophy.png"
+hash = "cddfba82004489d95736dc4ccf8608e97623dc10be9eabd74ac36a7ae507718e"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/kinetic_mechanism.png"
 hash = "b167da87f49b1e9cb9876016ecaa7aa19f11937d5039c2ff34d63be63b41844b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/lab_notebook.png"
+hash = "5a38f7ace61b4664ea0e491fb256aeca6afdcd746fe8fb7285eea31a4d1ad28e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/legacy_data_drive.png"
+hash = "3ad950cd0de0e8516e5ea7ac171434c4ba87627ef15ad920a2ed8cd6c370cf05"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/liquid_mana_bucket.png"
@@ -5685,8 +5813,40 @@ file = "kubejs/assets/kubejs/textures/item/otherside_slurry_bucket.png"
 hash = "163fe4a140198ceb501950a5c27c6770db107d642cb7d8ee138f4057cfff0981"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/paradoxium_ingot.png"
+hash = "ef6144cb2122ed054df0e2cfee31698fbba662f112c3d04cd0ca72ddf527079f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/paradoxium_ingot.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/paradoxium_nugget.png"
+hash = "fd29644bf04fa6fee1fa7b7a32cebb919e62ba99ec771879de64bba39ddf733a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/paradoxium_nugget.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/raw_mythril.png"
 hash = "db87170e086d6daec56ac12ae2f2958ab02d63a67d71a698462409f9687badc1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/raw_paradoxium.png"
+hash = "0c3afb03292da2656e10e89813859a30f0f3ec1d7201b6f55b8fa14a38472114"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/raw_paradoxium.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/raw_riftsteel.png"
+hash = "6c06cdf18da7dc8299f95612ba7d17ca4d95d082a4d7e3bbd894db489321f5db"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/raw_riftsteel.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/resonance_core.png"
@@ -5719,6 +5879,30 @@ hash = "0c55761bdb3e0334c973e82a7b90da65eaace51d5b28ca3cb1271a722ef08b29"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/resonarium_ingot.png"
 hash = "387d4f510c1f5bc56300d0797d421bcaaf6913ddc4144e3f9bca7610740f5a78"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/riftsteel_ingot.png"
+hash = "4302b35b6a033bc35209302604d95af7c449152fad893cdcced598b7bfb96597"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/riftsteel_ingot.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/riftsteel_nugget.png"
+hash = "8c0f3a9008ca47512da9f0cb65eb6d8a32613b8314fce7a2883f40454dcdebc7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/riftsteel_nugget.png.mcmeta"
+hash = "2456485fca289f9c66cac4f0ac2d2c25bf96609c78b13db5f1a513256e0e1d48"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/safecracker_module.png"
+hash = "74b104a9b9e09481c01214bfd286033cac150344de34abce1722366e27d5fdc3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/safecracker_module.png.mcmeta"
+hash = "4e4a3787871fa2c775dd53c10c069e754be6ccfd159af3c64bae33d993c4b3b0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/salted_blank_seal.png"
@@ -5805,8 +5989,28 @@ file = "kubejs/assets/kubejs/textures/item/uncharged_source_seal.png"
 hash = "e36a911821abcb53e1d900cede5239adc1ae746dcf5746a1c0045f1bf68bcd3e"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/vault_keycard.png"
+hash = "d0dafb9f5867db2df5aca178ef6c85778e11f2ee45a37e86151cf83079c97c49"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/vein_resonator.png"
+hash = "41fd6278fef2aa5a1bc11696d30106def6ae4fa734977a638cb365a9c2780a5f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/vein_resonator.png.mcmeta"
+hash = "dc62723ba42ab654421051d5d946da495f055df21a3726ed7f6735490d136259"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/warden_seal.png"
 hash = "53f106dfbc9a5c69a33747e93533878e4da9bfe18a74b0bd45ca96adf0d6b0db"
+
+[[files]]
+file = "kubejs/assets/kubejs/tinkering/materials/paradoxium.json"
+hash = "b0ecd046181739a261ad78b787139809dfce1fc8d1357c9dc2a3e7c2fcf40b5b"
+
+[[files]]
+file = "kubejs/assets/kubejs/tinkering/materials/riftsteel.json"
+hash = "88a1f971e047d3e331a58368c0412db61a347ed01cb870f0e9471cefef417e73"
 
 [[files]]
 file = "kubejs/assets/legendarytooltips/textures/gui/tooltip_borders.png"
@@ -9301,6 +9505,130 @@ file = "kubejs/data/farmersdelight/loot_table/blocks/wild_rice.json"
 hash = "bb7279f150a5e0dccf91708b6f9a24fe3f062bee4b15fef01078903a314a7a49"
 
 [[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/elite_hunt.json"
+hash = "db68d20099bdabb1138a94524e973aecab2a4628b60d8fb827ef5c7b1e3579ba"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/extended_time.json"
+hash = "502b7bebff8cbca45646404e6aa26e1f20eac45b92c8718beed1d084213b705b"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/extra_extraction.json"
+hash = "524389d533eb140dbf86556064e9b78cfa677130caf00f2f5b94ac5cb790748a"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/more_safes.json"
+hash = "880b6e5f9dbe6c70a34751c38824add56981eed6c393a29d9f6581424a82c8c8"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/more_valuables.json"
+hash = "606e1631f7b40641da5c1fceb26f04c6f0824a31a622431aa3adb074efbdbb68"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/rich_veins.json"
+hash = "090ca350e0874c44d728a55624f928ed897c204232efdd79dde0f7a447a8fef9"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_theme/research_branch.json"
+hash = "b4a6a823bda82d7b4c57640feacc7d803e1121c2615998b3cb1f5d2d5176e3a1"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_1.json"
+hash = "6ed258072df087f675fbf7454367366634a436639123fc99e1408278da43cdf6"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_2.json"
+hash = "e63101b2c1e63e6c92a6237ef3d8f83284647f9cd4ff14add62018f67fbd8888"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_3.json"
+hash = "e63101b2c1e63e6c92a6237ef3d8f83284647f9cd4ff14add62018f67fbd8888"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_1.json"
+hash = "ff61cd683b9a8a23e8e304cafcddda5b0ff741a758ca91c46516184f3dc7dcd0"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_2.json"
+hash = "82805fac2517da997f91ecb1ae57cbf114ffd274378185d52b47473c928e5ad7"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_3.json"
+hash = "07c48c552b06d6fbe172cc7620dc46dfb00b67b0b48d7cfb08c20e75169d0a73"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_1.json"
+hash = "6a8c0b06f17e3df3212cebcd307515b3160aacf5d3752b1d8acc7fdfd8cfaa68"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_2.json"
+hash = "447a5c3a5fe05dbfdfc77d92f08024acdbf6813558ba5513acd247fd491760a6"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_3.json"
+hash = "473356c983cb3f285d260901c6d40406b337fe655be381c52bc4aebf38682ec8"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/supply/tier_1.json"
+hash = "805abebfcf3b02c3c0816305ac57ea14a8e314b7813d228373b7f8df91b11ec2"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/supply/tier_2.json"
+hash = "611553b7c7d18af7a88881d01001781246c0345268c3f5fd2e38d10a63765900"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/supply/tier_3.json"
+hash = "b236aace5c01f93dab72e77dc5dffb8756f7eecc3007250da4dd49a156fd3d09"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/tier_1.json"
+hash = "2d5389682f08f7b956d65f51cfa3536611ca8de422cbf22b4098c4fefdf4a9d7"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/tier_2.json"
+hash = "82066ba4e9ad1f53ebe2cd79116889a8665b65f8ee68ff1cf3884eba7542897a"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/tier_3.json"
+hash = "8dd2feaea8dd0f3e7c04a4aadf7af48c5ead9d6aec1916b6fbeb55b85ca3e54f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/elite/tier_1.json"
+hash = "e145b30e1c88bacbedfce67eeeee7b2ff8ccd27c8c5c72b09987bb3999c7efd4"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/elite/tier_2.json"
+hash = "e145b30e1c88bacbedfce67eeeee7b2ff8ccd27c8c5c72b09987bb3999c7efd4"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/elite/tier_3.json"
+hash = "e145b30e1c88bacbedfce67eeeee7b2ff8ccd27c8c5c72b09987bb3999c7efd4"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/spawner_reward/tier_1.json"
+hash = "4a75625521ec8581b3aef33bf9d8fbec613a37ada08ce293c46b87272abeee0f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/spawner_reward/tier_2.json"
+hash = "4a75625521ec8581b3aef33bf9d8fbec613a37ada08ce293c46b87272abeee0f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/spawner_reward/tier_3.json"
+hash = "4a75625521ec8581b3aef33bf9d8fbec613a37ada08ce293c46b87272abeee0f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/vault/tier_1.json"
+hash = "a1aba19951c2ddae13bcb6eb7fb893265fd885a8eaada932e5f8834c448e492a"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/vault/tier_2.json"
+hash = "f467bee86c595aa64bce0bb6f415ae7f7fe85582fffccb1f5ea025a7aaed931a"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/vault/tier_3.json"
+hash = "f467bee86c595aa64bce0bb6f415ae7f7fe85582fffccb1f5ea025a7aaed931a"
+
+[[files]]
 file = "kubejs/data/kaleidoscope_cookery/loot_table/straw_hat_seed_drop.json"
 hash = "3adbea00d403ef87c1a0947cd7454c602bd66c982f7927f0f341b4746bac8670"
 
@@ -9313,8 +9641,152 @@ file = "kubejs/data/kubejs/predicate/in_ancient_city.json"
 hash = "495c36b9bae2d2d417c84a619d1a727c9e091f32d2be3fae944bb7fc5689fdbc"
 
 [[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/casting_block.json"
+hash = "3edae443f5cf9c8017ae95fc577d6374ec06350fb7986d544889d14406cdd772"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/casting_ingot.json"
+hash = "9a5f0b2db79b93b4472addcd68f6ca2e246cd4ca074b8aaa96fcf1b8cd2c3d92"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/casting_ingot_sand.json"
+hash = "f2458d44b4119328b2daadfed3933f1c3f62598b9370cfc4a754f8f78c105da5"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/casting_nugget.json"
+hash = "51d912ea5f2f980f4cb364d84df4c6f15cf44e743f277e5c28c775dd8bc1b5eb"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/material_block.json"
+hash = "3c6fb002f3f3424c4ac7647a62ea4c6c71c619a52a57105381f67b75666b66b9"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/material_casting.json"
+hash = "5d95da4a8dbc0fe568db6ae6d1c87c8e02c603e11da5e54ee622c88245689dd2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/material_ingot.json"
+hash = "e2a671af7053dddd67d8c3fa8d544cbb0276f2e6c1f72cf2814a18f9265ca6db"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/material_nugget.json"
+hash = "63c38a6356c241fdd605820c548ada05f31560799405a481afc0673999403d25"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/melting_block.json"
+hash = "fb88d0abda5a735bcfdc3078063c929751e8eaab945de1be3a659d8594cc79b3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/melting_crushed.json"
+hash = "25a21b85cc99aa2db5f0272f1d91aeb8eebf81c37ead494fb29b60f34797e287"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/melting_ingot.json"
+hash = "6f62daa1e317b55125a977e638a2f50bad60d7c29364097f9fa753b3f0879a31"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/melting_nugget.json"
+hash = "e6e40b2fb94cc614db41d610d086c4ed5413e36701add9f73c3e88275d61b9cf"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/melting_ore.json"
+hash = "30eefd4d542d709be1c3887f1da5f705c2813b7e359f66d03d92947f88683345"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/melting_raw.json"
+hash = "fcc2aca5fbddf315e30d261ffc2fea5c32f281fde5ba262ebdd01004f8795e8c"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/rift_expansion.json"
+hash = "c3dc6596de760926cddc663a1eed5c96ad6cda87d35276c5040406aa817c4c08"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/casting_block.json"
+hash = "e54cba22e4e3e9efdaeeb7fc6d14c9b37ef365f9b49807c49b7d2ccddfe1f2de"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/casting_ingot.json"
+hash = "a560e19bbfcf68fd07a4d9e066463a0acf0c41861f0263b77984ff3add77e74a"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/casting_ingot_sand.json"
+hash = "5d6e4fcf400a48c574c5a90581e931df6bb52b43305c9acc1bd0d9d95fb8fad3"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/casting_nugget.json"
+hash = "54502d501a33915673f38a81ec41dd70f2bfa6e11facb3421ff4b0695a39bfa2"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/material_block.json"
+hash = "ba94aee3c25f9ee8cedd6c170141b4ff245bff4c18ca0387299d5bc9b4f1ae81"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/material_casting.json"
+hash = "1b935931afc03983051e0a4271181621d319b0522543837be3324bf47c4b0d9f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/material_ingot.json"
+hash = "bf154316c8c7334e3cf0e49d96cde43f1b5b794f6d1916a4d53edd4e456bbb32"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/material_nugget.json"
+hash = "9d7d19f9be035e75907ad97cd0d49ed72dae1609b163bd5328bdea22cdd2bb37"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/melting_block.json"
+hash = "62bdd557141d75bf6bb720ee8fe4fa34074577b20a4e93c4c4e27d7a49b6520d"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/melting_crushed.json"
+hash = "d76235e48be69ae490040c5d74df4f8ee6037faf86987aee2a0a153de5242704"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/melting_ingot.json"
+hash = "3ea7e45876bf163c78252f9823b207f705f6a3a80cb2c5b0872f438b76c3a9ed"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/melting_nugget.json"
+hash = "af89bc630a601783b9d3e2e97dd59ba08b1475ae88fc65023b793d87e2a72748"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/melting_ore.json"
+hash = "8094977d79c38e260bdf16443a2f8ca97e16deca0173031a2296476df6ee9a1f"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/riftsteel/melting_raw.json"
+hash = "15b3fd3a8ca31aa9dfb455e84a14992f58d429f622da8f877221802bd16ffd57"
+
+[[files]]
 file = "kubejs/data/kubejs/tags/worldgen/biome/no_ars_nouveau_natural_generation.json"
 hash = "0c615d27d6e7932dab70603593b0d4b2098f06e605c17c7e8549a677ec84ef94"
+
+[[files]]
+file = "kubejs/data/kubejs/tinkering/materials/definition/paradoxium.json"
+hash = "045666bd8972e1641d745be031db28c96888e874dcfb8c6dc25c5c8977ad671e"
+
+[[files]]
+file = "kubejs/data/kubejs/tinkering/materials/definition/riftsteel.json"
+hash = "d4e0abc6e15646c7092671fdeb9355f90d10690b76fb79d2f086c8c07e4ae7af"
+
+[[files]]
+file = "kubejs/data/kubejs/tinkering/materials/stats/paradoxium.json"
+hash = "260cc16beddcca30fa0ff5f4015d65f14b25ab0454b2b280191d5a65b77618f8"
+
+[[files]]
+file = "kubejs/data/kubejs/tinkering/materials/stats/riftsteel.json"
+hash = "dc621871226f4dd3168ca415c4f0d05841561a5fb86c8214ee708f442360ce44"
+
+[[files]]
+file = "kubejs/data/kubejs/tinkering/materials/traits/paradoxium.json"
+hash = "72c5367d4f27cae14f2cded874f1df32ea95544f6182efb380e24e87b61dab04"
+
+[[files]]
+file = "kubejs/data/kubejs/tinkering/materials/traits/riftsteel.json"
+hash = "32fb786468b240172625cd6d48ee6c41ad55f4f3bfcda1a8f3ff66c88fc5c75c"
+
+[[files]]
+file = "kubejs/data/kubejs/tinkering/modifiers/rift_expansion.json"
+hash = "73d15563f3d68adca6065363a1a139cecfa228e34a40b9f3eb2c790b6561f14d"
 
 [[files]]
 file = "kubejs/data/theurgy/neoforge/biome_modifier/add_sal_ammoniac_ore.json"
@@ -9371,6 +9843,14 @@ hash = "52d45c6f312bb780b25912ed517a0581eea8671193e9fc6c8ed8bd67ce1f61cd"
 [[files]]
 file = "kubejs/server_scripts/ee_integration/20_legacy_item_compat.js"
 hash = "05583b5b15b2d4d068ec2310660cd2a84cfd250517734b409eb3f7bf1d9c0897"
+
+[[files]]
+file = "kubejs/server_scripts/expedition/buyer.js"
+hash = "e877b91876b91765b78e88e91ccab97efc0b552878c20bdd83a55df70730cc79"
+
+[[files]]
+file = "kubejs/server_scripts/expedition/recipes.js"
+hash = "3a05c0467f6d8389dff94e0608adf6b65227e37be775abf4d6c0a45096b0c0b2"
 
 [[files]]
 file = "kubejs/server_scripts/jsconfig.json"
@@ -9609,6 +10089,10 @@ file = "kubejs/server_scripts/tags/arcane_industry.js"
 hash = "6b802f2cda030afc921e26170497a54fc477aa233f0d865c343b8decdc6fba36"
 
 [[files]]
+file = "kubejs/server_scripts/tags/expedition.js"
+hash = "ae9680686bc42d6e35b06f74a5150a458259e1ff414f0649f9ca7e5ea22301eb"
+
+[[files]]
 file = "kubejs/server_scripts/tags/fluid.js"
 hash = "4d39814b3f62bf2924788ae7d2f65985bd3cbd3905333c78993681f049532c3e"
 
@@ -9671,6 +10155,14 @@ hash = "69df9dbec1b1c5033949bd5ddf78c7cdfc96cc59a1977eac0ec810e0cc7841e5"
 [[files]]
 file = "kubejs/startup_scripts/ee_integration/10_ore_sound_fix.js"
 hash = "1cec3e846664134efdc37a1a84d8de8cda5d124788c742201d46b4df8b4b1fba"
+
+[[files]]
+file = "kubejs/startup_scripts/expedition/00_config.js"
+hash = "724e181f723061248fe0451e26200b80ca86e73a93188ecc1e832af35a1dc799"
+
+[[files]]
+file = "kubejs/startup_scripts/expedition/registry.js"
+hash = "2dfd355b0364b74e48e5d3aca37a6777b95df1b98ae01e24ae8ac494bdbf0537"
 
 [[files]]
 file = "kubejs/startup_scripts/fluid.js"

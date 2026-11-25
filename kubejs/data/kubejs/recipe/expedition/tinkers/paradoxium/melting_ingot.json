@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "tag": "c:ingots/paradoxium"
+  },
+  "result": {
+    "amount": 90,
+    "tag": "c:molten_paradoxium"
+  },
+  "temperature": 1400,
+  "time": 72
+}
