@@ -9849,6 +9849,10 @@ file = "kubejs/server_scripts/expedition/buyer.js"
 hash = "e877b91876b91765b78e88e91ccab97efc0b552878c20bdd83a55df70730cc79"
 
 [[files]]
+file = "kubejs/server_scripts/expedition/ore_loot.js"
+hash = "0f2e01da3eb2512b3a5f1c35733f3659c79f61824e29282adea23ebea377217b"
+
+[[files]]
 file = "kubejs/server_scripts/expedition/recipes.js"
 hash = "3a05c0467f6d8389dff94e0608adf6b65227e37be775abf4d6c0a45096b0c0b2"
 
