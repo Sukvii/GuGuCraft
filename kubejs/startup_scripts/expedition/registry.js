@@ -84,5 +84,5 @@ StartupEvents.registry('fluid', event => {
         .tint(0x3FC7C2)
     event.create('molten_paradoxium')
         .displayName('Molten Paradoxium')
-        .tint(0xD9A63A)
+        .tint(0xDDA236)
 })
