@@ -55,9 +55,9 @@ ServerEvents.recipes(event => {
         const crushed = `kubejs:crushed_raw_${name}`
         const ingot = `kubejs:${name}_ingot`
         const nugget = `kubejs:${name}_nugget`
-        event.recipes.create.crushing([crushed, Item.of(crushed).withChance(0.25), Item.of('create:experience_nugget').withChance(0.75)], raw)
+        event.recipes.create.crushing([crushed, CreateItem.of(crushed, 0.25), CreateItem.of('create:experience_nugget', 0.75)], raw)
             .id(`guguaddons:expedition/crushing/raw_${name}`)
-        event.recipes.create.splashing([Item.of(nugget, 9), Item.of(nugget, 2).withChance(0.5)], crushed)
+        event.recipes.create.splashing([Item.of(nugget, 9), CreateItem.of(Item.of(nugget, 2), 0.5)], crushed)
             .id(`guguaddons:expedition/splashing/crushed_raw_${name}`)
         event.smelting(ingot, crushed).xp(1.0).id(`guguaddons:expedition/smelting/crushed_raw_${name}`)
         event.blasting(ingot, crushed).xp(1.0).id(`guguaddons:expedition/blasting/crushed_raw_${name}`)
