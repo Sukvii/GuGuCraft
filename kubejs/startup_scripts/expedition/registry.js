@@ -78,11 +78,17 @@ StartupEvents.registry('block', event => {
         .tagBlock('minecraft:needs_iron_tool')
 })
 
+// Molten metals use Tinkers' grey molten texture tinted with the material colour (art list 05, item 18), the way
+// Tinkers' own metals do; KubeJS bakes the tint into the fluid and bucket textures.
 StartupEvents.registry('fluid', event => {
-    event.create('molten_riftsteel')
-        .displayName('Molten Riftsteel')
-        .tint(0x3FC7C2)
-    event.create('molten_paradoxium')
-        .displayName('Molten Paradoxium')
-        .tint(0xDDA236)
+    for (let [name, display, tint] of [
+        ['riftsteel', 'Molten Riftsteel', 0x3FC7C2],
+        ['paradoxium', 'Molten Paradoxium', 0xDDA236]
+    ]) {
+        event.create(`molten_${name}`)
+            .displayName(display)
+            .stillTexture('tconstruct:fluid/molten/still')
+            .flowingTexture('tconstruct:fluid/molten/flowing')
+            .tint(tint)
+    }
 })
