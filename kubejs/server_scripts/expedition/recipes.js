@@ -51,10 +51,11 @@ ServerEvents.recipes(event => {
 
     // Raw expedition ore processing in the overworld (D11): crush, then wash or smelt; Tinkers' melting is in JSON
     for (const name of ['riftsteel', 'paradoxium']) {
-        const raw = `kubejs:raw_${name}`
-        const crushed = `kubejs:crushed_raw_${name}`
-        const ingot = `kubejs:${name}_ingot`
-        const nugget = `kubejs:${name}_nugget`
+        // let, not const: KubeJS's Rhino keeps a const declared in a loop body at its first-iteration value
+        let raw = `kubejs:raw_${name}`
+        let crushed = `kubejs:crushed_raw_${name}`
+        let ingot = `kubejs:${name}_ingot`
+        let nugget = `kubejs:${name}_nugget`
         event.recipes.create.crushing([crushed, CreateItem.of(crushed, 0.25), CreateItem.of('create:experience_nugget', 0.75)], raw)
             .id(`guguaddons:expedition/crushing/raw_${name}`)
         event.recipes.create.splashing([Item.of(nugget, 9), CreateItem.of(Item.of(nugget, 2), 0.5)], crushed)

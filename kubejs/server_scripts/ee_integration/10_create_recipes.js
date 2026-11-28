@@ -154,7 +154,8 @@ ServerEvents.recipes(event => {
     const results = []
 
     for (let i = 0; i < slots; i++) {
-      const stackCount = baseSize + (i < remainder ? 1 : 0)
+      // let, not const: KubeJS's Rhino keeps a const declared in a loop body at its first-iteration value
+      let stackCount = baseSize + (i < remainder ? 1 : 0)
       results.push(chanceOutput(item, chance, stackCount))
     }
 

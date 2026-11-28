@@ -11,7 +11,8 @@ const EXPEDITION_SOLD_STAT = Java.loadClass('net.minecraft.stats.Stats').CUSTOM
 function expeditionPay(player, amount) {
     let left = amount
     for (const [coin, value] of EXPEDITION_BUYER.COIN_DENOMS) {
-        const count = Math.floor(left / value)
+        // let, not const: KubeJS's Rhino keeps a const declared in a loop body at its first-iteration value
+        let count = Math.floor(left / value)
         if (count > 0) {
             player.give(Item.of(coin, count))
             left -= count * value
@@ -37,8 +38,9 @@ ItemEvents.entityInteracted(event => {
     if (player.isShiftKeyDown()) {
         const inventory = player.inventory
         for (let slot = 0; slot < inventory.getContainerSize(); slot++) {
-            const stack = inventory.getItem(slot)
-            const price = expeditionPrice(stack)
+            // let, not const: KubeJS's Rhino keeps a const declared in a loop body at its first-iteration value
+            let stack = inventory.getItem(slot)
+            let price = expeditionPrice(stack)
             if (price < 0) refused = true
             if (price > 0) {
                 total += price
