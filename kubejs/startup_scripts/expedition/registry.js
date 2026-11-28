@@ -1,5 +1,5 @@
 // Items, blocks and fluids of the extraction dungeon (design doc 04, art list 05). IDs follow the art list.
-// Textures are placeholders (several reuse Vault Hunters art) until the art window delivers the real ones.
+// Textures are the final art (2026-11-26, generators in _expedition_art/src); names and numbers are still provisional.
 
 StartupEvents.registry('item', event => {
     // Expedition-only Tinkers' materials: raw ore from expedition ores, processed in the overworld (D11)
