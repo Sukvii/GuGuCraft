@@ -1,0 +1,24 @@
+{
+  "values": {
+    "#create:crushed_raw_materials": { "weight": 3 },
+    "kubejs:lab_notebook": { "weight": 2 },
+    "kubejs:brass_pocket_watch": { "weight": 2 },
+    "kubejs:sealed_sample_vial": { "weight": 2 },
+    "kubejs:legacy_data_drive": { "weight": 2 },
+    "kubejs:precision_gauge": { "weight": 2 },
+    "kubejs:institute_trophy": { "weight": 3 },
+    "kubejs:gugu_commemorative_badge": { "weight": 2 },
+    "kubejs:gugu_bird_figurine": { "weight": 2 },
+    "kubejs:expansion_matrix": { "weight": 1 },
+    "kubejs:branch_coordinates_t2": { "weight": 0.5 },
+    "kubejs:branch_coordinates_t3": { "weight": 0.5 },
+    "kubejs:appraisal_chip": { "weight": 0.5 },
+    "kubejs:beacon_chip": { "weight": 0.5 },
+    "kubejs:chrono_chip": { "weight": 0.5 },
+    "kubejs:safecracker_module": { "weight": 0.5 },
+    "kubejs:vein_resonator": { "weight": 0.5 },
+    "kubejs:bounty_tracker": { "weight": 0.5 },
+    "kubejs:vault_keycard": { "weight": 0.2 },
+    "kubejs:extraction_keycard": { "weight": 0.2 }
+  }
+}

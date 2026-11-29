@@ -9517,6 +9517,10 @@ file = "kubejs/data/farmersdelight/loot_table/blocks/wild_rice.json"
 hash = "bb7279f150a5e0dccf91708b6f9a24fe3f062bee4b15fef01078903a314a7a49"
 
 [[files]]
+file = "kubejs/data/guguaddons/data_maps/item/expedition_weight.json"
+hash = "f5731f915d8fa8acda96b7e943b99912103f77ad1fe8d76bd0f5b7713ea45f2b"
+
+[[files]]
 file = "kubejs/data/guguaddons/expedition_modifier/elite_hunt.json"
 hash = "db68d20099bdabb1138a94524e973aecab2a4628b60d8fb827ef5c7b1e3579ba"
 
@@ -9651,6 +9655,10 @@ hash = "6962183c523d16329f96334b1a12fc69bfbc34b7ea8f05a59e19811baea0afce"
 [[files]]
 file = "kubejs/data/kubejs/predicate/in_ancient_city.json"
 hash = "495c36b9bae2d2d417c84a619d1a727c9e091f32d2be3fae944bb7fc5689fdbc"
+
+[[files]]
+file = "kubejs/data/kubejs/recipe/expedition/tinkers/load_bearing.json"
+hash = "a6f2898be8774a3c916fb0b58c73b9dee65c9edd94b2d5f7a8b8e2e465fcacab"
 
 [[files]]
 file = "kubejs/data/kubejs/recipe/expedition/tinkers/paradoxium/casting_block.json"

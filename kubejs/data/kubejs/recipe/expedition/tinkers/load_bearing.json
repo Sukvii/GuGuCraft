@@ -1,0 +1,26 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "kubejs:riftsteel_ingot"
+    },
+    {
+      "item": "kubejs:riftsteel_ingot"
+    },
+    {
+      "item": "minecraft:leather"
+    }
+  ],
+  "level": {
+    "min": 1,
+    "max": 2
+  },
+  "result": "guguaddons:load_bearing",
+  "slots": {
+    "upgrades": 1
+  },
+  "tools": {
+    "tag": "tconstruct:modifiable/armor/worn"
+  }
+}
