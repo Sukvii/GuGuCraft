@@ -1517,6 +1517,10 @@ file = "config/emendatusenigmatica/strata/minecraft_stone.json"
 hash = "6807aac77ed275e7169b86587754b44fd252bfc4339bc8b565c190acd08c9d2e"
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "4209c03fe31c60d4b64b417ce0be02913dea4ee2fc34db37086f37706d84b36d"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "451769586a66eb524d42bad814e371a58d85d55991331c0c48b2ad128ba51aa4"
 
