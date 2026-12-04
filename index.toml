@@ -7861,6 +7861,1486 @@ file = "kubejs/assets/sophisticatedstorage/textures/item/xp_pump_upgrade.png"
 hash = "597b670a454241c39270b9b750d4b45a85669cb2369b6d91ed1b0a7d5e5989bd"
 
 [[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/maille_broken_kubejs_paradoxium.png"
+hash = "a146e12379632c6c0dfcf025e7e1c245ed391e54d4d774fdfd037bcafe3366a8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/maille_broken_kubejs_riftsteel.png"
+hash = "3a0728ac74d49625cb919ca86c6719593112c1509a5d8ecf1ad1bff583cdffd4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/maille_kubejs_paradoxium.png"
+hash = "5070cb639fe58da02f88ced7ea6e38c091412fa0e9677bab88d222f07642cbb8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/maille_kubejs_riftsteel.png"
+hash = "52f160ebe5454f9d7912411f1624d060a92272b75f9508eabf7a13cecb67a9b5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/plating_broken_kubejs_paradoxium.png"
+hash = "a485980415f908c64389729a8e8a5fa50f474565f68e61c22bb0022a0125d7af"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/plating_broken_kubejs_riftsteel.png"
+hash = "b129a99ec90086c9a86d770f8e4452882426ef1c91d00591efb1a2db9d0646d3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/plating_kubejs_paradoxium.png"
+hash = "5daa856e338af59450eca10bf8f5d736f9eebe325d72583a50610f3514f958ad"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/boots/plating_kubejs_riftsteel.png"
+hash = "f895f9fbed0720fddc14a14a08130ba5f305eed87570f157fc9190e46d76574c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/maille_broken_kubejs_paradoxium.png"
+hash = "95f8fbd186f2cf7806c7a4fc36744f5d87bdba4bdb4cdca6ebe9523ccbfe9dff"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/maille_broken_kubejs_riftsteel.png"
+hash = "4b67b0664711904d238a4765b5f0615015679a09c2f173009ab39a966c0c6da8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/maille_kubejs_paradoxium.png"
+hash = "a758764414ec08cb2d8ac05616d597f99cabefb576a2c3a213aa59cff8e6d735"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/maille_kubejs_riftsteel.png"
+hash = "82e7438c189d1a0fd1ef91082bea8511052899dfce52ffbd03e90ff5e6bf3ad4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/plating_broken_kubejs_paradoxium.png"
+hash = "c1f474943ee83fa73fe72bb551f89ccff83303e24c0ac09bd3fb57318bf520df"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/plating_broken_kubejs_riftsteel.png"
+hash = "a28574e7ab2e66e1f48ba7e8a4fd98e0cf2fa570493bac90bdb0717aeb7e6d80"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/plating_kubejs_paradoxium.png"
+hash = "0ff10302f310981623170cd7ba50eb521d54d029cb2abf0371cff97b34879304"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/chestplate/plating_kubejs_riftsteel.png"
+hash = "69bd558dfcc4c146f6320c289e83b3d07340e3df4c176792bd0825e53d7885ca"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/maille_broken_kubejs_paradoxium.png"
+hash = "481dbce5bbba106e15ace1ecac04ed7b15a9fc7ea3e6246c61ab65a19449ff69"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/maille_broken_kubejs_riftsteel.png"
+hash = "bd7ba1bb30edb08c657cc4e17bbab4773a72d2bcdd7b077079e0683cc4f3a220"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/maille_kubejs_paradoxium.png"
+hash = "3545e6c132976386d0d4b8b489be8da1c5141cee30d9dd007b1395519b34f005"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/maille_kubejs_riftsteel.png"
+hash = "731aaf725ff3a94d46f6d249463a72e629b51164e331b14479ea64c7cea9031f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/plating_broken_kubejs_paradoxium.png"
+hash = "7b409b051dc7cc34593b1ec408f23bdc06cb3a5fee4a8c0c4b3b8fdca76d463d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/plating_broken_kubejs_riftsteel.png"
+hash = "67b2d7a6602a9ba69a9daa960b78e8f1077c33e50449c7b75b1019855688beed"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/plating_kubejs_paradoxium.png"
+hash = "72a89c8fad6d94dd46201576404a4683f1200b0a43a30839404dd7e5bd4c5f45"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/helmet/plating_kubejs_riftsteel.png"
+hash = "468826e0f83469d9e39b9abe73daa8acf790919c8842cf958904a01e534c1a74"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/maille_broken_kubejs_paradoxium.png"
+hash = "c158e11786e4e6fac9b4eb66bf45c7dd42cbeeef95b1a43f3e5c0cff2fb8e611"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/maille_broken_kubejs_riftsteel.png"
+hash = "fd8c3152f766e4e946d7b9b7f41ab7ebca814d0c5b38b80b7aff880fa9029678"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/maille_kubejs_paradoxium.png"
+hash = "755c5ffe44f7079fc168f5df13fd7afb832b8becfeb7c5d13253030cbdd91171"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/maille_kubejs_riftsteel.png"
+hash = "1873968beadc8367510478ab3da64352d57c43db936dbb034fa2e3c752f0e252"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/plating_broken_kubejs_paradoxium.png"
+hash = "a493a9b8479416d945e9d0c853c4a94c56709a947e614689af930c013e3ecd65"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/plating_broken_kubejs_riftsteel.png"
+hash = "d02a9f7b73851d906185e64a97eb453eb0599bcfca2fa71f11613ad7dd053e18"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/plating_kubejs_paradoxium.png"
+hash = "c3244a102cbb8d778d6b32aef00bffff44167a46d8ad382a3b0f5e271d42de66"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/leggings/plating_kubejs_riftsteel.png"
+hash = "c04c8502dc9e4a97675565308d677d0d01ecb1d12a7406667455c79018f64ff3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_broken_kubejs_paradoxium.png"
+hash = "b36b0b8dd76f5539fda9a8afbb3a216e1b3126b27259c1c63e09199cbaa66f51"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_broken_kubejs_riftsteel.png"
+hash = "261d74a8b5e318ed1b2627ae10ebb036e04ede3ac37d15e64da23e74c6d80ee5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_kubejs_paradoxium.png"
+hash = "45bb0cc3aca29201b11b185614a7ec1913add2b8a7d4a910e76927d047e32fcf"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_kubejs_riftsteel.png"
+hash = "aa054386cff1ad7824a5edd0b9ce9b787ed307a4415cc6b52f7494a89a7f6a6e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_large_broken_kubejs_paradoxium.png"
+hash = "44f495847f778ce000bb9cd2f29783ef73cffcc7a3ba7f912d69a92e3926f3c2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_large_broken_kubejs_riftsteel.png"
+hash = "e0369fc951e1fdaf00be8f7871dbfe312810853f67b34597997602e183d45ca7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_large_kubejs_paradoxium.png"
+hash = "96eb57869fc245dd029a53d7344a07031c384133ae897af3631fd53d33cee4a6"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/plate/shield/plating_large_kubejs_riftsteel.png"
+hash = "2c1673fa0fe080b765b85661405f93985152ff978da192d5fe67c86b6ef0edff"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/boots/metal_broken_kubejs_paradoxium.png"
+hash = "7ba30610636931782c370d48a7d5f3778bac918a29be06f43b472647c5667d40"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/boots/metal_broken_kubejs_riftsteel.png"
+hash = "6a571cd1439073a2f4a4fd65be2a7b9d6b1492a5ed0a26e371860752fb949bd2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/boots/metal_kubejs_paradoxium.png"
+hash = "6e84f9ebdf39fb798b02b4064b453027cbf9c81970d492f61489f331d50fb10f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/boots/metal_kubejs_riftsteel.png"
+hash = "f7ef5606cecd5822831f488b4c32ef87065352a762c469b0c9b3e2472859a1c4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/goggles/metal_broken_kubejs_paradoxium.png"
+hash = "d62888c4b1d929027cd89b267fcb4c7334b1827fa8c6bf51913552d9e4291da7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/goggles/metal_broken_kubejs_riftsteel.png"
+hash = "a12da28141e67bab6e5b9d0bf893dc34804bf26b63afc5cc02cd04dc45547ff9"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/goggles/metal_kubejs_paradoxium.png"
+hash = "2c026d2cedac83290d3268d08264a948c90b140f17c8fe361a5c52f9152c9f9c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/goggles/metal_kubejs_riftsteel.png"
+hash = "e41dccd105ea29d2be8bae4fc8c4304a0778514f215f04690773b3ea5e9e61fc"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/pants/metal_broken_kubejs_paradoxium.png"
+hash = "6dc5c567f6d12bf823c1227661a51fdbaf16f6f470fb30038c54d7d5e15c56a5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/pants/metal_broken_kubejs_riftsteel.png"
+hash = "bb79a33abb78d066560a46193b59d12e7dd27507fc84bceec39817a0515785e7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/pants/metal_kubejs_paradoxium.png"
+hash = "f5905932e1e810c54daca105f85d2816862fd675a0fb64b3d2788b3e24ff9398"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/pants/metal_kubejs_riftsteel.png"
+hash = "587bbde5bbf631ef606444f0581ad87db29593b6feb82c99240277ba24c93bae"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/vest/metal_broken_kubejs_paradoxium.png"
+hash = "4960654eb9767878e21e8c9b98779053ed63aa5d1b9224f86ae7bb9663c11a34"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/vest/metal_broken_kubejs_riftsteel.png"
+hash = "428c97f8d5ab186eb39368f4caaec884d6fd78feb9e7befdb69fea3cd51d1722"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/vest/metal_kubejs_paradoxium.png"
+hash = "f79e99ff30b27cb0146deb63c704e909ce11cf394af211597de37ad9e3808298"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/armor/travelers/vest/metal_kubejs_riftsteel.png"
+hash = "0893305050baceca5e0ac0f5a9e757d237ffec9120df43db0cc722a0a4e2cd07"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/battlesign/handle_kubejs_paradoxium.png"
+hash = "f2612279f98d3c92ad6dac9c620a24f60e2fc42245ef3e935d73cffcbae985a9"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/battlesign/handle_kubejs_riftsteel.png"
+hash = "126ca4068155d7df2de279accc75bef460ab6742ec60553a3cae13a3c79f6add"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/battlesign/head_broken_kubejs_paradoxium.png"
+hash = "8836642c9e4c82e23b4bb36d4655e7a33063c8e05e12bd41a48258cbca1cf03d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/battlesign/head_broken_kubejs_riftsteel.png"
+hash = "580cc1518f35ae9a954e7f84014cdc05b4ca6585d7379bcc29ce5717a89d9f3a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/battlesign/head_kubejs_paradoxium.png"
+hash = "ca7981c7732574ea998854bcf3c0a816ca91b72c2f59e81bbe6b50464b528e06"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/battlesign/head_kubejs_riftsteel.png"
+hash = "cde32fe2bc8cbe0d9b83827ccd0a3afb2d6ffbc0e8247ba4d508ef5e8204fc97"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/back_broken_kubejs_paradoxium.png"
+hash = "5f3df1daaa90d85eb358bb6799bd392b68de2bb0e89963c58807351da292d284"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/back_broken_kubejs_riftsteel.png"
+hash = "60152564711e91faa713aed5dedb7dc89c46b72d253243c01b50dd5266273d5f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/back_kubejs_paradoxium.png"
+hash = "58f8ff5c8faad047d02aac2468ba68d8c1205ba291ce1a54969220d9e240d6f4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/back_kubejs_riftsteel.png"
+hash = "8b893fec917df5374f7c49db9bb628c18bc6e1d8ff9b2b22f2065b4f94d091c3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/binding_kubejs_paradoxium.png"
+hash = "8b3cfb7e8f409320c1b2be321f1e6191bb85491191c6d432e46a9ff32c006499"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/binding_kubejs_riftsteel.png"
+hash = "e8c97b6537a2ba9ba51000402197694a46e1e3cc5c38822550f9448f328af60f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/blade_broken_kubejs_paradoxium.png"
+hash = "31190302ea7fe47c05c6ee03385fd6471fed1ed3b6f4e8212df1e25ff91c18fe"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/blade_broken_kubejs_riftsteel.png"
+hash = "6e14f0568dff6ff4395acdee5ee6fc56a63ac69cbc1c98fbd6f3edd0fea42c57"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/blade_kubejs_paradoxium.png"
+hash = "99aee45a763645c8016178cfbd280ab83e1c4311b1f5a355af0cfda533a27067"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/blade_kubejs_riftsteel.png"
+hash = "8426b044394ff316432ced7c73c6c4ca0f4dcbdc31c96aec3ad7a8e39808e778"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/handle_kubejs_paradoxium.png"
+hash = "0a9b7d2c3a8bfe046119c8059e69fa59069bde733e863e5baa5516a963d561a2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/handle_kubejs_riftsteel.png"
+hash = "ed9a1ca6ed5af77c9872f97dc2874d3b3e075f77f3c2cc6dea3828b4be40d7c7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/back_broken_kubejs_paradoxium.png"
+hash = "59165b740db3076b88187730004bd67439982de9970335f300628eb188d470b3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/back_broken_kubejs_riftsteel.png"
+hash = "c8421657c3f7ba657fc33daee0753082cd24dd545666a6accd49e8a3f9b9633e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/back_kubejs_paradoxium.png"
+hash = "a9b8d92dfb8f8947c31c77a8ff1935849975312e14fd3ae40fdd4e450cb48982"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/back_kubejs_riftsteel.png"
+hash = "d428abb1023444a0b77b8a9eff68e9c36621abc9c49980489725a3d4c30f74d8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/binding_kubejs_paradoxium.png"
+hash = "966d4f23af3da748d2ceb9eed7821a23da6adca5f0ac655183a4de19ca2a301b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/binding_kubejs_riftsteel.png"
+hash = "cff06a1f0ce4a83afcb03e3cde5885dfd0214290a6a2f694fa04360ff6b808d7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/blade_broken_kubejs_paradoxium.png"
+hash = "137ab03e8e7e32e130cb9ce7cfa0e188bfb8becae875db2b3e2a8a74c7db77b2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/blade_broken_kubejs_riftsteel.png"
+hash = "c86a7508ab95b53d95894514f67ad65b3aefd0589bec504f2a39c3d3519edf0c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/blade_kubejs_paradoxium.png"
+hash = "d287dd6afdce66d87c23f025c56ed235af76083840e6247ac778d157f924615f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/blade_kubejs_riftsteel.png"
+hash = "a50a13685e96959ceee5479ccecf6cd9e81f7eebe201593c201da5ade1ffd43d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/handle_kubejs_paradoxium.png"
+hash = "dd49b9abd600bba88ba4e456850f1a888f79fe3ca1716a00e9406a1670d8fd10"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/broad_axe/large/handle_kubejs_riftsteel.png"
+hash = "68c682380724e99d6ab30bb0c38d72d82e65ccdfce70ebb120f9da362e42216c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/guard_kubejs_paradoxium.png"
+hash = "dc01b53b91f194e44c43bf8a35b6674bd4d82f33350946e3c59561f062692f9c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/guard_kubejs_riftsteel.png"
+hash = "c5f0c06dd61b8f928ad308fe882745aa5919e3ab1f57dbaba9ce0fdff6daec25"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/handle_kubejs_paradoxium.png"
+hash = "4268921149cd58d1200398419728b55a661a18b691aaba057813f45d9ce91fa7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/handle_kubejs_riftsteel.png"
+hash = "a12f80a9568adeb6dea581092109d3e962068f56439e604677ff7e79153266dc"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/head_broken_kubejs_paradoxium.png"
+hash = "6597c88df47ec34d2dc15df7c87b47f3aed467a709443ca6f9bfadf42f6fb5ff"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/head_broken_kubejs_riftsteel.png"
+hash = "e56e40c4104da3826b074f454d5b77e370b7f34c53b8f600a85943cc1cf45572"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/head_kubejs_paradoxium.png"
+hash = "30ea650c9e6362f140416581a046608c2ad25031ade7f26bb6b10a892827ccee"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/head_kubejs_riftsteel.png"
+hash = "a96e6d8854bfc9b1c0d776f1308670eb7fa8e707d577f573ee11b9a57bf160f5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/guard_kubejs_paradoxium.png"
+hash = "97775e31f462b544f759a0be2d4b673a98be17f4b651fc89f8e591afea9a9682"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/guard_kubejs_riftsteel.png"
+hash = "f3b65b5f73ac183578961492731c26b7879322069701299a830d4c6067e01737"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/handle_kubejs_paradoxium.png"
+hash = "083490f65cda70abb1709374f355c7a750fef89c725fd16139d33430ca463e62"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/handle_kubejs_riftsteel.png"
+hash = "e655f1d1c7633208c95463cab2594a7e4aa7034af186071d69658647297b12bb"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/head_broken_kubejs_paradoxium.png"
+hash = "a02132c6c16e81d36a640e10ddfbccd2c5f7ef3af9572f6b3d17259dee822369"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/head_broken_kubejs_riftsteel.png"
+hash = "27738ecb812bb041ad2c14955591e59bf9d27fcef9fa9ee033b17df45848a989"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/head_kubejs_paradoxium.png"
+hash = "1647a64c966a61d1ebe78ce970d25c587dbe7e06c999689b4086fa7e727b7027"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/head_kubejs_riftsteel.png"
+hash = "2c95e5466987ae77074bf8f431fc8eedf56c90a24f456e66c044f85b1c6ffba3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/shield_broken_kubejs_paradoxium.png"
+hash = "410c538fb70a8bc968bb926782714fa9f08d2060c8d3d7939596548d63d00fea"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/shield_broken_kubejs_riftsteel.png"
+hash = "eb0dcea24dbd8d207ea8dc1c52209cbc318e7ff28f397cb4c53a50191c6fad95"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/shield_kubejs_paradoxium.png"
+hash = "bc856201a03719733f6e61d5b8a03e4fcacf1ff3d14df4a02694ce0294585c0a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/large/shield_kubejs_riftsteel.png"
+hash = "a1b1b30db9c585d4977bec7a978d3c336dd4746bd586fc27c50ed8b58aae5ed0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/shield_broken_kubejs_paradoxium.png"
+hash = "4b9a9d4487052c935eaf7d683107989ccb5f4401f2e3f71199e0111710bd7b4f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/shield_broken_kubejs_riftsteel.png"
+hash = "b7069017380c1dc4486b072cbc0c1b6f12d68363c5ea8e8a1e5353dde3ccfd2a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/shield_kubejs_paradoxium.png"
+hash = "7d82b41c15601b2fb818929299c245ee9698a5e0e065e0ca0ec2bc867a3ac198"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/cleaver/shield_kubejs_riftsteel.png"
+hash = "3a5f7134d2f581931365139f33c431a9b5fe890d942a47c018f28cbc7c87c0d4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/crossbow/body_kubejs_paradoxium.png"
+hash = "6d2d997a35ef57effda0474f49eab15aad599bf0c433b3d6b93951c2d0a2579f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/crossbow/body_kubejs_riftsteel.png"
+hash = "172b0a9efd1b30892c001dbd4702ffbbe9778d840c23afbe64a83188f82b53b9"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/crossbow/limb_kubejs_paradoxium.png"
+hash = "6878116436f43bfded772ed32deeb6af0cb394f7122c1516b7f3396c648b78ab"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/crossbow/limb_kubejs_riftsteel.png"
+hash = "ddaafe90b38bb934d4ae103a262c68577d69abd36d7ae778e53cb953bf6d72ce"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/dagger/blade_broken_kubejs_paradoxium.png"
+hash = "5a8de017ca42a9fdf9daae62f76859d2efd3329d8f735f4fa52f7194dcdedb08"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/dagger/blade_broken_kubejs_riftsteel.png"
+hash = "0b08c45564468c997bf372eebe58861df74a6ee7ec6974e62691af05d98ba260"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/dagger/blade_kubejs_paradoxium.png"
+hash = "64441c3aea01f1f26d46f732b3b0d324c44260633fe0dad1e5618a3488c2045a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/dagger/blade_kubejs_riftsteel.png"
+hash = "90a6cd2f9c6c0f79d8c26ae1e071987163ebe4743b49d2c9d95e256e7d5e7ca8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/dagger/crossguard_kubejs_paradoxium.png"
+hash = "5b3da1b796c6f9cddc3cc081de4519ec027910ee473fc1dca376a469d4cc3af4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/dagger/crossguard_kubejs_riftsteel.png"
+hash = "d10ba9635b9ce7f53856cdff08e6493705cee816267b2fb245a7edf0f6bc38e7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/binding_kubejs_paradoxium.png"
+hash = "339d0c1f7c3a62e03c4552ed4265f8eda51bf0ba1a64cf6ea9acebf7abcb0a63"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/binding_kubejs_riftsteel.png"
+hash = "951ef499cef538c5d13b5d2f2a0f780504a87488e115f08b1b5b0ef44b98db6b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/grip_kubejs_paradoxium.png"
+hash = "822024ea65f3ca5c26bec176f62b45317125936a3beb586e5ae269f85844fe25"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/grip_kubejs_riftsteel.png"
+hash = "65dbe42ef821e73f06a66b7520cb3edb34d4095bf3331360ee3808bfda7d0ea0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/handle_kubejs_paradoxium.png"
+hash = "8863f4fb7b40e6bc82a7f51f27551be233d9facaf7e2ec1cdd569630ac802975"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/handle_kubejs_riftsteel.png"
+hash = "306492dbb59e46e9a55b12615bc73e8b45c68b89b3a3b805c2a92c10b0766882"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/head_broken_kubejs_paradoxium.png"
+hash = "689f9eeaf7c8d2fb508ea54ffb31f8b894e3ebbd1b91559e87d7a9b268a96f9e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/head_broken_kubejs_riftsteel.png"
+hash = "21df779f5239d49096dbc3ea490425e10bb55ceb9cea1bdf29124233767ed9e8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/head_kubejs_paradoxium.png"
+hash = "83b3c5906615f9067d4458826b990839c6a994a91d42da29390703f6df3e8289"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/head_kubejs_riftsteel.png"
+hash = "3ed4a4e6033aa2dfac6f8f344f725522d84147cfcc5630f9a5a9e58968d7e0a6"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/binding_kubejs_paradoxium.png"
+hash = "49f4057b4e311154e2ff47c93888fca861b84a93cdfbedf810d2a4a6403fcd5d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/binding_kubejs_riftsteel.png"
+hash = "c7f2099cdd82bf83322b54778c4b94658a86a541a2834b268775db2d2fcf9915"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/grip_kubejs_paradoxium.png"
+hash = "16c19115dba6530d4abfb09ca8e91f0b92671e35bf42445c92c1926fd518088e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/grip_kubejs_riftsteel.png"
+hash = "3e7d8b2162e37abc884dd49e7bb53864edde3358d3520f49d4f6819ac6a0def1"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/handle_kubejs_paradoxium.png"
+hash = "d47c6ff77c94ecc655288dc1eb3c82552bee97cc8771c72830ce1479f403e3d2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/handle_kubejs_riftsteel.png"
+hash = "9fc41971148c98aa428ad849e3e83538fb9f2129c09e0a1edc944fef6a0389ab"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/head_broken_kubejs_paradoxium.png"
+hash = "02b3cc5cdbf6aed0e37e61d347aa98c74d8780ba93b466f4a29d867af3239962"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/head_broken_kubejs_riftsteel.png"
+hash = "128aa7b39b62c0028c50bac6fd7e0d9aeac37c7ca73f096ac4ae25df0cefd684"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/head_kubejs_paradoxium.png"
+hash = "37bad3fa6ef436abf4f3a762e2c1e30dfb015f35162a6d1e2cd9be833ef5a080"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/excavator/large/head_kubejs_riftsteel.png"
+hash = "bc86ec9eb937ad7c7d2775d999cfdaf5ca54e2054e29b2124a82c0a2f53a0f50"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/fishing_rod/rod_kubejs_paradoxium.png"
+hash = "f130055378b5bf9edb18efcc112129a6fe755773ec4ec72899655f4251a2f778"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/fishing_rod/rod_kubejs_riftsteel.png"
+hash = "a2f3fb1222467789e6aae7dff3e92f894c45bba82c4575958357462cb099128a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/hand_axe/binding_kubejs_paradoxium.png"
+hash = "049401d36ea3a84cc0c8624d4e5fbeeff34c5d22c98a9dd5b5baf3726fd1a066"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/hand_axe/binding_kubejs_riftsteel.png"
+hash = "c3f5846dfd316144730c2728fc27e80d6186e429ea9b1e032d7bf8063dbc3d94"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/hand_axe/head_broken_kubejs_paradoxium.png"
+hash = "bf99f5ae90dfe93f3c3a698205abca502e32f811dee1ebcca5c45d7f8b2f7e04"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/hand_axe/head_broken_kubejs_riftsteel.png"
+hash = "363b2123056f1ee516d67f864140e1b0d06d706393580854fb53aee763f0ad40"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/hand_axe/head_kubejs_paradoxium.png"
+hash = "94843d37f2db56567f7971dfc817ea8ea0217f538caaada56c45fd5fdd506419"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/hand_axe/head_kubejs_riftsteel.png"
+hash = "97c237dcfbf19ca46230fcf324c5827b333fbe5c51d6f3de272b14dc06de21fe"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/grip_kubejs_paradoxium.png"
+hash = "bf02521e08c00756a917aeeae093313d9c1cc183f8227019407c893a18c0a4e3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/grip_kubejs_riftsteel.png"
+hash = "2a46db0cf761d36bfa1155912910ed560d270930a4d3b49096aac00738f739f3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/guard_kubejs_paradoxium.png"
+hash = "35a052a1603d22e2e1f77b0938019713b1d86abbfd5a07ce4f4c968ad54a3bb8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/guard_kubejs_riftsteel.png"
+hash = "36837b4d4a1d5995485ffa1282e2561949ade5f41e010401964ee490515c8cde"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/handle_kubejs_paradoxium.png"
+hash = "08fb375a6353345a866a63f39eb892a5c1a098a2c2afe57184e4dcce9468fb75"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/handle_kubejs_riftsteel.png"
+hash = "c9cbc2d2c223a7dc796f2e15492d81d0d23cbc5301bed20cc2f58b6c5fc0dbc0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/head_broken_kubejs_paradoxium.png"
+hash = "8c11bf6f32c4bcf6356ba11c494ea444a1c83acd03f632e0feb34f36abd7d033"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/head_broken_kubejs_riftsteel.png"
+hash = "4d751933956b7ce0e0da660e281838a03884d8e3cc07988be01d5a63143cfde1"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/head_kubejs_paradoxium.png"
+hash = "425db97356931bd3e8649c4003ce654a07ded5353d6fc63b61015a22f56c658b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/head_kubejs_riftsteel.png"
+hash = "dfa4fb97bb253aaecfb5f8648a05a60f5c9cda1d25a7abd17668791fc1c44deb"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/grip_kubejs_paradoxium.png"
+hash = "ba3f6a19df32e60d57eb2e166eca0bc37e0cbbfbf8e5284b5e14965eb59c9e83"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/grip_kubejs_riftsteel.png"
+hash = "6abd0fee0d488a52483896eb22ec3fd670aa82b8c75b49cb3bbe4cac5f78ed7b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/guard_kubejs_paradoxium.png"
+hash = "725ff2a0a96790757e5cacb474a75f14057422431ec5070f435bbe133b389939"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/guard_kubejs_riftsteel.png"
+hash = "788c3ad203e933c7a2072e1c931f16cf4dd28bc3d33480c27c6d478c6ad635ea"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/handle_kubejs_paradoxium.png"
+hash = "9a0d31eddc238acd6228a102e9d341fb4cd8890754c11c04961893660a8effbd"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/handle_kubejs_riftsteel.png"
+hash = "d1ddf09f9ae67ea1bec682f1a41e5710515ca6813bc36e9e0eccce4b614a91e4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/head_broken_kubejs_paradoxium.png"
+hash = "11161e354c0c2cdb5a0a22985cc9ae616cca05130493ca135082117df3e44cce"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/head_broken_kubejs_riftsteel.png"
+hash = "e21e5884fab7a20d848cb6537570db210d8c73239ec7003db36144d027439eaf"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/head_kubejs_paradoxium.png"
+hash = "e097b50e313ff1e8f7dc094204581a19c02d612c42f5925b5c4453a8d7325594"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/javelin/large/head_kubejs_riftsteel.png"
+hash = "fcb7580b5143d2a80263bf6d2eaaee8220b887b374625f0eb4004e67bc4fd24a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/kama/binding_kubejs_paradoxium.png"
+hash = "e7fa7b873803004ed67ce06a0740d556bc17663cd7dafdcf3477bdf90bc5c07e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/kama/binding_kubejs_riftsteel.png"
+hash = "3dc0b0ed063eaf247ce76773240c5b67824c0e2074c197b78f45f0d1bd10ff3a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/kama/head_broken_kubejs_paradoxium.png"
+hash = "04e743d8d196b231b007eca8806d631befb962f8b7adb95ea63d2ad1b0ed5c09"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/kama/head_broken_kubejs_riftsteel.png"
+hash = "d3aa8ff1aadccc2748ce9b031c82c3aedbdd5204afc3e28761874142e2f664ed"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/kama/head_kubejs_paradoxium.png"
+hash = "1cf8432e5ca704ce5e0041a9aa0cc82cdf91de1976987131458300e3fe9a76b0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/kama/head_kubejs_riftsteel.png"
+hash = "6b95f3212f5f6883e7f35d0dcf3583b20c10a21f3dd12ce821ea38fa2d95298a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/grip_kubejs_paradoxium.png"
+hash = "7b25835838ea5208ce75e69289081bf8f8ff9904a5575636251a81a334c734ed"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/grip_kubejs_riftsteel.png"
+hash = "842cdef4e5fa8f84559d495c10601bde86093a369c651f7f14bb80a30de5c12c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/grip_kubejs_paradoxium.png"
+hash = "87e805b976a0877c8dd684008ac0657614f387a03e938bcab637e6b7844fa2b1"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/grip_kubejs_riftsteel.png"
+hash = "1c8481870db71c72d367d9dbf2b66c830f0ccffdfdf08e78f6d055cba8c6bd5f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_1_kubejs_paradoxium.png"
+hash = "52fcbac40f3484f9f508ea57c567a9f20b1957d0c4dcb9efec87b5f1a7bdcbfb"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_1_kubejs_riftsteel.png"
+hash = "8184be21e9670d70d34e66f8bba7d1506f508d1f0a248724bd6fb3b57ccf2614"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_2_kubejs_paradoxium.png"
+hash = "2decea0f201a717bf0d6ee8cceb8cf9f531ff0a743c4e96470afda01932f1286"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_2_kubejs_riftsteel.png"
+hash = "9fb9db323ee86d43878f10e55ecea19e41a34dfe4cfff5e65577a3dddb2727a5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_3_kubejs_paradoxium.png"
+hash = "bcbbf4401fffb367feb10c947eb673b6e72fedf347920a1b75a92c853b5549c2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_3_kubejs_riftsteel.png"
+hash = "6a686db6520e1d11f5c396aba693821df86e9bdaa69e6c4029c0962bd4fd7fea"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_kubejs_paradoxium.png"
+hash = "db16fa07987824e4c4b049c175639825a6cda4e034e050d4c03623af7912b73b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_bottom_kubejs_riftsteel.png"
+hash = "b49bb347cce229e32f02b5751950fdb93729d9b7bb1b06abfe1c753c3d3bdeb0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_1_kubejs_paradoxium.png"
+hash = "3bb559b17fea297cacf3edc7aff8348b0fa8a18dd550b56654565d8f17356778"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_1_kubejs_riftsteel.png"
+hash = "2d235c0e623bbec4ce43a6a5d03e8b36d71c2662bce0d39d2260af3d8140aced"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_2_kubejs_paradoxium.png"
+hash = "a07d613b2e992ceb384db31e74a6039defc5fbf2cd4db3adda33e5f67a1698b2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_2_kubejs_riftsteel.png"
+hash = "53340cb89032d46bc3c420dcc7deb589cc6f150c1a7014b3a067a7bff54ff0a5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_3_kubejs_paradoxium.png"
+hash = "d1e5511b1022eca4045950ec173b988eb6c683cf2fac5f0e2294f7a062b972e0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_3_kubejs_riftsteel.png"
+hash = "de7133b45d986be785ddac9136fca917e2add8831c7eb724ce6b400a549da599"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_kubejs_paradoxium.png"
+hash = "08d2ce9784b6a75808494e52598ffd7573b67173b7603a8f92704eb52b650616"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/large/limb_top_kubejs_riftsteel.png"
+hash = "16c63512aca1c3487c682a966432e7d740a4cab1a32647091eb5195b572e0f05"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_1_kubejs_paradoxium.png"
+hash = "f6c55cc37d8101adce1a11bcd95827e94fa5e981b72a3ab991173f285a30c655"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_1_kubejs_riftsteel.png"
+hash = "1c56190af5a73c12da5bd6b04a352575f34c548795eb004716ceb382d7e469a4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_2_kubejs_paradoxium.png"
+hash = "dc17f913ef5a129928afac2dce7f7f7602fcdf8c2ee956ab435b15eebf41470a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_2_kubejs_riftsteel.png"
+hash = "3c13fd3239003822d612e8ef4daecbf17e012a2f7e21344a2f15109711d56d51"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_3_kubejs_paradoxium.png"
+hash = "128328f45faae020c7c6dcd33d45c22be87bb111ca9b6b5176b649141d1c4725"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_3_kubejs_riftsteel.png"
+hash = "7ce9548f0c27b1ac087c406ecc1e55eedaca7f0308f00e3802a9ac159f9264ce"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_kubejs_paradoxium.png"
+hash = "99aedf4804d7eb5c500481fdcd5f6c0d88650eadafbad29d6dc7c6b4ac1888fc"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_bottom_kubejs_riftsteel.png"
+hash = "abdfd3231d6d0b644dafed81a2618acafbd9b2057290052b424fa6c81d64a44e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_1_kubejs_paradoxium.png"
+hash = "c033bdfdf22925f604b725ef4bd910c5f3c884530210558b14a8141f4ace003a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_1_kubejs_riftsteel.png"
+hash = "e3b123048c3221757265ae252856ae045292117ed2449f5fd3074a3cc1a3d509"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_2_kubejs_paradoxium.png"
+hash = "723b71246163030e16c2ba396d45cbceac83c4dc3e04c62793c9948c982bd4ac"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_2_kubejs_riftsteel.png"
+hash = "8e3770667c784b4fb15b4651e01db841440462ed77785b7b438923e5497380e0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_3_kubejs_paradoxium.png"
+hash = "925a11439e2f9221d3b017a600540d82fbe12f1ea93ce2706ab33a2a1d143458"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_3_kubejs_riftsteel.png"
+hash = "dd1046e77e3d6133922c818a9af91db750c75ba4686f5713925f345dd3f002ed"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_kubejs_paradoxium.png"
+hash = "9cd163ae4433785637a1b0b54b37962fd5c6fcd92f42e335dafc920c1fba9bb8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/longbow/limb_top_kubejs_riftsteel.png"
+hash = "6fa75ceee7c8e6450bb34f4f1fddc6dc476126de9d4b8332f76c4bec2570889d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/axe_broken_kubejs_paradoxium.png"
+hash = "964f6f1c86749ef6f1bd9648fb073fd4a7fddbf509cdb43b0a35f6b0a5628e95"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/axe_broken_kubejs_riftsteel.png"
+hash = "1a1c3aaa28c1dc4a3db8001c1e763d75333ee8854170beaa260d39674b3d0f2f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/axe_kubejs_paradoxium.png"
+hash = "98d6fa28e11e6ae42e38fe2c5786b785f2f1a19f93c891926815e336f447eb03"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/axe_kubejs_riftsteel.png"
+hash = "cf2e8227d21583410de25a5f38f1a6c9d80dbba8c2ef78e954a5c82af8d9e741"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/pick_broken_kubejs_paradoxium.png"
+hash = "465f79c3386f10eff0d2633354a3d5153b5d089a89e20121e29b79618f0d6acd"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/pick_broken_kubejs_riftsteel.png"
+hash = "3d0e36cc3af600fe66146d7c24bd10af7a99dd66d87cf5e76d6af8eab9b23066"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/pick_kubejs_paradoxium.png"
+hash = "b2939f6ced0a43e51df04316e0b861ec3e6325ff58974b5f3925af637ec70c0e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/mattock/pick_kubejs_riftsteel.png"
+hash = "41cd14849620e30c62e823a1330efe5edf20ad0b8d12374b014735e6add0655c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/melting_pan/handle_kubejs_paradoxium.png"
+hash = "f69fca25e3549dc453855cfb212fc10746614238e64edb0bac5ee4b4a73a79ee"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/melting_pan/handle_kubejs_riftsteel.png"
+hash = "b77bd4bcb439ccf2fe025f236cb8dbf93e3e112a54d4eacb65ec44c0d98e083f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/melting_pan/head_broken_kubejs_paradoxium.png"
+hash = "1e32bc336afab86e4a8198af58d3c125456bd69411b0db1523d7c3234ca3bd4e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/melting_pan/head_broken_kubejs_riftsteel.png"
+hash = "5a8c80a4c345bca8a6bfc1a60726c1f04ebeb9b53a756934a8775bac45965e44"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/melting_pan/head_kubejs_paradoxium.png"
+hash = "55b2c21a3081400c5e0a24882a162a6b81a5baca3e94f2cb1f4343cc6430f7d6"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/melting_pan/head_kubejs_riftsteel.png"
+hash = "882354068bc3bf02d08cbab1a250b7f93f4588007ba4009f402be31bc58c82d4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/minotaur_axe/back_kubejs_paradoxium.png"
+hash = "483f7c3ac8bbd3b13ad073b9091bde96d01e6a23f390148e5b67c597db307bef"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/minotaur_axe/back_kubejs_riftsteel.png"
+hash = "bf388bf015cb0d75a8026aaa3c21efa68bb60f98da895db0509f2524e73b166d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/minotaur_axe/front_broken_kubejs_paradoxium.png"
+hash = "09e5067839e5ef64d53c73392dbdab3ed87599b22d2c6fe7a1bf6443c56c200e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/minotaur_axe/front_broken_kubejs_riftsteel.png"
+hash = "81a1aa3543c6fefe8ed2d7f5af631eca0dead86f5ca5244f4f2eafec88eca0cb"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/minotaur_axe/front_kubejs_paradoxium.png"
+hash = "e105aec320b8a25d286a9dcd6d94ba31f0e6199b158858adbd808a247d270a36"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/minotaur_axe/front_kubejs_riftsteel.png"
+hash = "b6872312342c5a68a2981b109b07ce7f189c5c4a926f4228089029a233b5babf"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/large_plate_kubejs_paradoxium.png"
+hash = "7e2b04406cd51cbf6ac3b97124d6a37c93106e320fa205b32ebea83cfdd1bf12"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/large_plate_kubejs_riftsteel.png"
+hash = "77835aa1f86556a4ada70ecbb2d6961b5016edcc8e3404b5f69b136cc11a7ceb"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/maille_kubejs_paradoxium.png"
+hash = "18bda420e90e7bcc400bd75815e70949b7d56c22685520032d587240a006319f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/maille_kubejs_riftsteel.png"
+hash = "3d8171fb63333df95949d8150396933cafef33c20380a6a19a67a7d7ce6782fe"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/repair_kit_kubejs_paradoxium.png"
+hash = "7cecf7904edf7cbfbc81dd66ae74ac1d56eab42f78653f7a324930d224cee5bf"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/repair_kit_kubejs_riftsteel.png"
+hash = "c2d5318f4aafe2d166cbe865721b7bb9e535e10097c79cb3b4e1188006358bc7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/small_blade_kubejs_paradoxium.png"
+hash = "e0fa7d87dcc0e76cb08e44a1ad51f197f4c6b8c87bbb4f5fa8fedcd004d3d9a0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/small_blade_kubejs_riftsteel.png"
+hash = "8e5e0f4da99a061d46227ffa23e62941dbeb0593d8d294e8e8a86a2345c6e0b3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tool_binding_kubejs_paradoxium.png"
+hash = "2a445e59cc998b48cd3c3e2f5f5f9d0f585dbdb05d554b062595acf4667a5d5f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tool_binding_kubejs_riftsteel.png"
+hash = "eb9cb45ee54e7ed8f1d27660f6f66e31a1a9d77bd444c3b86bb83769487c5429"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tool_handle_kubejs_paradoxium.png"
+hash = "16d628f5ece31978f38a412231e84ec253b648b9853f65cd89889953c2420b45"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tool_handle_kubejs_riftsteel.png"
+hash = "69a2d3c2954fcdf88324f127664d152d74cfb0b69b22d76d6d0a5f38b8d5526e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tough_binding_kubejs_paradoxium.png"
+hash = "6f45be9cda88e4e7c10f528e63b62b0b2849bcc071c1f53dff7546ed633040c3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tough_binding_kubejs_riftsteel.png"
+hash = "d3cf416747f295eb05dc2dde538bb76acdb56a90a38815652342c97681601126"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tough_handle_kubejs_paradoxium.png"
+hash = "45b4698855ce4819eb9106a3ddb26800fdefb9b8a0b2d63642260788751ded76"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/parts/tough_handle_kubejs_riftsteel.png"
+hash = "68b0880085dce0512695a3d66e605c4c4eda3a948719a3cdf240539839586f08"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickadze/adze_kubejs_paradoxium.png"
+hash = "83828072fddc2e0c55ad6d733fdeaac7feafa8ed1c269213903e496a248a8f7e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickadze/adze_kubejs_riftsteel.png"
+hash = "640b712a21346e854ebf6a5c37c0c4f43dc39b798c7f81dcefde5f51c40c35fb"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickadze/pick_broken_kubejs_paradoxium.png"
+hash = "38aeb31d5d6ae34021d72c98ae3bffd1ff707af74a7a3376d6909d7feb6d1e5e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickadze/pick_broken_kubejs_riftsteel.png"
+hash = "9be9c7baec2e8502b0555a060aa2755f0ef64eadde1429d013673db16a036e33"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickadze/pick_kubejs_paradoxium.png"
+hash = "b85cc3f107c629831c67fa9b6de5d5ff6b726457f4a9210062e284f9acde7de1"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickadze/pick_kubejs_riftsteel.png"
+hash = "664a8786a0ffdd6027d1d3550c490d64f6ff79254cb9465eb0b233136bb72c69"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/binding_kubejs_paradoxium.png"
+hash = "ace94621f4d25700b9ed9399ebf898d1a63e5808c59b8447ff71e5b6a48ba8dc"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/binding_kubejs_riftsteel.png"
+hash = "ef65c1a9c0013d9d911b61e2176fbbfe5798fad21793e6ff4066648905efd1f8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/handle_kubejs_paradoxium.png"
+hash = "16d980b1dceea9c380373fca0c94fd591c65a7860e87de66be6ad079b4ea25e4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/handle_kubejs_riftsteel.png"
+hash = "9a981a1c0474481e0fe69e48cc77ede7ef63951f8d582d9894aa087284c0586a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/head_broken_kubejs_paradoxium.png"
+hash = "362238b02169338c4076e7f4bdad6fdfbd4cb4d57e8117f292ed6842315eed2d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/head_broken_kubejs_riftsteel.png"
+hash = "5bb0b70bc99cd9b21b292ec839c4a23a5bcef89e7594311b0ec935a7683176b8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/head_kubejs_paradoxium.png"
+hash = "bb8908473dc37b0ed4e5c36e59eb00eb118c1fa2fdfd3510f3362f47ab4b36ec"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/pickaxe/head_kubejs_riftsteel.png"
+hash = "3fd701cc769b71343315d3b1dc3d3b87db79fe3fb7df2890a58ab3f6651ed844"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/accessory_kubejs_paradoxium.png"
+hash = "a4717e43509b5971abb750caf724d8553579bb21abb3426d80b1fb85ef5a1a38"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/accessory_kubejs_riftsteel.png"
+hash = "6169c9de988646565a91096433988ed09624ec57199b7641987d3c5338f38f74"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/binding_kubejs_paradoxium.png"
+hash = "9655dcd1643d6e6c9cc1201abcd97085452ddc335343585fdf62296430a68b4f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/binding_kubejs_riftsteel.png"
+hash = "cd1a2f0b3d4f67824bb115b93ea6124d8c429c450a585b30a7eef8e8ca354659"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/handle_kubejs_paradoxium.png"
+hash = "be5357d71ce221e98921a0cd6feeec0f29121ee83363c6ad932ee569e2f79598"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/handle_kubejs_riftsteel.png"
+hash = "f8c5a1c339badc946d1de2a4574d10bcd89443e42295ab6b0ee1c7464a56c554"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/head_broken_kubejs_paradoxium.png"
+hash = "05c9fe99a2ce72fa2c7c6c21558bb56cd77e7933be9b97e392e73127966d6492"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/head_broken_kubejs_riftsteel.png"
+hash = "b0f44880d8ccb0c13d3cc5652741757fdee48480bacff8d53e6c6b733c8d9151"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/head_kubejs_paradoxium.png"
+hash = "a22efc218ae98af0998b13eed2e56ec82b33269d04313ffea022b7768e545ec5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/head_kubejs_riftsteel.png"
+hash = "f14af19620b10e0a30180a2a8df0a576e32788d297bbd7f0182bf91bbcab6e8f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/accessory_kubejs_paradoxium.png"
+hash = "21d6ed11b8b2ecef2d68366d71a3292ab8f9a520eb757814eb2e1d2545b7b7a2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/accessory_kubejs_riftsteel.png"
+hash = "ec177a482f597ce7084dff7e9ef89f68965c0eca7a09d4cc8cd705a7e361a919"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/binding_kubejs_paradoxium.png"
+hash = "d54d05c65fac67c14d4a0a33ed1ea59beec576eda8aa7eef6a0d4487868244ed"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/binding_kubejs_riftsteel.png"
+hash = "f56916801834b8384abbdbd7a33a1ef4578538b07c360fc5b04f61cd5333c6fc"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/handle_kubejs_paradoxium.png"
+hash = "2e735313f26f12d571ea7e2ebb12a3660cbaf065a051087a187dfc0f7f425aa4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/handle_kubejs_riftsteel.png"
+hash = "9962560198ffca5805f2a9bba23383330317cb103b3d68bc88017ec1922a14ad"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/head_broken_kubejs_paradoxium.png"
+hash = "9fb7adaf5dc27f384692ce5203d6fcd22c34668e99dd7d9017ddc1f14ea9e363"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/head_broken_kubejs_riftsteel.png"
+hash = "53ec6016eb0a229e18c38a03b5edc3b96700e9afe650ecc094053b589b5eda2b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/head_kubejs_paradoxium.png"
+hash = "51ac817aa710fd9b2cb05e53f15f51146d3a661bb4c98df867c3920a3d31b996"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/scythe/large/head_kubejs_riftsteel.png"
+hash = "37831e2759e481144dd44356e2ef37f101f38a7ce4c3e9fd91ae8ca0132999a5"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/back_broken_kubejs_paradoxium.png"
+hash = "52c59290e87794edd24df590301d2d710df6f933242e8efa7cbb825002034783"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/back_broken_kubejs_riftsteel.png"
+hash = "99cd1cffd7e929337b9db1b9915b39956ccde0d70df461e7b3e639664d70a592"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/back_kubejs_paradoxium.png"
+hash = "6009731db949eee349ec3da8f1bb09da3e020af10fba0049df0b6da958ceb9a4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/back_kubejs_riftsteel.png"
+hash = "b76a8c395bdbe97131f4727ed1e25c957ed1ecd1212b99191d5889e5adf2ba5e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/front_broken_kubejs_paradoxium.png"
+hash = "6847c5fc25ea8f563c5a8f1d80e6710f9f137a329816d7a476f00143d56dfc0d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/front_broken_kubejs_riftsteel.png"
+hash = "67a5e331818fcf18706ab05917c4cc1b1ee9963e732cd7249523ca074e67d7dc"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/front_kubejs_paradoxium.png"
+hash = "6242d6fda1153c1178cccb12945fb05efc48065373dcfefe3c12885f0527ed65"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/front_kubejs_riftsteel.png"
+hash = "7d2c44aba77ad985d713948f627e07864951a74b670d6b07ee9c79842942b2c3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/handle_kubejs_paradoxium.png"
+hash = "c89c580be9a84954795527270d35efce4e3d1cc6462baf1e1d6f77aae33daa88"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/handle_kubejs_riftsteel.png"
+hash = "19065d9fdd0627de95c7b2d48ed14b13c23af24626875a4cdfb251231af87c33"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/head_broken_kubejs_paradoxium.png"
+hash = "695d5d081781238e100ee059054bd114def735a326e94459ad50c8c669f384af"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/head_broken_kubejs_riftsteel.png"
+hash = "941449133a8ac266e6a1d2f44b683c3318d2cf24a78cc6cb8194183d5d845f74"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/head_kubejs_paradoxium.png"
+hash = "9557162435ee246c4e47e0af61bf131bb330f831950042282d6458cb4f92c67b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/head_kubejs_riftsteel.png"
+hash = "2b13582ce9b28fe572728ad8b122f6d1b6cf648fb764bb4ff19dc9d71d3e1d49"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/back_broken_kubejs_paradoxium.png"
+hash = "b82de963d93f54af37f179894b4aaf364fcf8037cff4e62908161b63d5d9f59e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/back_broken_kubejs_riftsteel.png"
+hash = "ca99971b942d7683f3e7203820db2145124f7dd4c68fac3c672c64f850b53404"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/back_kubejs_paradoxium.png"
+hash = "0852c5914f8b0835f5d473211fa2d3f1ea07e67ba5f35ade5a54261a57f72e64"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/back_kubejs_riftsteel.png"
+hash = "fc202a8cc072ae66e31ea4e0fb47a941736afff7d1fcc0940b09b26f9e3027ca"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/front_broken_kubejs_paradoxium.png"
+hash = "acfaa712214248ea68d9771dd523d954988a9dd7f2be67de1bca09820de739a1"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/front_broken_kubejs_riftsteel.png"
+hash = "02c315ca5a01224df5bd853966956b130b155b50d84547239379cf0629bb187b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/front_kubejs_paradoxium.png"
+hash = "1a0539c869ec92a631a564a435f7a21c9e5225cd1e01dd625c801313b09b23da"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/front_kubejs_riftsteel.png"
+hash = "92c91d2ebb3e449844763d4eed567141b6435d79a616017908562d48edf54b39"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/handle_kubejs_paradoxium.png"
+hash = "cb628913afdfd13d30dee424dff82427d485a2cdf1a4c6de97d14bbacd6c9d9d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/handle_kubejs_riftsteel.png"
+hash = "cb47df3c3eb68564a077e95ad59feac27d6a4613e897af4977305a71acb09d14"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/head_broken_kubejs_paradoxium.png"
+hash = "af1db8e1431da17ef56d5096328b154d7f028940361c2256fc09401f55cd0520"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/head_broken_kubejs_riftsteel.png"
+hash = "b338fdc329d62c7b4985ab8ab4e8f7b54cf29940cb0b50be2b9164b021a1dfde"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/head_kubejs_paradoxium.png"
+hash = "8eb085b163ec63f2cc7a09b3f6d4844d789e54fdd0d14ded16109acec9777773"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sledge_hammer/large/head_kubejs_riftsteel.png"
+hash = "6ac8ef0453e7b9840ee2169affd86edc642d1c0aa2cd190c4f6b32a12dbd8489"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/barrel_1_kubejs_paradoxium.png"
+hash = "d93010b2e3ae09b502e2cec5c3ab7ee19b0bd4da6f74d675da3980823c45dd75"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/barrel_1_kubejs_riftsteel.png"
+hash = "c771cce2268b17c0cc325e9787c73dbbd80f21719b43315d9e2c99f6caedaf50"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/barrel_2_kubejs_paradoxium.png"
+hash = "494abb2a85ee18f36f122dd3040343ddf6ec808c7afd869388481c85f7171bd0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/barrel_2_kubejs_riftsteel.png"
+hash = "8294e581959ffe67ac45eeec77342b9c5cea54b5c514835efc3b17e5f4b4fcf4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/barrel_kubejs_paradoxium.png"
+hash = "5f7a0aa0d03d6fd1130cc2f0e03d4f54555a2f8a2aadbfdaa4d82ec4e2de4c19"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/barrel_kubejs_riftsteel.png"
+hash = "b89f522b664e15a5fd4afb3f7ee177d1eaa798e4c0d9f6bb8f9ed96037659f09"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/blade_broken_kubejs_paradoxium.png"
+hash = "2fc122d2073fb8729d16dfaa9b55c5c661eab902adef21731977281ce65c9cab"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/blade_broken_kubejs_riftsteel.png"
+hash = "26e9c593fdc4a865de75f72593969f8ac8510e84b07dee5f095cd7f7c5af029b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/blade_kubejs_paradoxium.png"
+hash = "9255955c936399f026ddc178d736acea051f2574da4561c3a22a405d9a8d110b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/blade_kubejs_riftsteel.png"
+hash = "fc524b03167cd4c16a767260487e471726c75759c77dd90c1ef8fac33d7820a1"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/handle_kubejs_paradoxium.png"
+hash = "533c037f791c88ea60b4636d9e342feeb8fae73ae7811392c4d23704650c3500"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/swasher/handle_kubejs_riftsteel.png"
+hash = "203c5ff36cc2dcb1ffec6de4bb5f4ed3815c336e04bb9c67fafef54359704611"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/blade_broken_kubejs_paradoxium.png"
+hash = "24b7de6ab0ab5192c5f9804ba59e1a62c788d212f889195bcbbb3d43033e046f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/blade_broken_kubejs_riftsteel.png"
+hash = "9314e3b33188a212aecc117e0d954abc73dc68a35d491b8f212311a79230a579"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/blade_kubejs_paradoxium.png"
+hash = "e1a77133cea194861d3e96e2539b14f9d2ac1c96ce7c1840d0813eaa04caa05a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/blade_kubejs_riftsteel.png"
+hash = "8d83c6be6e00bfb96f3663638e32e93d15d1df316076c20ca40c97d04ff4e3af"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/guard_kubejs_paradoxium.png"
+hash = "bfad4f0bf1f68f604c0520cb1a9aa78f3f26a087fa3b81ff7bee75673e8c9291"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/guard_kubejs_riftsteel.png"
+hash = "f6b8547fa6cdff4188d8fbf0cc432786c01fd9fd8cd1042f45a85813df932508"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/handle_kubejs_paradoxium.png"
+hash = "34da4bc666142f69dbd47bd1bd2462eab302f386de79fc17b0d5793faf11a282"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/sword/handle_kubejs_riftsteel.png"
+hash = "b87dd5fce3fcdb2f7e63e630abed2fcc1c9583fbb8bf80550e4a01fa9591e3d9"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/front_broken_kubejs_paradoxium.png"
+hash = "d277b8562a9f7d9518f1a2ec4b1d70086b5b10e5cbe710025326a15d45d5ed30"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/front_broken_kubejs_riftsteel.png"
+hash = "1ca183fc55c8bf8582ddd96fc789b6bb2645c68182bcb01ede0c1a6ecf35f37a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/front_kubejs_paradoxium.png"
+hash = "74733395bdce8e03f24f8b8a3c103482912fa7e09dd6a66245907a235a482d8c"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/front_kubejs_riftsteel.png"
+hash = "f0a9dad8c920f4006061766932092beb23e7359312286311e2af5ced1b6970f7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/grip_kubejs_paradoxium.png"
+hash = "f97b30bf96dd6bd62710401e5856f5bcdbee91306cd9de801b761c38dae71623"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/grip_kubejs_riftsteel.png"
+hash = "d786184f0bf544eb7ac342eb88a0bc30e73c075a02a3643b3893ce50a1136f97"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/handle_kubejs_paradoxium.png"
+hash = "1286465f64bd0710524b730837ef2b88c901c62c6df3801bf9a38f5092c4cfb3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/handle_kubejs_riftsteel.png"
+hash = "d891162b69391f30316aac71ad417a39b904f62665ad1b4fb1d1ca70c9115955"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/head_broken_kubejs_paradoxium.png"
+hash = "840791b4ea12746961c1e9c69a07b1c694ac53800605ce829142f360afb21823"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/head_broken_kubejs_riftsteel.png"
+hash = "efc35e649c290b8fceeef1aa982a42270c688e1d2ac59674bbe2574ff6f24a52"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/head_kubejs_paradoxium.png"
+hash = "5ec841ff1ed8bd8207cf1fd313388ffb1c032229b78b423f4002fee777b23ac7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/head_kubejs_riftsteel.png"
+hash = "5ec0c46146ea02d72774e1835810cb332ec4d52bd4406b7dc59e2933dbb92b9a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/front_broken_kubejs_paradoxium.png"
+hash = "0d238254acce75eb34ba3284a5bdd8413e45b9ec7b4a579dba62054cdf067335"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/front_broken_kubejs_riftsteel.png"
+hash = "e48ccfa61231984234409afae2a9355be1b57ef4c99767e03555c324942d3654"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/front_kubejs_paradoxium.png"
+hash = "f35a2ad055df287ef3623ff3c6b13ebb6c0e2567b543918b96556ae5fea41352"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/front_kubejs_riftsteel.png"
+hash = "92f33dcc87e2a94a89ce4c1baf135444ae8a5e5ea7b6559998820550b010dbe8"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/grip_kubejs_paradoxium.png"
+hash = "19c70354f2a4ac44d2fdcfff8384762622fbdf6d327133c8f3eb5db5e47d89d2"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/grip_kubejs_riftsteel.png"
+hash = "1189eb3216591db8c2f9b7913fb4aad02420f0dcedd88dc448dcb280f09a5692"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/handle_kubejs_paradoxium.png"
+hash = "feec29ce60df4b46c8abb1e04e0d059aef7926745db24ae574cda12bbe8f4fc4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/handle_kubejs_riftsteel.png"
+hash = "6d3f11dcc5fc02a4f650fe2603d65d22127ee1cb0739ef2c9dd8c36102efa178"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/head_broken_kubejs_paradoxium.png"
+hash = "081b7e22e54c4b1294739ce1ae61b45e88ab7b8b7a646fffa3fb595f36f6ee9e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/head_broken_kubejs_riftsteel.png"
+hash = "8758b3f81bbd1feaf24587457d47c1edaa9e97824950e056e2d4c7a93e409546"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/head_kubejs_paradoxium.png"
+hash = "91aad373b7c381cce048ce02491800585cf0f119a568cf3bc380e906bb67eab0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/vein_hammer/large/head_kubejs_riftsteel.png"
+hash = "b60254daf135af45e553e701cbf8f811713f93f9d6064bdf2384430f42e396b7"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/war_pick/body_kubejs_paradoxium.png"
+hash = "b02e793d7f1273017403fe5cd882ec3d81e2a020c4a1ccab37998b136772b3f1"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/war_pick/body_kubejs_riftsteel.png"
+hash = "2a628e93061fae2087be7e601fcbf139f683429f5440d70a132df0e78d6445cd"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/war_pick/limb_kubejs_paradoxium.png"
+hash = "1061b093b32a5b456295c58201412a4b3d6f7f66e9f00dcf6663b84835948ec3"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/item/tool/war_pick/limb_kubejs_riftsteel.png"
+hash = "a6167ce40d213f607db4f12648f0ca53916aeb3be40e88cb364200c9e4bc2571"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/maille_armor_kubejs_paradoxium.png"
+hash = "533633d2c7252df1c19f9e87a8e2cde450fe81c43e608178fb737dd4b532048a"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/maille_armor_kubejs_riftsteel.png"
+hash = "0e72313cf7d4dac567970589dac4ce92bf49238dd6dcdbe66ba8e53968c6cca0"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/maille_leggings_kubejs_paradoxium.png"
+hash = "2e5a35cf5e319d51d38b01dd4353cb05a6e474ceba0973c386b70fd11d3909b4"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/maille_leggings_kubejs_riftsteel.png"
+hash = "ba4795dc828fc11565f4b2f880d349c84025f44ee05e69f47a9373aaa7396564"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/maille_wings_kubejs_paradoxium.png"
+hash = "956f838f04ef01ad12376da5ed11f64471c3009cb3f82d69246275df97b41e51"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/maille_wings_kubejs_riftsteel.png"
+hash = "977c5d9c885338d8eb6a474a8d40b73821c1ac413eb6dad35dff571b737f319f"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/plating_armor_kubejs_paradoxium.png"
+hash = "1ae63cdb9887653073bfd9297ec17892464e0add54e0bd92b5a0b0339772554d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/plating_armor_kubejs_riftsteel.png"
+hash = "e2d3c9239634f2d5c3871853d7cf20a218677857cb3e6bd5c8ca41dc8d785b2e"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/plating_leggings_kubejs_paradoxium.png"
+hash = "e72b61b493eb81307715eb64efbdae611dd92f6bc8b367f1e4eb025a65c9812b"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/plate/plating_leggings_kubejs_riftsteel.png"
+hash = "34eb1e3873475620cb9de0f9655561b3d9933f27f52278857d3f11b193788097"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/travelers/metal_armor_kubejs_paradoxium.png"
+hash = "a6b4c359d12c9a06d042f12f02d27f3283714a0699f768eed489bc6361042326"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/travelers/metal_armor_kubejs_riftsteel.png"
+hash = "00b9bf93258b63ee639eb0c9f56087f04e21e30e7269f33a51b8b68407908d9d"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/travelers/metal_leggings_kubejs_paradoxium.png"
+hash = "4d47ac999b08f639710ee85c7ff47c35d477c0ec456bafa02f8da2581166e250"
+
+[[files]]
+file = "kubejs/assets/tconstruct/textures/tinker_armor/travelers/metal_leggings_kubejs_riftsteel.png"
+hash = "67886505712ecc5772808f4bfa3585ab948e048e00e6fc6d64ebaac6482bc379"
+
+[[files]]
 file = "kubejs/assets/waystones/blockstates/black_sharestone.json"
 hash = "048f8de9df91791be1ded5dca2f1c0c624ee149f650eb03b6c90a45a62ea951b"
 
