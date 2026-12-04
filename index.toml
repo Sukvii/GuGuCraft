@@ -11350,7 +11350,7 @@ hash = "05583b5b15b2d4d068ec2310660cd2a84cfd250517734b409eb3f7bf1d9c0897"
 
 [[files]]
 file = "kubejs/server_scripts/expedition/buyer.js"
-hash = "2880caf4dc5295cd64a208378660e90e8cc15445fdb6723d615184d46026a265"
+hash = "6d62b6a58716861de90831a97a6c87f2b1cec366188182455b15d42e9d50bbfe"
 
 [[files]]
 file = "kubejs/server_scripts/expedition/ore_loot.js"
