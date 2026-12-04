@@ -365,6 +365,10 @@ file = "config/create-server.toml"
 hash = "c2fce277b3911aa3ef8c9e2e638eaff2c1790ecd8504b2d5280286d2f7946bac"
 
 [[files]]
+file = "config/easy_npc/skin/humanoid/institute_appraiser_skin.png"
+hash = "f8b304b370925be8d10e3ece4ad4fbbabb902d55b16d21f15cdc38c712d15d57"
+
+[[files]]
 file = "config/emendatusenigmatica-startup.toml"
 hash = "82d01549975b0661b4e9422dcd53e0cc60832e4c2c9ca54e1aa369978ae235d1"
 
