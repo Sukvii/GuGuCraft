@@ -19,6 +19,8 @@
     "kubejs:vein_resonator": { "weight": 0.5 },
     "kubejs:bounty_tracker": { "weight": 0.5 },
     "kubejs:vault_keycard": { "weight": 0.2 },
-    "kubejs:extraction_keycard": { "weight": 0.2 }
+    "kubejs:extraction_keycard": { "weight": 0.2 },
+    "#tconstruct:modifiable/armor/worn": { "weight": 2 },
+    "#tconstruct:modifiable/held": { "weight": 1 }
   }
 }
