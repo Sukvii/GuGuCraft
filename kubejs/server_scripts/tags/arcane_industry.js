@@ -20,3 +20,10 @@ ServerEvents.tags('item', event => {
         'kubejs:alchemical_frame'
     ])
 })
+
+// Optional node "Compound Ore" (recipes/arcane_industry/compound_ore.js): the drill and fluid drill of Create Ore Excavation 1.6.8 only accept drill heads in
+// createoreexcavation:drills; both compound veins are drilled with any head in kubejs:compound_ore_drills (the Arcane Drill, and F5's Resonant Drill with its own x4 recipes)
+ServerEvents.tags('item', event => {
+    event.add('createoreexcavation:drills', 'kubejs:arcane_drill')
+    event.add('kubejs:compound_ore_drills', ['kubejs:arcane_drill', 'kubejs:resonant_drill'])
+})

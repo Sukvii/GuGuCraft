@@ -86,6 +86,25 @@ const ARCANE_LOCKS = {
         'create:mechanical_crafting': ['guguaddons:mechanical_crafting/dormant_sculk_seal'],
         'lychee:block_interacting': ['guguaddons:lychee/block_interacting/ritual/warden_seal']
     },
+    // Optional node "Compound Ore" below the M11 Fluid Drill (recipes/arcane_industry/compound_ore.js). Drilling recipes are not a supported type (item locks below);
+    // the Theurgy steps cannot be locked either, but their inputs only come from the locked steps. Smelting / smoking locks only cover the fans: furnaces rely on the crushed ore item lock
+    compound_ore: {
+        'create:mechanical_crafting': ['guguaddons:mechanical_crafting/arcane_drill'],
+        'create:crushing': ['guguaddons:crushing/crushed_compound_ore', 'guguaddons:crushing/crushed_nether_compound_ore'],
+        'minecraft:smelting': ['guguaddons:smelting/iron_from_crushed_compound_ore', 'guguaddons:smelting/iron_from_crushed_nether_compound_ore'],
+        'minecraft:smoking': ['guguaddons:smoking/coal_from_crushed_compound_ore'],
+        'create:splashing': ['guguaddons:splashing/copper_from_crushed_compound_ore', 'guguaddons:splashing/quartz_from_crushed_nether_compound_ore'],
+        'create:mixing': [
+            'guguaddons:mixing/zinc_from_crushed_compound_ore', 'guguaddons:mixing/redstone_from_crushed_compound_ore',
+            'guguaddons:mixing/gold_amalgam', 'guguaddons:mixing/gold_from_gold_amalgam'
+        ],
+        'guguaddons:vacuumizing': ['guguaddons:vacuumizing/lapis_from_crushed_compound_ore'],
+        'guguaddons:centrifugation': ['guguaddons:centrifugation/crushed_compound_ore', 'guguaddons:centrifugation/crushed_nether_compound_ore'],
+        'guguaddons:pressurizing': [
+            'guguaddons:pressurizing/diamond_from_coal_block', 'guguaddons:pressurizing/diamond_from_crushed_nether_compound_ore',
+            'guguaddons:pressurizing/ancient_debris_from_debris_concentrate'
+        ]
+    },
     incubation: {
         'create:mechanical_crafting': ['guguaddons:mechanical_crafting/incubator'],
         'lychee:block_interacting': [
@@ -177,6 +196,12 @@ const ARCANE_ITEM_LOCKS = {
     wixie: ['ars_nouveau:wixie_charm'],
     mercury: ['kubejs:alchemical_frame'],
     enchanting_apparatus: ['ars_nouveau:enchanting_apparatus', 'kubejs:dormant_arcane_core', 'ars_nouveau:arcane_core'],
+    // The drill head and both raw ores gate the unlockable drilling; the intermediates only come from locked recipes. Tailings are waste and not locked
+    compound_ore: [
+        'kubejs:arcane_drill', 'kubejs:raw_compound_ore', 'kubejs:raw_nether_compound_ore',
+        'kubejs:crushed_compound_ore', 'kubejs:crushed_nether_compound_ore',
+        'kubejs:heavy_concentrate', 'kubejs:debris_concentrate', 'kubejs:gold_amalgam'
+    ],
     heart_of_the_deep: [
         'kubejs:blank_seal', 'kubejs:uncharged_source_seal', 'kubejs:source_seal',
         'kubejs:dormant_sculk_seal', 'kubejs:sculk_seal',

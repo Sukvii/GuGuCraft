@@ -27,6 +27,19 @@ StartupEvents.registry('item', event => {
     event.create('alchemy_seal').displayName('Alchemy Seal').glow(true).craftingRemainingItem(keepSealSelf)
     event.create('warden_seal').displayName('Warden Seal').glow(true).craftingRemainingItem(keepSealSelf)
 
+    // Optional node "Compound Ore" below the M11 Fluid Drill (stage compound_ore; recipes in server_scripts/recipes/arcane_industry/compound_ore.js, veins in tech/ore.js).
+    // The Arcane Drill is rendered with kubejs:textures/entity/drill/arcane_drill.png once mounted on a drill; its tags are in server_scripts/tags/arcane_industry.js
+    event.create('arcane_drill').displayName('Arcane Drill').maxStackSize(1)
+    event.create('raw_compound_ore').displayName('Raw Compound Ore')
+    event.create('crushed_compound_ore').displayName('Crushed Compound Ore')
+    event.create('raw_nether_compound_ore').displayName('Raw Nether Compound Ore')
+    event.create('crushed_nether_compound_ore').displayName('Crushed Nether Compound Ore')
+    // Centrifuge products shared by both ores (the Debris Concentrate only comes from the Nether one)
+    event.create('heavy_concentrate').displayName('Heavy Concentrate')
+    event.create('debris_concentrate').displayName('Debris Concentrate')
+    event.create('tailings').displayName('Tailings')
+    event.create('gold_amalgam').displayName('Gold Amalgam')
+
     // Sequenced assembly transitional items: the ID is incomplete_<result ID>. The few that reuse the starting block model declare a parent in assets/kubejs/models/item
     event.create('incomplete_unattuned_essence', 'create:sequenced_assembly').displayName('Incomplete Unattuned Essence')
     event.create('incomplete_inscribed_draft', 'create:sequenced_assembly').displayName('Incomplete Inscribed Draft')

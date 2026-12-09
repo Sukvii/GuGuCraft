@@ -291,5 +291,17 @@
   "modifier.kubejs.rift_expansion.description": "每级提供一个强化槽（最多 2 级），材料扩展矩阵只能从副本带出。",
   "message.kubejs.expedition_buyer.sold": "成交，共 %s¤。",
   "message.kubejs.expedition_buyer.nothing": "\"这些我不收。带点失联分部的好东西来。\"",
-  "message.kubejs.expedition_buyer.unextracted": "还没带出副本的战利品不能出售。"
+  "message.kubejs.expedition_buyer.unextracted": "还没带出副本的战利品不能出售。",
+
+  "item.kubejs.arcane_drill": "奥术钻头",
+  "item.kubejs.raw_compound_ore": "复合原矿",
+  "item.kubejs.crushed_compound_ore": "复合矿砂",
+  "item.kubejs.raw_nether_compound_ore": "下界复合原矿",
+  "item.kubejs.crushed_nether_compound_ore": "下界复合矿砂",
+  "item.kubejs.heavy_concentrate": "重质精矿",
+  "item.kubejs.debris_concentrate": "残骸精矿",
+  "item.kubejs.tailings": "尾矿",
+  "item.kubejs.gold_amalgam": "金汞齐",
+  "kubejs.vein.compound_ore": "复合矿脉",
+  "kubejs.vein.nether_compound_ore": "下界复合矿脉"
 }
