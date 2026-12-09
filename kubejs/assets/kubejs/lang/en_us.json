@@ -55,6 +55,9 @@
   "modifier.kubejs.rift_expansion": "Rift Expansion",
   "modifier.kubejs.rift_expansion.flavor": "Room for one more idea",
   "modifier.kubejs.rift_expansion.description": "Grants an upgrade slot per level (up to 2 levels). Made from Expansion Matrices found on expeditions.",
+  "modifier.kubejs.rift_plating": "Rift Plating",
+  "modifier.kubejs.rift_plating.flavor": "One more layer holds",
+  "modifier.kubejs.rift_plating.description": "Grants a defense slot per level (up to 2 levels) without taking a slot itself; armor only. Made from Overlimit Cores found on expeditions.",
   "message.kubejs.expedition_buyer.sold": "Sold for %s¤.",
   "message.kubejs.expedition_buyer.nothing": "\"Nothing I want there. Bring me finds from the lost branch.\"",
   "message.kubejs.expedition_buyer.unextracted": "Loot that has not been extracted yet cannot be sold."

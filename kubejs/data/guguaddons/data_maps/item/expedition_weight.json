@@ -10,6 +10,8 @@
     "kubejs:gugu_commemorative_badge": { "weight": 2 },
     "kubejs:gugu_bird_figurine": { "weight": 2 },
     "kubejs:expansion_matrix": { "weight": 1 },
+    "kubejs:overlimit_core": { "weight": 1 },
+    "kubejs:greater_overlimit_core": { "weight": 1 },
     "kubejs:branch_coordinates_t2": { "weight": 0.5 },
     "kubejs:branch_coordinates_t3": { "weight": 0.5 },
     "kubejs:appraisal_chip": { "weight": 0.5 },

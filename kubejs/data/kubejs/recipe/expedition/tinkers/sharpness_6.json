@@ -1,0 +1,23 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "kubejs:overlimit_core"
+    },
+    {
+      "item": "kubejs:paradoxium_ingot"
+    },
+    {
+      "item": "kubejs:paradoxium_ingot"
+    }
+  ],
+  "level": {
+    "min": 6,
+    "max": 6
+  },
+  "result": "tconstruct:sharpness",
+  "tools": {
+    "tag": "tconstruct:modifiable/melee"
+  }
+}

@@ -129,6 +129,22 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "kubejs:greater_overlimit_core",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
           "name": "kubejs:vault_keycard",
           "weight": 1
         }

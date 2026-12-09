@@ -24,10 +24,11 @@ ServerEvents.tags('item', event => {
     event.add('guguaddons:expedition_rarity/epic', [
         'kubejs:gugu_commemorative_badge', 'kubejs:institute_trophy', 'kubejs:paradoxium_ingot',
         'kubejs:branch_coordinates_t2', 'kubejs:safecracker_module', 'kubejs:vein_resonator', 'kubejs:bounty_tracker',
-        'kubejs:control_room_log', 'kubejs:vault_index', 'kubejs:custody_ledger'
+        'kubejs:control_room_log', 'kubejs:vault_index', 'kubejs:custody_ledger', 'kubejs:overlimit_core'
     ])
     event.add('guguaddons:expedition_rarity/legendary', [
-        'kubejs:gugu_bird_figurine', 'kubejs:branch_coordinates_t3', 'kubejs:expansion_matrix'
+        'kubejs:gugu_bird_figurine', 'kubejs:branch_coordinates_t3', 'kubejs:expansion_matrix',
+        'kubejs:greater_overlimit_core'
     ])
 })
 

@@ -36,6 +36,10 @@ StartupEvents.registry('item', event => {
 
     // Slot material for the expedition-only Tinkers' slot modifier (D4 class 2)
     event.create('expansion_matrix').displayName('Expansion Matrix')
+    // Overlimit materials (D4): sharpness and power past their cap, Rift Plating's defense slots.
+    // The plain core drops in tier 2 runs, the greater one in tier 3 runs.
+    event.create('overlimit_core').displayName('Overlimit Core')
+    event.create('greater_overlimit_core').displayName('Greater Overlimit Core')
 
     // Valuables (D4 class 3, D11): unstackable
     event.create('lab_notebook').displayName('Lab Notebook').maxStackSize(1)
