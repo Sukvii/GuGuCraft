@@ -3,10 +3,10 @@ RecipeViewerEvents.removeEntries('item', event => {
     event.remove('kaleidoscope_cookery:tomato')
     event.remove('farmersdelight:rice')
     event.remove('pantographsandwires:iron_rod')
-    event.remove('kubejs:incomplete_kinetic_mechanism')
-    event.remove('kubejs:incomplete_arcane_mechanism')
-    event.remove('kubejs:incomplete_deduction_casing')
-    event.remove('kubejs:incomplete_oula_ingot')
+    // Sequenced assembly transitional items (kubejs:incomplete_*); startup_scripts/creative_tab.js hides them from the creative tab too
+    Ingredient.of('/^kubejs:incomplete_/').itemIds.forEach(id => {
+        event.remove(id)
+    })
     Ingredient.of('/^create_ae2recipes:.*$/').itemIds.forEach(id => {
         event.remove(id)
     })

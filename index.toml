@@ -8210,7 +8210,7 @@ hash = "3a2d644d14c6a8983d50173a5598b96135b81464bc19be48a9c4da0c327b38b4"
 
 [[files]]
 file = "kubejs/client_scripts/emi_removal.js"
-hash = "b5d9f9e81fd036d0f1574fc6ccd11fec72d0cb2108cf90bdffe4ee181613ca7c"
+hash = "f6628518bc1bd99fbb7820786637acee44d40e5dd9db65d7baa7e60011f49b40"
 
 [[files]]
 file = "kubejs/client_scripts/jsconfig.json"
@@ -9711,6 +9711,10 @@ hash = "c8a3e9637c8c9abfc59318345479f79580bbf1ff0ec69fc079958009693acacd"
 [[files]]
 file = "kubejs/startup_scripts/arcane_industry/sculk_spreader.js"
 hash = "69df9dbec1b1c5033949bd5ddf78c7cdfc96cc59a1977eac0ec810e0cc7841e5"
+
+[[files]]
+file = "kubejs/startup_scripts/creative_tab.js"
+hash = "bf1e66da7572f781dc63304276a42e4f14ccfaddacd9e838d6ea3f41a61cc32e"
 
 [[files]]
 file = "kubejs/startup_scripts/ee_integration/10_ore_sound_fix.js"
