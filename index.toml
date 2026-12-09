@@ -11070,7 +11070,7 @@ hash = "090ca350e0874c44d728a55624f928ed897c204232efdd79dde0f7a447a8fef9"
 
 [[files]]
 file = "kubejs/data/guguaddons/expedition_theme/research_branch.json"
-hash = "cf90bf0c332ba5d1ee703f4f195a71492a5319550b2cff152531fc9990155df8"
+hash = "9c934da3faf44ed7e5f48cf935b80fbc5b65bd311adec63bc7a3981cf6446490"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_1.json"
