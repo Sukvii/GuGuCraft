@@ -40,7 +40,8 @@ ServerEvents.recipes(event => {
     for (const [result, part] of [
         ['kubejs:appraisal_chip', 'minecraft:amethyst_shard'],
         ['kubejs:beacon_chip', 'minecraft:compass'],
-        ['kubejs:chrono_chip', 'minecraft:clock']
+        ['kubejs:chrono_chip', 'minecraft:clock'],
+        ['kubejs:safekeeping_chip', 'minecraft:chest']
     ]) {
         event.recipes.create.sequenced_assembly([result], 'create:brass_sheet', [
             event.recipes.create.deploying(chip, [chip, part]),

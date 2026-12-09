@@ -5150,7 +5150,7 @@ hash = "3e734754740ae0497eb912d67ea592e704c2a6c4f9ed760f8cd4a3d6fbe184e6"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/zh_cn.json"
-hash = "fea55df733f9fdf34584be4d0b07374181e5269eb20708c5af3728147de80cd3"
+hash = "ae9f6fb32e124e9aad4d2da138134ffe01df3d09757184154fabc6c32e80dbc7"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/alchemical_frame.json"
@@ -5673,6 +5673,10 @@ file = "kubejs/assets/kubejs/textures/item/chrono_chip.png"
 hash = "5b13d2c91bdfca0ff07c95b22ec1e4b4510c6016743e942a43c80ab918ff1078"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/control_room_log.png"
+hash = "6aaf54a788e9266771167dde751888d2f270a716ddb6e9b9bdced98c7db182ee"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/crushed_compound_ore.png"
 hash = "35b899a95e35de335cd48b8655bc82c64012dd8725f55f73482daa3cce80b655"
 
@@ -5695,6 +5699,10 @@ hash = "72d26d8ed33fec514a52c95497f1de784b2fd1539a2366bcdce4391a789a1157"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/crushed_raw_riftsteel.png"
 hash = "f6cdab5dcc09c96c4e596bb1ec25a42cba169fdf324e286387b7660a6b1d3dfa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/custody_ledger.png"
+hash = "6aaf54a788e9266771167dde751888d2f270a716ddb6e9b9bdced98c7db182ee"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/debris_concentrate.png"
@@ -5953,6 +5961,10 @@ file = "kubejs/assets/kubejs/textures/item/safecracker_module.png.mcmeta"
 hash = "d3029d2e6e368627b43f8d4ae519cd9bc289b8c9399927b352a123ee9ccb4005"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/safekeeping_chip.png"
+hash = "eaaf6e29a5acb7e06b3771ebbac18bdd0372f78e860e06690f9b34985bc2306e"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/salted_blank_seal.png"
 hash = "581a7d01392fc240a84b5b0d8b1faf7c0c71b845af82a8d4efc00d6a15d12eb7"
 
@@ -6043,6 +6055,10 @@ hash = "cbef3a810587ec7549a5535c3e3c2e3037bd10aeb777825432849a31589f2c15"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/uncharged_source_seal.png"
 hash = "e36a911821abcb53e1d900cede5239adc1ae746dcf5746a1c0045f1bf68bcd3e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/vault_index.png"
+hash = "6aaf54a788e9266771167dde751888d2f270a716ddb6e9b9bdced98c7db182ee"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/vault_keycard.png"
@@ -11042,7 +11058,11 @@ hash = "bb7279f150a5e0dccf91708b6f9a24fe3f062bee4b15fef01078903a314a7a49"
 
 [[files]]
 file = "kubejs/data/guguaddons/data_maps/item/expedition_weight.json"
-hash = "7a3f1e9b5e1972de4a9afecb7a153108a0b89282aed4589d3f1e3d1dd8c4ffdb"
+hash = "b16f603ab2c692a2b00f78d0cb3b8e5ca639294000f773efeb464d480f33f895"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/boss_room_intel.json"
+hash = "c5bf1f1213130528fa258eab8e856667b3e7d259b4d6d69ee7f5baa37b4cf7e9"
 
 [[files]]
 file = "kubejs/data/guguaddons/expedition_modifier/elite_hunt.json"
@@ -11069,20 +11089,32 @@ file = "kubejs/data/guguaddons/expedition_modifier/rich_veins.json"
 hash = "090ca350e0874c44d728a55624f928ed897c204232efdd79dde0f7a447a8fef9"
 
 [[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/safe_room_intel.json"
+hash = "99b642dbf0a0e5a76e02e97da553c0c793ad4c1d277c0a9604a608e7efa29b6e"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/safekeeping.json"
+hash = "4e9129258daaa0d232ef662def5d91d969b9fdb83a0ee3ba55a1ae129bb89ba4"
+
+[[files]]
+file = "kubejs/data/guguaddons/expedition_modifier/vault_room_intel.json"
+hash = "820abc70ad6129d50eeb176658bf2a8084447d2f7a509bd0104e990addd03fda"
+
+[[files]]
 file = "kubejs/data/guguaddons/expedition_theme/research_branch.json"
 hash = "9c934da3faf44ed7e5f48cf935b80fbc5b65bd311adec63bc7a3981cf6446490"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_1.json"
-hash = "6ed258072df087f675fbf7454367366634a436639123fc99e1408278da43cdf6"
+hash = "c494027804d9a8aa1bbdf96ae3b4b42864b16ca559239bcf29decc6814ab95de"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_2.json"
-hash = "e63101b2c1e63e6c92a6237ef3d8f83284647f9cd4ff14add62018f67fbd8888"
+hash = "892d2ba80e37849d4663e42efa82cf833b2901986fc8215116186963d2372a2b"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_3.json"
-hash = "e63101b2c1e63e6c92a6237ef3d8f83284647f9cd4ff14add62018f67fbd8888"
+hash = "892d2ba80e37849d4663e42efa82cf833b2901986fc8215116186963d2372a2b"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_1.json"
@@ -11098,15 +11130,15 @@ hash = "07c48c552b06d6fbe172cc7620dc46dfb00b67b0b48d7cfb08c20e75169d0a73"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_1.json"
-hash = "6a8c0b06f17e3df3212cebcd307515b3160aacf5d3752b1d8acc7fdfd8cfaa68"
+hash = "788c456af63171cac12152b01259905e920b4188200f6f84101cc5b10c379ab6"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_2.json"
-hash = "447a5c3a5fe05dbfdfc77d92f08024acdbf6813558ba5513acd247fd491760a6"
+hash = "b82a6631e0403ee8d0fe72b4c184f420650f4f362951fe7cd80905aa6fa395fb"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_3.json"
-hash = "473356c983cb3f285d260901c6d40406b337fe655be381c52bc4aebf38682ec8"
+hash = "f69d7e37629e35e29f53267613b78ab1bf245f3b3fe65de311485138c9dc040f"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/supply/tier_1.json"
@@ -11398,7 +11430,7 @@ hash = "0f2e01da3eb2512b3a5f1c35733f3659c79f61824e29282adea23ebea377217b"
 
 [[files]]
 file = "kubejs/server_scripts/expedition/recipes.js"
-hash = "7bd60d450ded01ef8f6128b4a20f6c0b3f66fa0bdfe808b1be792efa6ed8bc93"
+hash = "c716a138f2e673416aa68ed8b7c6640a83ebf07df18bf84a893470d85cc53701"
 
 [[files]]
 file = "kubejs/server_scripts/jsconfig.json"
@@ -11642,7 +11674,7 @@ hash = "a0cde89c119eb0b1ddf0a94b001572a3cbfb78591e336d814f8a3a51a3b93077"
 
 [[files]]
 file = "kubejs/server_scripts/tags/expedition.js"
-hash = "ae9680686bc42d6e35b06f74a5150a458259e1ff414f0649f9ca7e5ea22301eb"
+hash = "684dbcbcbe9bc3c822ccd3b7158058be09313ae91a4708f589f9eb7019ea95c2"
 
 [[files]]
 file = "kubejs/server_scripts/tags/fluid.js"
@@ -11714,7 +11746,7 @@ hash = "724e181f723061248fe0451e26200b80ca86e73a93188ecc1e832af35a1dc799"
 
 [[files]]
 file = "kubejs/startup_scripts/expedition/registry.js"
-hash = "b54a18ee1c70c320106e6bdac670bed0784bfe57a0a82cba73ab1f1d4a8c676e"
+hash = "a3de4fb55a23e3b5fbb132bb45bc5c4f1e50ed80eac0c76386671e38abd0a560"
 
 [[files]]
 file = "kubejs/startup_scripts/fluid.js"

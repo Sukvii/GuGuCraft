@@ -15,7 +15,7 @@ ServerEvents.tags('item', event => {
     // Search reveal time and slot colour (D11): untagged items count as common
     event.add('guguaddons:expedition_rarity/uncommon', [
         'kubejs:lab_notebook', 'kubejs:brass_pocket_watch', 'kubejs:appraisal_chip', 'kubejs:beacon_chip',
-        'kubejs:chrono_chip', 'kubejs:extraction_keycard', 'kubejs:raw_riftsteel'
+        'kubejs:chrono_chip', 'kubejs:safekeeping_chip', 'kubejs:extraction_keycard', 'kubejs:raw_riftsteel'
     ])
     event.add('guguaddons:expedition_rarity/rare', [
         'kubejs:sealed_sample_vial', 'kubejs:legacy_data_drive', 'kubejs:precision_gauge', 'kubejs:vault_keycard',
@@ -23,7 +23,8 @@ ServerEvents.tags('item', event => {
     ])
     event.add('guguaddons:expedition_rarity/epic', [
         'kubejs:gugu_commemorative_badge', 'kubejs:institute_trophy', 'kubejs:paradoxium_ingot',
-        'kubejs:branch_coordinates_t2', 'kubejs:safecracker_module', 'kubejs:vein_resonator', 'kubejs:bounty_tracker'
+        'kubejs:branch_coordinates_t2', 'kubejs:safecracker_module', 'kubejs:vein_resonator', 'kubejs:bounty_tracker',
+        'kubejs:control_room_log', 'kubejs:vault_index', 'kubejs:custody_ledger'
     ])
     event.add('guguaddons:expedition_rarity/legendary', [
         'kubejs:gugu_bird_figurine', 'kubejs:branch_coordinates_t3', 'kubejs:expansion_matrix'

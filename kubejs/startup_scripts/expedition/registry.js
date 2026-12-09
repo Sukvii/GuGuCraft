@@ -27,6 +27,12 @@ StartupEvents.registry('item', event => {
     event.create('safecracker_module').displayName('Safecracker Module')
     event.create('vein_resonator').displayName('Vein Resonator')
     event.create('bounty_tracker').displayName('Bounty Tracker')
+    // Safe pocket +1 for the run (D14), made in the factory like the other chips
+    event.create('safekeeping_chip').displayName('Safekeeping Chip')
+    // Room intel (D12): each guarantees one kind of objective room; only from safes and bosses
+    event.create('control_room_log').displayName('Control Room Inspection Log')
+    event.create('vault_index').displayName('Restricted Vault Index')
+    event.create('custody_ledger').displayName('Custody Ledger')
 
     // Slot material for the expedition-only Tinkers' slot modifier (D4 class 2)
     event.create('expansion_matrix').displayName('Expansion Matrix')

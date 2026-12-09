@@ -74,6 +74,32 @@
       ]
     },
     {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:control_room_log",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:vault_index",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:custody_ledger",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.35
+        }
+      ]
+    },
+    {
       "rolls": {
         "type": "minecraft:uniform",
         "min": 1,
