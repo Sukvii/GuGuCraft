@@ -239,5 +239,17 @@
   "kubejs.emi.warden_resonance.condition.warden": "罐中要有监守者",
   "kubejs.emi.warden_resonance.yield": "实际产量随躁动值变化",
   "kubejs.emi.warden_resonance.yield.too_calm": "监守者太平静时不出晶核",
-  "kubejs.emi.warden_resonance.wool": "可选：投入后降低躁动值"
+  "kubejs.emi.warden_resonance.wool": "可选：投入后降低躁动值",
+
+  "item.kubejs.arcane_drill": "奥术钻头",
+  "item.kubejs.raw_compound_ore": "复合原矿",
+  "item.kubejs.crushed_compound_ore": "复合矿砂",
+  "item.kubejs.raw_nether_compound_ore": "下界复合原矿",
+  "item.kubejs.crushed_nether_compound_ore": "下界复合矿砂",
+  "item.kubejs.heavy_concentrate": "重质精矿",
+  "item.kubejs.debris_concentrate": "残骸精矿",
+  "item.kubejs.tailings": "尾矿",
+  "item.kubejs.gold_amalgam": "金汞齐",
+  "kubejs.vein.compound_ore": "复合矿脉",
+  "kubejs.vein.nether_compound_ore": "下界复合矿脉"
 }

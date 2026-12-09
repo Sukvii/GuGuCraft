@@ -140,7 +140,7 @@ AStages.addRestrictionForItem('astages/item/netherite_jetpack', 'jetpack_2', 'cr
     'mercury', 'salt_sulfur', 'reformation', 'incubation', 'enchanting_apparatus', 'heart_of_the_deep',
     'source_relay', 'whirlisprig', 'spell_basics', 'spell_control', 'starbuncle', 'spell_mobility',
     'spell_utility', 'spell_combat', 'spell_harvest', 'timer_turret', 'spell_building', 'spell_mechanism',
-    'magic_storage', 'wixie'
+    'magic_storage', 'wixie', 'compound_ore'
 ].forEach(stage => {
     AStages.customizeStage(stage).setAddTitle(unlockedTitle())
 })

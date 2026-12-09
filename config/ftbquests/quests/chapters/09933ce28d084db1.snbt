@@ -1312,5 +1312,35 @@
 			x: 44.0d
 			y: 5.5d
 		}
+		{
+			dependencies: ["2DB4B26CBBA3605F"]
+			icon: {
+				id: "kubejs:arcane_drill"
+			}
+			icon_scale: 0.9d
+			id: "334FFD3A252A11F9"
+			rewards: [{
+				auto: "enabled"
+				icon: {
+					id: "kubejs:arcane_drill"
+				}
+				id: "65BA38428ECF83B5"
+				ignore_reward_blocking: true
+				remove: false
+				stage: "compound_ore"
+				type: "astages:player"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: true
+				count: 512L
+				id: "5A0A7AD852A029F6"
+				item: { count: 1, id: "kubejs:arcane_mechanism" }
+				task_screen_only: true
+				type: "item"
+			}]
+			x: 46.0d
+			y: 5.5d
+		}
 	]
 }
