@@ -11134,15 +11134,15 @@ hash = "86c0c8e948487b548213c780b8c93a2014b8a324b93c000be0eafb8737e8e013"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_1.json"
-hash = "ff61cd683b9a8a23e8e304cafcddda5b0ff741a758ca91c46516184f3dc7dcd0"
+hash = "74e9cbc98f6840be50f154e91bbc95ac712fc313d3a3a70f4de592c314a49ce6"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_2.json"
-hash = "82805fac2517da997f91ecb1ae57cbf114ffd274378185d52b47473c928e5ad7"
+hash = "74e9cbc98f6840be50f154e91bbc95ac712fc313d3a3a70f4de592c314a49ce6"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_3.json"
-hash = "07c48c552b06d6fbe172cc7620dc46dfb00b67b0b48d7cfb08c20e75169d0a73"
+hash = "74e9cbc98f6840be50f154e91bbc95ac712fc313d3a3a70f4de592c314a49ce6"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_1.json"
@@ -11215,6 +11215,38 @@ hash = "f467bee86c595aa64bce0bb6f415ae7f7fe85582fffccb1f5ea025a7aaed931a"
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/vault/tier_3.json"
 hash = "f467bee86c595aa64bce0bb6f415ae7f7fe85582fffccb1f5ea025a7aaed931a"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/compat.json"
+hash = "6e9d4829de92f797cf0c3352dbddb6abc4474c72c32c1fdf67e5d7d009771f7f"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/elite_exclusive.json"
+hash = "6c144d8bf614ec82c129d95cb8ed977ff1d7b2c43dcf01f6fffce4ec21869e38"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/exclusive.json"
+hash = "1d2ebd82a33eb59c4a68293c271ffeaf7685807a85345b39956d7ab69ee18537"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/grade_1.json"
+hash = "949567eff79078c1eb0eaaea0d4c5ff33e84882cd8c47da6105c0eb53435fab5"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/grade_2.json"
+hash = "de896edfc408f850bbd2dca00e3d893f7bbae7931f115fcc89d29b326d3e0a5f"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/grade_3.json"
+hash = "9488f87cb3e32a15735813c332c9082362a5a62dd28c273bc32be8bd9779d681"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/grade_4.json"
+hash = "a3c94e039415faa6edb697ccc633983d03a2e23da8305babff55da18d869021f"
+
+[[files]]
+file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/grade_5.json"
+hash = "32ebe5ee200ce3923289f6e17f0f1bd5d02eb617a0dd46210662be5848074264"
 
 [[files]]
 file = "kubejs/data/kaleidoscope_cookery/loot_table/straw_hat_seed_drop.json"
@@ -11415,6 +11447,10 @@ hash = "c2640ed7b01c31923995778d9e809d99c66a4179cb3ee4fb0a152d7ae21041fe"
 [[files]]
 file = "kubejs/data/tconstruct/recipe/tools/modifiers/salvage/upgrade/sharpness.json"
 hash = "d31c1c26c8ea635f1303370a148fdaaba62b34263880591b3760b7f5605fa6ce"
+
+[[files]]
+file = "kubejs/data/tconstruct/tinkering/tags/materials/exclude_from_loot.json"
+hash = "d4d0a40dc151aad96b0c2ebe1ca24b3bf499be76164edff742cf4d917e152d14"
 
 [[files]]
 file = "kubejs/data/theurgy/neoforge/biome_modifier/add_sal_ammoniac_ore.json"

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "tconstruct:wood",
+    "tconstruct:leather",
+    "tconstruct:string",
+    "tconstruct:feather",
+    "tconstruct:bamboo",
+    "tconstruct:bone",
+    "tconstruct:cactus",
+    "tconstruct:chorus",
+    "tconstruct:copper",
+    "tconstruct:flint",
+    "tconstruct:horn",
+    "tconstruct:leaves",
+    "tconstruct:paper",
+    "tconstruct:rock",
+    "tconstruct:vine",
+    "tconstruct:wool"
+  ]
+}

@@ -14,8 +14,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -25,8 +24,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -36,8 +34,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -47,8 +44,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -58,8 +54,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -69,8 +64,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -80,8 +74,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -91,8 +84,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -102,8 +94,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -113,8 +104,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -124,8 +114,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -135,8 +124,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -146,8 +134,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -157,8 +144,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -168,8 +154,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -179,8 +164,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -190,8 +174,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         },
@@ -201,800 +184,7 @@
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:iron\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:pick_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:hammer_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_limb",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_grip",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:helmet_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:chestplate_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:leggings_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:boots_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:maille",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:repair_kit",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:gold\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:pick_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:hammer_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_limb",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_grip",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:helmet_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:chestplate_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:leggings_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:boots_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:maille",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:repair_kit",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:earthslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:pick_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:hammer_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_limb",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_grip",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:helmet_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:chestplate_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:leggings_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:boots_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:maille",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:repair_kit",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:skyslime\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_blade",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:pick_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:small_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:broad_axe_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:hammer_head",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_binding",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tool_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:tough_handle",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_limb",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:bow_grip",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:helmet_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:chestplate_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:leggings_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:boots_plating",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:maille",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "tconstruct:repair_kit",
-          "weight": 1,
-          "functions": [
-            {
-              "function": "minecraft:set_custom_data",
-              "tag": "{Material:\"tconstruct:amethyst\"}"
+              "function": "guguaddons:expedition_material"
             }
           ]
         }
@@ -1106,6 +296,28 @@
               }
             }
           ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tconstruct:repair_kit",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "guguaddons:expedition_material",
+              "filter": "guguaddons:expedition/compat"
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
         }
       ]
     },

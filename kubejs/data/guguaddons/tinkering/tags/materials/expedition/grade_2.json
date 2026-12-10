@@ -1,0 +1,52 @@
+{
+  "replace": false,
+  "values": [
+    "tconstruct:iron",
+    "tconstruct:gold",
+    "tconstruct:amethyst",
+    "tconstruct:clay",
+    "tconstruct:glass",
+    "tconstruct:earthslime",
+    "tconstruct:skyslime",
+    "tconstruct:slimeball",
+    "tconstruct:slimewood",
+    "tconstruct:slimeskin",
+    "tconstruct:skyslime_vine",
+    "tconstruct:honey",
+    "tconstruct:nautilus",
+    "tconstruct:prismarine",
+    "tconstruct:redstone",
+    "tconstruct:seared_stone",
+    {
+      "id": "tconstruct:treated_wood",
+      "required": false
+    },
+    "tconstruct:turtle",
+    "tconstruct:phantom",
+    "tconstruct:gunpowder",
+    "tconstruct:whitestone",
+    "tconstruct:twisting_vine",
+    "tconstruct:weeping_vine",
+    "tconstruct:cheese",
+    {
+      "id": "tconstruct:aluminum",
+      "required": false
+    },
+    {
+      "id": "tconstruct:lead",
+      "required": false
+    },
+    {
+      "id": "tconstruct:osmium",
+      "required": false
+    },
+    {
+      "id": "tconstruct:silver",
+      "required": false
+    },
+    {
+      "id": "tconstruct:ironwood",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "replace": false,
+  "values": [
+    "tconstruct:cobalt",
+    "tconstruct:slimesteel",
+    "tconstruct:rose_gold",
+    "tconstruct:pig_iron",
+    "tconstruct:amethyst_bronze",
+    "tconstruct:obsidian",
+    "tconstruct:quartz",
+    "tconstruct:glowstone",
+    "tconstruct:magma",
+    "tconstruct:ice",
+    "tconstruct:blaze",
+    "tconstruct:ender_pearl",
+    "tconstruct:ichor",
+    "tconstruct:ichorskin",
+    "tconstruct:magnetite",
+    "tconstruct:kobold",
+    {
+      "id": "tconstruct:plated_slimewood",
+      "required": false
+    },
+    "tconstruct:darkthread",
+    "tconstruct:scorched_stone",
+    "tconstruct:venombone",
+    "tconstruct:necrotic_bone",
+    {
+      "id": "tconstruct:bronze",
+      "required": false
+    },
+    {
+      "id": "tconstruct:constantan",
+      "required": false
+    },
+    {
+      "id": "tconstruct:invar",
+      "required": false
+    },
+    {
+      "id": "tconstruct:electrum",
+      "required": false
+    },
+    "tconstruct:steel"
+  ]
+}

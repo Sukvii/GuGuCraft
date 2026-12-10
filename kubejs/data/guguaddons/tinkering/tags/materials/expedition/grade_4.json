@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "tconstruct:hepatizon",
+    "tconstruct:cinderslime",
+    "tconstruct:queens_slime",
+    "tconstruct:knightslime",
+    "tconstruct:blazing_bone",
+    "tconstruct:blazewood",
+    "tconstruct:enderslime",
+    "tconstruct:enderslime_vine",
+    "tconstruct:shulker",
+    "tconstruct:dragon_scale",
+    "tconstruct:end_rod",
+    "tconstruct:jeweled_hide",
+    "tconstruct:knightly",
+    "tconstruct:nahuatl",
+    "tconstruct:jadeite",
+    {
+      "id": "tconstruct:pewter",
+      "required": false
+    },
+    {
+      "id": "tconstruct:steeleaf",
+      "required": false
+    },
+    {
+      "id": "tconstruct:necronium",
+      "required": false
+    }
+  ]
+}

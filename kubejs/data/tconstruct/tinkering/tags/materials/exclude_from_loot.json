@@ -1,0 +1,61 @@
+{
+  "replace": false,
+  "values": [
+    "kubejs:riftsteel",
+    "kubejs:paradoxium",
+    {
+      "id": "tconstruct:aluminum",
+      "required": false
+    },
+    {
+      "id": "tconstruct:lead",
+      "required": false
+    },
+    {
+      "id": "tconstruct:osmium",
+      "required": false
+    },
+    {
+      "id": "tconstruct:silver",
+      "required": false
+    },
+    {
+      "id": "tconstruct:ironwood",
+      "required": false
+    },
+    {
+      "id": "tconstruct:steeleaf",
+      "required": false
+    },
+    {
+      "id": "tconstruct:fiery",
+      "required": false
+    },
+    "tconstruct:knightmetal",
+    {
+      "id": "tconstruct:bronze",
+      "required": false
+    },
+    {
+      "id": "tconstruct:constantan",
+      "required": false
+    },
+    {
+      "id": "tconstruct:invar",
+      "required": false
+    },
+    {
+      "id": "tconstruct:pewter",
+      "required": false
+    },
+    {
+      "id": "tconstruct:nicrosil",
+      "required": false
+    },
+    "tconstruct:steel",
+    {
+      "id": "tconstruct:necronium",
+      "required": false
+    }
+  ]
+}

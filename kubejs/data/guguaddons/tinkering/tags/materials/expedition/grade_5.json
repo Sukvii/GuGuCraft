@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tconstruct:manyullyn",
+    {
+      "id": "tconstruct:fiery",
+      "required": false
+    },
+    "tconstruct:knightmetal",
+    {
+      "id": "tconstruct:nicrosil",
+      "required": false
+    }
+  ]
+}
