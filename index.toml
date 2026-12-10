@@ -1570,7 +1570,7 @@ hash = "1d6faa9e1a76d13f3ab8558a3640158b1f0a54f624a4e37ddc3ef41ed4191058"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "60f58d78eadeb8ae95603c2606b75c4b73bba7fdaa70b64a734e34e27354eb71"
+hash = "5a7275d25dd7fd685b3f927ffeaf718ccf89cb71827897b325ae4b2764aebda3"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/49185b525cf28733.snbt"
@@ -5150,7 +5150,7 @@ hash = "74f2911ddd2683e0ebd5726a93e73348697d6c949f2235e14d55835420464d47"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/zh_cn.json"
-hash = "6cddf1906bbfc867c787eca1a2a655221382f7d114d22e498e5aa455d4c2cff8"
+hash = "564953a3df986e0705754477082b4219176ba487f8d3f9716d38e11163387de9"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/alchemical_frame.json"
