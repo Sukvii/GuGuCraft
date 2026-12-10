@@ -43,6 +43,8 @@ const COIN_DENOMS = (typeof global !== 'undefined' && global.COIN_DENOMS) || [
 
 const CreateDataComponents = Java.loadClass('com.simibubi.create.AllDataComponents')
 const EntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
+// Pack-wide currency flow log (D17): every payout below is recorded by player, source and day.
+const SELLING_CURRENCY_LOG = Java.loadClass('com.gugucraft.guguaddons.stats.CurrencyLog')
 const CUSTOMER_STATE = {}
 
 function stackId(stack) {
@@ -422,6 +424,7 @@ function reactionMessage(reactionKey, reputation, money, repDelta, showBadMenu) 
 
 function payMoney(player, spurs) {
   let left = Math.max(0, Math.floor(spurs))
+  SELLING_CURRENCY_LOG.record(player, SELLING_CURRENCY_LOG.SELLING_GAME, left)
   for (let i = 0; i < COIN_DENOMS.length; i++) {
     let id = COIN_DENOMS[i][0]
     let value = COIN_DENOMS[i][1]
@@ -1383,6 +1386,12 @@ function employeeTick(counter, customers) {
   if (unpaid > 0) {
     console.warn('Selling game: output container full, ' + unpaid + ' spur could not be paid')
   }
+  // No player sells here: the income is recorded under the counter.
+  let counterPos = counter.getBlockPos()
+  let counterAt = counterPos.x + ',' + counterPos.y + ',' + counterPos.z
+  SELLING_CURRENCY_LOG.recordOther(level.getServer(),
+    'employee@' + String(level.dimension().location()) + '/' + counterAt, 'employee ' + counterAt,
+    SELLING_CURRENCY_LOG.SELLING_GAME_EMPLOYEE, Math.max(0, money - unpaid))
 
   setCounterInt(counter, 'reputation', Math.floor(reputation + repValue))
   setCustomerPhase(customer, 4)

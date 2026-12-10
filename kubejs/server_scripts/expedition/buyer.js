@@ -10,8 +10,11 @@ const EXPEDITION_SOLD_STAT = Java.loadClass('net.minecraft.stats.Stats').CUSTOM
     .get(Java.loadClass('com.gugucraft.guguaddons.registry.ModStats').DUNGEON_VALUABLES_SOLD.get())
 const EXPEDITION_SOUND_EVENTS = Java.loadClass('net.minecraft.sounds.SoundEvents')
 const EXPEDITION_SOUND_SOURCE = Java.loadClass('net.minecraft.sounds.SoundSource')
+// Pack-wide currency flow log (D17)
+const EXPEDITION_CURRENCY_LOG = Java.loadClass('com.gugucraft.guguaddons.stats.CurrencyLog')
 
 function expeditionPay(player, amount) {
+    EXPEDITION_CURRENCY_LOG.record(player, EXPEDITION_CURRENCY_LOG.EXPEDITION_BUYER, amount)
     let left = amount
     for (const [coin, value] of EXPEDITION_BUYER.COIN_DENOMS) {
         // let, not const: KubeJS's Rhino keeps a const declared in a loop body at its first-iteration value

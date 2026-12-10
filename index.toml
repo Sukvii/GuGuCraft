@@ -11474,7 +11474,7 @@ hash = "05583b5b15b2d4d068ec2310660cd2a84cfd250517734b409eb3f7bf1d9c0897"
 
 [[files]]
 file = "kubejs/server_scripts/expedition/buyer.js"
-hash = "6d62b6a58716861de90831a97a6c87f2b1cec366188182455b15d42e9d50bbfe"
+hash = "a490fab4fe8bd65d48d3f044dfabd8e400a7af6d2b0efa490acd976df8e56217"
 
 [[files]]
 file = "kubejs/server_scripts/expedition/ore_loot.js"
@@ -11694,7 +11694,7 @@ hash = "b1d5e65b0c9348cba178ccead3e3cc588aab053a0be1bf7cb0b13d9360e13ab6"
 
 [[files]]
 file = "kubejs/server_scripts/selling_game/02_counter.js"
-hash = "50d5f491d76dfcf51c9dcb8a2f6035ffbe76a865e1aa1ff08a7cf4f00b780c1e"
+hash = "6c9dc35eb31da34fa7576291c32849a1bf5dd7c116a6cfffeec761e20d12ad03"
 
 [[files]]
 file = "kubejs/server_scripts/selling_game/04_employee.js"
