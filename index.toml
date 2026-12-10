@@ -1558,7 +1558,7 @@ hash = "1d6faa9e1a76d13f3ab8558a3640158b1f0a54f624a4e37ddc3ef41ed4191058"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "1fbcf8780b6e9f96055f1a3e3efe20197baaf467fcc634586c0f16e8ab8d0b1c"
+hash = "6ab09c7a762aa14f59883d717cde9af74f0c21ac63f1a061ef5bb4e853863514"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/49185b525cf28733.snbt"
@@ -5106,7 +5106,7 @@ hash = "5e95637fb2c65eeeb5e12f772ea065be93b8a1d8e9127dab21c336657e5ace7d"
 
 [[files]]
 file = "kubejs/assets/guguaddons/lang/zh_cn.json"
-hash = "63e506b8acbe6b8de27856a278b1e087a91cdf53d9f7b8a6efeda62377c0ab58"
+hash = "d0950be9a6787b6ba4d617f39ea4392488859a36fc76cdad5a156fa71cff490e"
 
 [[files]]
 file = "kubejs/assets/kubejs/animations/warden_resonance_chamber.animation.json"
@@ -5138,7 +5138,7 @@ hash = "1b3a6ca5e4974cb78b6d8898190b1460090c75580aea7a52fa7272960624d98f"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/zh_cn.json"
-hash = "d0e12f5a6f6a009550a7dcbbe552c1c73bd8d8abdf5ab0e673db530be5331883"
+hash = "a29857a95dd60c821aedb05c8803983c3309b0f35352007aa8e9140921038925"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/alchemical_frame.json"
