@@ -230,13 +230,13 @@
         },
         {
           "type": "minecraft:item",
-          "name": "kubejs:gugu_commemorative_badge",
-          "weight": 4
+          "name": "kubejs:institute_trophy",
+          "weight": 3
         },
         {
           "type": "minecraft:item",
-          "name": "kubejs:institute_trophy",
-          "weight": 3
+          "name": "kubejs:gugu_commemorative_badge",
+          "weight": 4
         },
         {
           "type": "minecraft:item",

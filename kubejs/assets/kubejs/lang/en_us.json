@@ -60,5 +60,21 @@
   "modifier.kubejs.rift_plating.description": "Grants a defense slot per level (up to 2 levels) without taking a slot itself; armor only. Made from Overlimit Cores found on expeditions.",
   "message.kubejs.expedition_buyer.sold": "Sold for %s¤.",
   "message.kubejs.expedition_buyer.nothing": "\"Nothing I want there. Bring me finds from the lost branch.\"",
-  "message.kubejs.expedition_buyer.unextracted": "Loot that has not been extracted yet cannot be sold."
+  "message.kubejs.expedition_buyer.unextracted": "Loot that has not been extracted yet cannot be sold.",
+  "text.kubejs.expedition_valuables.stock": "Stock",
+  "text.kubejs.expedition_valuables.personal": "Personal Effects",
+  "text.kubejs.expedition_valuables.office": "Office & Memorabilia",
+  "text.kubejs.expedition_valuables.records": "Records",
+  "text.kubejs.expedition_valuables.instruments": "Tools & Instruments",
+  "text.kubejs.expedition_valuables.samples": "Samples & Reagents",
+  "text.kubejs.expedition_valuables.electronics": "Electronics",
+  "text.kubejs.expedition_valuables.minerals": "Mineral Specimens",
+  "text.kubejs.expedition_valuables.medical": "Medical Supplies",
+  "text.kubejs.expedition_valuables.botany": "Plant Specimens",
+  "text.kubejs.expedition_valuables.energy": "Power Components",
+  "text.kubejs.expedition_valuables.collection": "Collectibles",
+  "tooltip.kubejs.expedition_valuables.category": "Valuables category: %s",
+  "message.kubejs.expedition_buyer.market": "Market this period: %1$s pays %2$s, %3$s pays %4$s. Changes in %5$sh %6$sm.",
+  "message.kubejs.expedition_buyer.sold_today": " (sold %s today)",
+  "message.kubejs.expedition_buyer.market_hint": "Each piece of the same valuable sold today pays less, back to full price tomorrow. Right-click holding one to sell it, sneak to sell everything."
 }

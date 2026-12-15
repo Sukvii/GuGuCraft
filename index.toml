@@ -5146,11 +5146,11 @@ hash = "c035dc0d63411415222c29630a4ef8f94f64b62af28b51cfd5953f44404911b3"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "74f2911ddd2683e0ebd5726a93e73348697d6c949f2235e14d55835420464d47"
+hash = "4d31bb3df8856fbbd22286eaa0a81ba7a5e664bc8748b58a8716b3814309ef9b"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/zh_cn.json"
-hash = "564953a3df986e0705754477082b4219176ba487f8d3f9716d38e11163387de9"
+hash = "8bd5199cd8cfabfc4f950987af0db42f8befc46aaaa280cd8dafbda0590719bc"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/alchemical_frame.json"
@@ -9945,6 +9945,10 @@ file = "kubejs/client_scripts/emi_removal.js"
 hash = "f6628518bc1bd99fbb7820786637acee44d40e5dd9db65d7baa7e60011f49b40"
 
 [[files]]
+file = "kubejs/client_scripts/expedition/valuables.js"
+hash = "6c79fc1568688bd66752f189bb066050777f9292bc57f1e6ec2ff5744a2abaaa"
+
+[[files]]
 file = "kubejs/client_scripts/jsconfig.json"
 hash = "074d0711e4acb8ad4f0421127c8df1e8eb73c060bf0417bb159fc05239dbdcb8"
 
@@ -11118,19 +11122,19 @@ hash = "820abc70ad6129d50eeb176658bf2a8084447d2f7a509bd0104e990addd03fda"
 
 [[files]]
 file = "kubejs/data/guguaddons/expedition_theme/research_branch.json"
-hash = "9c934da3faf44ed7e5f48cf935b80fbc5b65bd311adec63bc7a3981cf6446490"
+hash = "861d398e28ca695145bde6e6e46dd6bae801571dace818f82516618934be743f"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_1.json"
-hash = "c494027804d9a8aa1bbdf96ae3b4b42864b16ca559239bcf29decc6814ab95de"
+hash = "8e72d6dab635b8ac34ec0da0848995340e5c32cad4fdc0ae545d0b4fa746687c"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_2.json"
-hash = "e533f1144773c1a8755752582407f57044e00ff6ea3c1ff847245fd8a847045e"
+hash = "3b908095f73de71e9a62fea92c547343cdb9adb6192c4029a35e9dd85fc4c2cb"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/boss/tier_3.json"
-hash = "86c0c8e948487b548213c780b8c93a2014b8a324b93c000be0eafb8737e8e013"
+hash = "fdc7fb697b047b8a34c1df423a0e2c80165aaf337db94d8239962d1823b5d570"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/armory/tier_1.json"
@@ -11146,15 +11150,15 @@ hash = "74e9cbc98f6840be50f154e91bbc95ac712fc313d3a3a70f4de592c314a49ce6"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_1.json"
-hash = "c2267b5821e765f924293d29704a907961a45f6adb4d9829627394559ce40466"
+hash = "805922351c2ecf4e6cfc034517df7fb567c281a8ae67b5e2e217dd20c7ef3df0"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_2.json"
-hash = "14a029357a128cb82857a78b134448f65b488a1f6ec1e1260508e8039f96c254"
+hash = "6aa6e94a84d24971749692372b5b541e725c45870e2b77eab2b554d88fff910e"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/safe/tier_3.json"
-hash = "2def4f4f284b32d776c5b8bb863c82eaca245cc4a5bab9afb8d7b86f374c7683"
+hash = "af756af77c718a9af1a5ff7ea5660c07b04626042148a1e465c3dde1e72ff6f3"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/supply/tier_1.json"
@@ -11169,28 +11173,172 @@ file = "kubejs/data/guguaddons/loot_table/expedition/container/supply/tier_3.jso
 hash = "a9660909a7dbf777ee69af2511053679f5bd933095953416244a18420bed9b10"
 
 [[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/botany/tier_1.json"
+hash = "9d1fdc1b516a0bc24f4a81da8df4ca9725024a0fe9421ef7a0110f05410d7b25"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/botany/tier_2.json"
+hash = "65ff9184c406eb1de76f85a79af0fc11b5ecc0ea4e8569013c430b94affdf086"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/botany/tier_3.json"
+hash = "56d00ccbf5ffb277fc61d4f958253189d40c59feefe404fb5019e9267022051f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/collection/tier_1.json"
+hash = "9d1fdc1b516a0bc24f4a81da8df4ca9725024a0fe9421ef7a0110f05410d7b25"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/collection/tier_2.json"
+hash = "65ff9184c406eb1de76f85a79af0fc11b5ecc0ea4e8569013c430b94affdf086"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/collection/tier_3.json"
+hash = "56d00ccbf5ffb277fc61d4f958253189d40c59feefe404fb5019e9267022051f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/electronics/tier_1.json"
+hash = "02d07bb4df512d60b6237a69b4d1fe849c29f064161f26a3c5c14e74dd87dc30"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/electronics/tier_2.json"
+hash = "f3d2ec549fdd43cf94804494b7a1abe80d6442b2729d93365fbfc90a262aa2f2"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/electronics/tier_3.json"
+hash = "dadd088d97dc5f23cab2e18d7220f5fed4de2721e3dcf60177c9bf564bcc2960"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/energy/tier_1.json"
+hash = "9d1fdc1b516a0bc24f4a81da8df4ca9725024a0fe9421ef7a0110f05410d7b25"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/energy/tier_2.json"
+hash = "65ff9184c406eb1de76f85a79af0fc11b5ecc0ea4e8569013c430b94affdf086"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/energy/tier_3.json"
+hash = "56d00ccbf5ffb277fc61d4f958253189d40c59feefe404fb5019e9267022051f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/instruments/tier_1.json"
+hash = "ad119fd93e9059287a6444e20d678476bb21b5fe56c4549e48877f34c811d195"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/instruments/tier_2.json"
+hash = "acb79fa19528e3890d51b3d017c6a9c30f112c6362540b497eb4e6686d7081bf"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/instruments/tier_3.json"
+hash = "3e7592c84ae69c5b46f4b798070e21e592b5d5a70be8f44ff606842bcfaf7032"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/medical/tier_1.json"
+hash = "9d1fdc1b516a0bc24f4a81da8df4ca9725024a0fe9421ef7a0110f05410d7b25"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/medical/tier_2.json"
+hash = "65ff9184c406eb1de76f85a79af0fc11b5ecc0ea4e8569013c430b94affdf086"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/medical/tier_3.json"
+hash = "56d00ccbf5ffb277fc61d4f958253189d40c59feefe404fb5019e9267022051f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/minerals/tier_1.json"
+hash = "9d1fdc1b516a0bc24f4a81da8df4ca9725024a0fe9421ef7a0110f05410d7b25"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/minerals/tier_2.json"
+hash = "65ff9184c406eb1de76f85a79af0fc11b5ecc0ea4e8569013c430b94affdf086"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/minerals/tier_3.json"
+hash = "56d00ccbf5ffb277fc61d4f958253189d40c59feefe404fb5019e9267022051f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/office/tier_1.json"
+hash = "fc4bab3ed890a641e546a7f549dc64fc7809fd87d59ae7fab8fc29e431494256"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/office/tier_2.json"
+hash = "506010ecbc3e6dd87251c9c08cbbb73a89d1113a57129a6bc492f718ef824fd7"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/office/tier_3.json"
+hash = "4b6d082b6973d9bd63598740eb5eacdb9e0f73a4c63297388736d484856bffd9"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/personal/tier_1.json"
+hash = "a79f0f1e6f7f03d33467fbfdb4e5d199c3f8bcdcf9284113785fee69660168c8"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/personal/tier_2.json"
+hash = "459ed6b2c98f1427be92b048d2cec7d00cdd1ee286efa7b6227615e4d773defa"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/personal/tier_3.json"
+hash = "b857e66516751c0c66dbb357559ab95a5219def37f6735ae1a13d85f12d29b62"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/records/tier_1.json"
+hash = "c2d1fda667cb157de19eb9f5fd50806f410fdca7feea8d26e0b2aff65d22aad9"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/records/tier_2.json"
+hash = "9623ded3a654a1818f3cbfefb740a90470b012f8bec80b3f749468bde1d933d5"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/records/tier_3.json"
+hash = "eaed9addbca07c7510518baaf7fcb93afb718cbbb075cd95b17757c6d9d6f1bf"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/samples/tier_1.json"
+hash = "8c5c6428599fbe2fe671650ef04747d0b2ee2df097174248f19dba32e3c7abea"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/samples/tier_2.json"
+hash = "c3a7752595a38c573b157abc45c549b29c362953cab27060db8b501cebc5693d"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/samples/tier_3.json"
+hash = "9e4be5969cbcabd749cdcd166149f1a545d33a6fa4dd1511f89ec4ffe0ff277f"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/stock/tier_1.json"
+hash = "9d1fdc1b516a0bc24f4a81da8df4ca9725024a0fe9421ef7a0110f05410d7b25"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/stock/tier_2.json"
+hash = "65ff9184c406eb1de76f85a79af0fc11b5ecc0ea4e8569013c430b94affdf086"
+
+[[files]]
+file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/stock/tier_3.json"
+hash = "56d00ccbf5ffb277fc61d4f958253189d40c59feefe404fb5019e9267022051f"
+
+[[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/tier_1.json"
-hash = "2d5389682f08f7b956d65f51cfa3536611ca8de422cbf22b4098c4fefdf4a9d7"
+hash = "9d1fdc1b516a0bc24f4a81da8df4ca9725024a0fe9421ef7a0110f05410d7b25"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/tier_2.json"
-hash = "82066ba4e9ad1f53ebe2cd79116889a8665b65f8ee68ff1cf3884eba7542897a"
+hash = "65ff9184c406eb1de76f85a79af0fc11b5ecc0ea4e8569013c430b94affdf086"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/container/valuables/tier_3.json"
-hash = "8dd2feaea8dd0f3e7c04a4aadf7af48c5ead9d6aec1916b6fbeb55b85ca3e54f"
+hash = "56d00ccbf5ffb277fc61d4f958253189d40c59feefe404fb5019e9267022051f"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/elite/tier_1.json"
-hash = "e145b30e1c88bacbedfce67eeeee7b2ff8ccd27c8c5c72b09987bb3999c7efd4"
+hash = "705f0dda01bbd3f431fc96273282fbdd21855c502861b351a81fa5951cd35b98"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/elite/tier_2.json"
-hash = "e145b30e1c88bacbedfce67eeeee7b2ff8ccd27c8c5c72b09987bb3999c7efd4"
+hash = "705f0dda01bbd3f431fc96273282fbdd21855c502861b351a81fa5951cd35b98"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/elite/tier_3.json"
-hash = "e145b30e1c88bacbedfce67eeeee7b2ff8ccd27c8c5c72b09987bb3999c7efd4"
+hash = "705f0dda01bbd3f431fc96273282fbdd21855c502861b351a81fa5951cd35b98"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/spawner_reward/tier_1.json"
@@ -11206,15 +11354,15 @@ hash = "4a75625521ec8581b3aef33bf9d8fbec613a37ada08ce293c46b87272abeee0f"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/vault/tier_1.json"
-hash = "a1aba19951c2ddae13bcb6eb7fb893265fd885a8eaada932e5f8834c448e492a"
+hash = "f8c13d03a30638da03cac5b535709c01372279cd4568e8fbc37b6a550bed5d32"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/vault/tier_2.json"
-hash = "f467bee86c595aa64bce0bb6f415ae7f7fe85582fffccb1f5ea025a7aaed931a"
+hash = "1dc447ed0fe03c7719db89e0c74de0263419961d77e005eb09bfa542c09d2de4"
 
 [[files]]
 file = "kubejs/data/guguaddons/loot_table/expedition/vault/tier_3.json"
-hash = "f467bee86c595aa64bce0bb6f415ae7f7fe85582fffccb1f5ea025a7aaed931a"
+hash = "1dc447ed0fe03c7719db89e0c74de0263419961d77e005eb09bfa542c09d2de4"
 
 [[files]]
 file = "kubejs/data/guguaddons/tinkering/tags/materials/expedition/compat.json"
@@ -11510,7 +11658,7 @@ hash = "05583b5b15b2d4d068ec2310660cd2a84cfd250517734b409eb3f7bf1d9c0897"
 
 [[files]]
 file = "kubejs/server_scripts/expedition/buyer.js"
-hash = "a490fab4fe8bd65d48d3f044dfabd8e400a7af6d2b0efa490acd976df8e56217"
+hash = "8a0a622147c13ec934c6d96cf92b7cd696cf34c782a7bbcf7501b09dac0d1e27"
 
 [[files]]
 file = "kubejs/server_scripts/expedition/ore_loot.js"
@@ -11834,7 +11982,7 @@ hash = "1cec3e846664134efdc37a1a84d8de8cda5d124788c742201d46b4df8b4b1fba"
 
 [[files]]
 file = "kubejs/startup_scripts/expedition/00_config.js"
-hash = "724e181f723061248fe0451e26200b80ca86e73a93188ecc1e832af35a1dc799"
+hash = "ef6bd9c75a1e1be36089fba248f09f5f12060734540c65fa468c30712086a4fd"
 
 [[files]]
 file = "kubejs/startup_scripts/expedition/registry.js"

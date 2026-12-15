@@ -1,0 +1,119 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:lab_notebook",
+          "weight": 140
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:brass_pocket_watch",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:sealed_sample_vial",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:legacy_data_drive",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:precision_gauge",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:institute_trophy",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:gugu_commemorative_badge",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:gugu_bird_figurine",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:control_room_log",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:vault_index",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:custody_ledger",
+          "weight": 1
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.1
+        }
+      ]
+    }
+  ]
+}
