@@ -1,15 +1,15 @@
 name = "GuGuAddons"
-filename = "guguaddons-0.2.19.jar"
+filename = "guguaddons-0.2.21.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Sukvii/GuGuAddons/releases/download/v0.2.19/guguaddons-0.2.19.jar"
+url = "https://github.com/Sukvii/GuGuAddons/releases/download/v0.2.21/guguaddons-0.2.21.jar"
 hash-format = "sha256"
-hash = "cce00ce7ab697ca5c243b6261d91e6b43661da0542f16a6f222a76511817b92f"
+hash = "c8759a6251763d72854e1de4ff9d34957bf4034dcb48aa71fae62327caa0d380"
 
 [update]
 [update.github]
 branch = "main"
 regex = "guguaddons-0[.]2[.][0-9]+[.]jar$"
 slug = "Sukvii/GuGuAddons"
-tag = "v0.2.19"
+tag = "v0.2.21"
