@@ -5122,7 +5122,7 @@ hash = "d0950be9a6787b6ba4d617f39ea4392488859a36fc76cdad5a156fa71cff490e"
 
 [[files]]
 file = "kubejs/assets/kubejs/animations/warden_resonance_chamber.animation.json"
-hash = "0c9fb168ad45af6502e0e7c2cce04c2ead4aad24fe563283a0482bd56294d020"
+hash = "5cfbcac8c564ba8f63fa9713b3cbc23c4bad396e5844890f480bc03b6bcc437c"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/counter.json"
@@ -5134,15 +5134,15 @@ hash = "60fb5035fdd5bbe5d407bc17a2d908910cc98675107dbec0da7af6574c943253"
 
 [[files]]
 file = "kubejs/assets/kubejs/geo/warden_resonance_chamber.geo.json"
-hash = "7b14bc62221eaaa832f9103c468c3444833cf4fb987908c787c247159dd22b99"
+hash = "a3a8124f48dea3be5aabb3c3df72361992e58d07af6e358510e0009ab98acf7e"
 
 [[files]]
 file = "kubejs/assets/kubejs/geo/warden_resonance_chamber_body.geo.json"
-hash = "ddf9ce7a7f5ac545b377cd7bca4779e6ccfd9fd66dd02548bbf2964a13ddf9af"
+hash = "3090928257e6f318b601e7ea3b36e68d7eae2466da9acea02f1c27bd8f94f57a"
 
 [[files]]
 file = "kubejs/assets/kubejs/geo/warden_resonance_chamber_glass.geo.json"
-hash = "c035dc0d63411415222c29630a4ef8f94f64b62af28b51cfd5953f44404911b3"
+hash = "3ce57254ad0c9184d2ed68b1a5bde39f11bf89be01c2c78188fa6b4a87eb6492"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
@@ -5150,7 +5150,7 @@ hash = "4d31bb3df8856fbbd22286eaa0a81ba7a5e664bc8748b58a8716b3814309ef9b"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/zh_cn.json"
-hash = "8bd5199cd8cfabfc4f950987af0db42f8befc46aaaa280cd8dafbda0590719bc"
+hash = "ecc1fb0f2abafb4b484e6ae46af2863c38aacdff98f0ee3d2f0e709c93981e7b"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/alchemical_frame.json"
@@ -5178,11 +5178,11 @@ hash = "dfc896cff0a5d07f3ced8a45974f0cc64352cae53a5bcc1ec100dd1f2c84fcdb"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/warden_resonance_chamber.json"
-hash = "4c36a2468b1860eef0ad75668b92fce66272241855c9c6c486a9d474f3953b4b"
+hash = "3375878dc01c365d29b05ad01b1b024d3e463dee1e956d13a19c2370f54a650e"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/warden_resonance_kinetic_input.json"
-hash = "c58da8f6084917eeb0f855fc74db1aa8d219be7942c9149d3bcdb67a449d0c61"
+hash = "b16fd4f4ab73e9224123eddff9cab80f0ef5742da50f2fc3e488a7b775e1178f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/archwood_sap_bucket.json"
@@ -5434,19 +5434,19 @@ hash = "491ea51d46bc1f0c0ff11ed9293461cc67de293c7672abbc45f67563f8fe1f1a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/warden_resonance_chamber.png"
-hash = "970095519c1b7016e75697944932a903a44c8dc7f2c62d1e06baaa0643315383"
+hash = "126bafc53a3b6f0ed84e24df515b787f8b61e03e3ac75611c4f43c08c526e8a6"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/warden_resonance_chamber_formed.png"
-hash = "18ef4066d2d921dae4d694d922988499f609b099a8ac2bbf96bc7a25cb0b668f"
+hash = "d9e4ff39b1b74977b54052720b6b3dbfed773815366d999ba95307f93051d087"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/warden_resonance_chamber_formed_glowmask.png"
-hash = "49d2ad377c31eca0ac386ea4fad05cab0aed0a78eee7a6514304fee95cfad185"
+hash = "4c94b3692aa8897e57a4578d6029952b29d78f9ed4594213b4adc46005895e48"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/warden_resonance_kinetic_input.png"
-hash = "3163e055b75bffc3e45253b790037522b00f6d404d25a130db282992895f09d7"
+hash = "112f8ddba6aa9944438d7e0caf11d0cdfd560b02192bd67c2582f6b6122fb4f5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/entity/drill/arcane_drill.png"
@@ -6222,11 +6222,11 @@ hash = "844579d932ddbb36b6d2a31eb7be58b2bf249a8872ce72d07f811a8d2b7964a3"
 
 [[files]]
 file = "kubejs/assets/mbd2/lang/en_us.json"
-hash = "bbb4ab5dddc3a40cde40205119b3ae7b617ed8db2ddcd2c50b209f1f9cba86e5"
+hash = "53303bc2b8094b012c2fe2458293721bc6ef2ec3f6c400b9f94239c29db163ca"
 
 [[files]]
 file = "kubejs/assets/mbd2/lang/zh_cn.json"
-hash = "836ded4bb2d32cff8134878893b32ae1694f47a60e6200bf31c9228e7aad5173"
+hash = "4109d1aa2a9f3c31ea977b1c42f7daf23f107ce2bbbc4c56813e0c764c8bc251"
 
 [[files]]
 file = "kubejs/assets/minecraft/atlases/blocks.json"
@@ -9954,7 +9954,7 @@ hash = "074d0711e4acb8ad4f0421127c8df1e8eb73c060bf0417bb159fc05239dbdcb8"
 
 [[files]]
 file = "kubejs/client_scripts/sculk_acoustics/ponder_warden_chamber.js"
-hash = "3993958ef2e9d6984e6eef754fbab16c0222ed36c46d96dc0946aa3d9e9dcd59"
+hash = "233899f60ac438afa6204c2ac29b4f74489965adba9ed9cd4bd854ec6a4c1889"
 
 [[files]]
 file = "kubejs/client_scripts/sculk_acoustics/resonant_casing.js"
@@ -9966,7 +9966,7 @@ hash = "e5494c5fd563762878dd0ddc7fa8f3b3bbe2f6da15dfd1c40361b5033656b330"
 
 [[files]]
 file = "kubejs/client_scripts/sculk_acoustics/warden_chamber_emi.js"
-hash = "9e4ddcf585ceb450bfa659c28d9c5d58b7b4b315e4a378ed883bbf7e5ad9781b"
+hash = "ed8f9901e49904d40adda13ef986057450adf23a7b8975d793bd03fb096ea16f"
 
 [[files]]
 file = "kubejs/client_scripts/source_converter/goggles.js"
@@ -11953,6 +11953,10 @@ file = "kubejs/server_scripts/tech/warden_chamber.js"
 hash = "517c8dcf57fc35718bfac613a8f7349e1a2d06311a2079af6caa65141b78ce28"
 
 [[files]]
+file = "kubejs/server_scripts/tech/warden_chamber_forming.js"
+hash = "df1f7e834f389b010914bfe7288f3a429aa9d84fc31dbec484cda9c9c143813b"
+
+[[files]]
 file = "kubejs/server_scripts/util/dragons_plus.js"
 hash = "13886e42a7977eec183d2ca7298e90103503d09422a24d8def6ce37c71bd4766"
 
@@ -12006,7 +12010,7 @@ hash = "f99363411a3f3164df998c1309c9d8b6c9abb6c88b14b508286eef4b24dc3b48"
 
 [[files]]
 file = "kubejs/startup_scripts/sculk_acoustics/00_config.js"
-hash = "f539bd076ca8a4e30434bf53fcd22ecf095f13770acb60135b36554131f38333"
+hash = "8eda9110a34e41913737d829c8a1eda14737967f9db1ede12d269d6c83fed9f0"
 
 [[files]]
 file = "kubejs/startup_scripts/sculk_acoustics/registry.js"
@@ -12014,7 +12018,7 @@ hash = "4b1b651210989816777b5d5727a9911b612719e8eb370dda3fa1be8a84951df3"
 
 [[files]]
 file = "kubejs/startup_scripts/sculk_acoustics/warden_chamber.js"
-hash = "5821c4a53f6b6fd523fb7035f88acff467493a2685ff20dfa202ad9e827a9fa9"
+hash = "f63f3ce627006dd79a0f6755d8f5cc8853ee8301b4f9d8663996c6c962bd2862"
 
 [[files]]
 file = "kubejs/startup_scripts/selling_game/00_config.js"

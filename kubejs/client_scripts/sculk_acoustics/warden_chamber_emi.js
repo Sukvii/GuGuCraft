@@ -6,8 +6,7 @@
 // - The page size is set on the recipe type in startup_scripts/sculk_acoustics/warden_chamber.js
 // - EMI roles: Sculk Niter Powder = input, product = output (both bound by MBD2 through the element ids @item_import_0 / @item_export_0),
 //   wool = catalyst; the kinetic input and Calibrated Sculk Sensor icons are display only (still R / U searchable on hover)
-// - Center: the formed chamber in a small 3D scene (LDLib2 Scene with a dummy world holding only the controller, set to formed;
-//   its formed renderer draws the whole jar model and, outside the real world, the Warden too; see client_scripts/sculk_acoustics/warden_chamber.js)
+// - Center: the controller renders the chamber and Warden. The kinetic input supplies the shaft.
 (() => {
     const cfg = global.SCULK_ACOUSTICS.WARDEN_CHAMBER
     const WIDGETS = 'create:textures/gui/jei/widgets.png'
@@ -109,9 +108,14 @@
     const buildPreview = (scene, high) => {
         const world = new (J().TrackedDummyWorld)()
         const pos = new (J().BlockPos)(1, 64, 0)
-        const state = J().BlockStateParser.parseForBlock(J().BuiltInRegistries.BLOCK.asLookup(), `${cfg.MACHINE_ID}[facing=north]`, false).blockState()
-        world.addBlock(pos, J().BlockInfo.fromBlockState(state))
-        const machine = world.getBlockEntity(pos).getMetaMachine()
+        const inputPos = pos.south(2)
+        const placeMachine = (at, id, facing) => {
+            const state = J().BlockStateParser.parseForBlock(J().BuiltInRegistries.BLOCK.asLookup(), `${id}[facing=${facing}]`, false).blockState()
+            world.addBlock(at, J().BlockInfo.fromBlockState(state))
+            return world.getBlockEntity(at).getMetaMachine()
+        }
+        const machine = placeMachine(pos, cfg.MACHINE_ID, 'north')
+        placeMachine(inputPos, cfg.KINETIC_INPUT_ID, 'south').setMachineState('formed')
         // The Warden in the jar shows the band through its heartbeat: calm on the low band page, agitated on the high band page
         machine.getCustomData().putInt(cfg.AGITATION_KEY, high ? PREVIEW.highAgitation : PREVIEW.lowAgitation)
         machine.setFormed(true)
@@ -130,6 +134,7 @@
         scene.createScene(world)
         const core = new (J().ArrayList)()
         core.add(pos)
+        core.add(inputPos)
         scene.setRenderedCore(core, null, false)
         scene.setOrthoRange(0.5)
         scene.setZoom(PREVIEW.zoom)
