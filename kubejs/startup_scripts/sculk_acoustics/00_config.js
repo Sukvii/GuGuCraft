@@ -95,6 +95,10 @@ global.SCULK_ACOUSTICS = {
         HAS_WARDEN_KEY: 'warden_chamber_has_warden',
         NEXT_CHECK_KEY: 'warden_chamber_next_check',
         CHECK_RETRY_TICKS: 20,
+        // Forming: the chamber does not form on its own; right-click the controller with this tool (server_scripts/tech/warden_chamber_forming.js).
+        // The outer ring of structure blocks bursts into block particles (this many per block), with one generic break sound
+        FORM_TOOL: 'create:wrench',
+        FORM_PARTICLES_PER_BLOCK: 16,
         // Custom renderers (client_scripts/sculk_acoustics/warden_chamber.js): the proxy block at the jar draws the Warden; the formed controller draws the jar model
         JAR_RENDERER: 'kubejs:warden_chamber_jar',
         FORMED_RENDERER: 'kubejs:warden_chamber_formed',

@@ -7,6 +7,7 @@
 //   Layers 2-4: Soundproof Glass ring; center column from bottom to top: Containment Jar holding a Warden, Calibrated Sculk Sensor, Mechanical Shrieker facing down
 //   Layer 5 (top): Resonant Casing ring, Basic Spell Turret facing down in the center
 //   Once formed, the controller draws the chamber and rear socket. The real kinetic input draws only its rotating shaft.
+// The chamber does not form on its own: right-click the controller with a wrench (server_scripts/tech/warden_chamber_forming.js)
 (() => {
     const cfg = global.SCULK_ACOUSTICS.WARDEN_CHAMBER
     const $IO = Java.loadClass('com.lowdragmc.mbd2.api.capability.recipe.IO')
@@ -17,6 +18,8 @@
     const $MachineSettings = Java.loadClass('com.lowdragmc.mbd2.common.machine.definition.config.ConfigMachineSettings')
     const $RecipeSettings = Java.loadClass('com.lowdragmc.mbd2.common.machine.definition.config.ConfigRecipeLogicSettings')
     const $PartSettings = Java.loadClass('com.lowdragmc.mbd2.common.machine.definition.config.ConfigPartSettings')
+    const $MultiblockSettings = Java.loadClass('com.lowdragmc.mbd2.common.machine.definition.config.ConfigMultiblockSettings')
+    const $ToggleCatalyst = Java.loadClass('com.lowdragmc.mbd2.common.machine.definition.config.toggle.ToggleCatalyst')
     const $ProxyCapability = Java.loadClass('com.lowdragmc.mbd2.common.machine.definition.config.ConfigPartSettings$ProxyCapability')
     const $MultiblockDefinition = Java.loadClass('com.lowdragmc.mbd2.common.machine.definition.MultiblockMachineDefinition')
     const $KineticDefinition = Java.loadClass('com.lowdragmc.mbd2.integration.create.machine.CreateKineticMachineDefinition')
@@ -126,6 +129,16 @@
             formedBox
         ))
         chamber.blockProperties($BlockProperties.builder().destroyTime(4).explosionResistance(8).canOcclude(false).build())
+        // A catalyst turns off MBD2's automatic forming (MultiblockWorldSavedData.addAsyncLogic skips the controller).
+        // MBD2 21.1.2's own catalyst right-click never runs (useItemOn only tries it when the event result is not PASS_TO_DEFAULT_BLOCK_INTERACTION),
+        // so server_scripts/tech/warden_chamber_forming.js forms the chamber on a wrench right-click instead. Nothing is consumed
+        chamber.multiblockSettings(() => {
+            const catalyst = new $ToggleCatalyst()
+            catalyst.setEnable(true)
+            catalyst.getFilterItems().add(Item.of(cfg.FORM_TOOL))
+            catalyst.setConsumeItemAmount(0)
+            return $MultiblockSettings.builder().catalyst(catalyst).build()
+        })
         chamber.machineSettings(() => {
             const settings = $MachineSettings.builder().hasUI(false).build()
 

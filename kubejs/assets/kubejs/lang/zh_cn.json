@@ -80,7 +80,7 @@
   "kubejs.ponder.warden_chamber.structure.kinetic": "应力从背面的§a共鸣室动力接口§f接入：§a传动杆§f对准它外侧的圆孔，共鸣室工作时持续消耗应力",
   "kubejs.ponder.warden_chamber.structure.source": "每一批都要消耗魔源，取自 10 格以内的§a魔源罐§f",
   "kubejs.ponder.warden_chamber.structure.environment": "§4共鸣室只能建在幽冥，而且罐子里一丝光都不能有，§f监守者说它怕光，我们没敢问为什么",
-  "kubejs.ponder.warden_chamber.structure.forming": "结构完整后，共鸣室会自动§b成型§f……",
+  "kubejs.ponder.warden_chamber.structure.forming": "结构完整后，用§a扳手§f右键控制器，共鸣室就会§b成型§f……",
   "kubejs.ponder.warden_chamber.structure.formed": "……整座结构合成一台完整的机器，罐子里的§5监守者§f会随情绪起伏：越躁动，心跳越快",
   "kubejs.ponder.warden_chamber.structure.quiet": "§c施工时请轻手轻脚，它在罐子里，听得见每一次敲打",
   "kubejs.ponder.warden_chamber.operation.intro": "共鸣室按收到的§b红石信号强度§f选择对监守者 “说话” 的频率",
@@ -218,6 +218,7 @@
 
   "message.kubejs.machine_upgrade.already_max": "这台%s已经是 2 级了",
   "message.kubejs.machine_upgrade.done": "%s已升级到 2 级",
+  "message.kubejs.warden_chamber.incomplete": "结构还不完整，空手潜行右键控制器可以预览结构",
 
   "kubejs.vein.otherside_slurry": "幽冥原浆脉",
 

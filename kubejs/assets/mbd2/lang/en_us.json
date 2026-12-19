@@ -2,6 +2,7 @@
   "recipe_type.mbd2.source_conversion": "Liquid Source Conversion",
 
   "block.mbd2.proxy_part_block": "Multiblock Structure Part",
+  "multiblock.catalyst": "§aRight-click to form with§r",
 
   "recipe_type.mbd2.warden_resonance": "Warden Resonance Chamber"
 }

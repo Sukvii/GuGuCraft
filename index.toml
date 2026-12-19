@@ -5138,7 +5138,7 @@ hash = "1b3a6ca5e4974cb78b6d8898190b1460090c75580aea7a52fa7272960624d98f"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/zh_cn.json"
-hash = "a29857a95dd60c821aedb05c8803983c3309b0f35352007aa8e9140921038925"
+hash = "b4212081531dd07f4e804e1ffcf0bbeccbc099fcbb4df7efe1a31f19fabe5912"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/alchemical_frame.json"
@@ -5970,11 +5970,11 @@ hash = "844579d932ddbb36b6d2a31eb7be58b2bf249a8872ce72d07f811a8d2b7964a3"
 
 [[files]]
 file = "kubejs/assets/mbd2/lang/en_us.json"
-hash = "bbb4ab5dddc3a40cde40205119b3ae7b617ed8db2ddcd2c50b209f1f9cba86e5"
+hash = "53303bc2b8094b012c2fe2458293721bc6ef2ec3f6c400b9f94239c29db163ca"
 
 [[files]]
 file = "kubejs/assets/mbd2/lang/zh_cn.json"
-hash = "836ded4bb2d32cff8134878893b32ae1694f47a60e6200bf31c9228e7aad5173"
+hash = "4109d1aa2a9f3c31ea977b1c42f7daf23f107ce2bbbc4c56813e0c764c8bc251"
 
 [[files]]
 file = "kubejs/assets/minecraft/atlases/blocks.json"
@@ -8218,7 +8218,7 @@ hash = "074d0711e4acb8ad4f0421127c8df1e8eb73c060bf0417bb159fc05239dbdcb8"
 
 [[files]]
 file = "kubejs/client_scripts/sculk_acoustics/ponder_warden_chamber.js"
-hash = "5596e6970ca3410f92ce7de939d030e82e60ff88772d9d0f3f78666537bad9e8"
+hash = "233899f60ac438afa6204c2ac29b4f74489965adba9ed9cd4bd854ec6a4c1889"
 
 [[files]]
 file = "kubejs/client_scripts/sculk_acoustics/resonant_casing.js"
@@ -9693,6 +9693,10 @@ file = "kubejs/server_scripts/tech/warden_chamber.js"
 hash = "517c8dcf57fc35718bfac613a8f7349e1a2d06311a2079af6caa65141b78ce28"
 
 [[files]]
+file = "kubejs/server_scripts/tech/warden_chamber_forming.js"
+hash = "df1f7e834f389b010914bfe7288f3a429aa9d84fc31dbec484cda9c9c143813b"
+
+[[files]]
 file = "kubejs/server_scripts/util/dragons_plus.js"
 hash = "13886e42a7977eec183d2ca7298e90103503d09422a24d8def6ce37c71bd4766"
 
@@ -9738,7 +9742,7 @@ hash = "f99363411a3f3164df998c1309c9d8b6c9abb6c88b14b508286eef4b24dc3b48"
 
 [[files]]
 file = "kubejs/startup_scripts/sculk_acoustics/00_config.js"
-hash = "f539bd076ca8a4e30434bf53fcd22ecf095f13770acb60135b36554131f38333"
+hash = "8eda9110a34e41913737d829c8a1eda14737967f9db1ede12d269d6c83fed9f0"
 
 [[files]]
 file = "kubejs/startup_scripts/sculk_acoustics/registry.js"
@@ -9746,7 +9750,7 @@ hash = "4b1b651210989816777b5d5727a9911b612719e8eb370dda3fa1be8a84951df3"
 
 [[files]]
 file = "kubejs/startup_scripts/sculk_acoustics/warden_chamber.js"
-hash = "47f1c1c3531ee72ccf838af75b7d36431f6fcb37fc9b2bb54aa3d2ec35ed0f9b"
+hash = "f63f3ce627006dd79a0f6755d8f5cc8853ee8301b4f9d8663996c6c962bd2862"
 
 [[files]]
 file = "kubejs/startup_scripts/selling_game/00_config.js"
