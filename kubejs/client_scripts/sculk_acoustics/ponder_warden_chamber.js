@@ -139,6 +139,8 @@
     // Forming: set the controller to formed and remove the other structure blocks (invisible proxy blocks in game); the jar model draws the whole machine
     const form = (scene, t, p) => {
         modifyMachine(scene, t, machine => machine.setFormed(true))
+        // Ponder skips the part's addedToController hook. Keep the real kinetic block and its shaft.
+        scene.world.modifyBlockEntity(t.pos(KINETIC), J().MachineBlockEntity, be => be.getMetaMachine().setMachineState('formed'))
         const hidden = p.casingBottom.copy().add(p.catalyst).add(p.glass).add(p.column).add(p.casingTop).add(p.turret).add(p.jar)
         scene.world.setBlocks(hidden, AIR(), false)
     }

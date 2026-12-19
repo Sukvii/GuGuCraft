@@ -6,7 +6,7 @@
 //   Layer 1 (bottom): Resonant Casing ring (controller front middle, kinetic input back middle), Activated Sculk Catalyst center; once formed these 7 blocks are all item / redstone ports
 //   Layers 2-4: Soundproof Glass ring; center column from bottom to top: Containment Jar holding a Warden, Calibrated Sculk Sensor, Mechanical Shrieker facing down
 //   Layer 5 (top): Resonant Casing ring, Basic Spell Turret facing down in the center
-//   Once formed, every block except the kinetic input becomes a hidden MBD2 proxy block (proxyWhileFormed), and the controller's GeckoLib jar model draws the whole machine
+//   Once formed, the controller draws the chamber and rear socket. The real kinetic input draws only its rotating shaft.
 (() => {
     const cfg = global.SCULK_ACOUSTICS.WARDEN_CHAMBER
     const $IO = Java.loadClass('com.lowdragmc.mbd2.api.capability.recipe.IO')
@@ -85,24 +85,28 @@
 
     MBDRegistryEvents.machine(event => {
         // ---------------------------------------------------------------- Resonance Chamber Kinetic Input (part)
-        // The shaft side faces out and power connects from the front; the back faces the jar and draws no shaft (per the art delivery notes)
         const kinetic = $KineticDefinition.builder()
         kinetic.id(rl(cfg.KINETIC_INPUT_ID))
-        // Shaft model: MBD2 uses Create's half shaft (facing south) by default, but its Flywheel path rotates from "facing up" (rotateToFace),
-        // so the shaft turns the wrong way depending on placement; a half shaft model facing up lines up on both render paths
-        kinetic.rootState($StateMachine.createSingleDefault(
-            () => {
-                const builder = $CreateMachineState.builder()
-                if (isClient) builder.rotationRenderer(new $ModelRenderer(rl(SHAFT_MODEL)))
-                return builder
-            },
-            modelRenderer('kubejs:block/warden_resonance_kinetic_input')
-        ))
-        // The model is not a full block (the top only reaches 12 pixels); treating it as solid makes the inner faces sample light 0 at its own position and turn black
+        // Flywheel reads the root half-shaft (modeled facing up for rotateToFace).
+        // The non-instanced renderer reads the current CreateMachineState instead.
+        const inputBuilder = $CreateMachineState.builder()
+        inputBuilder.renderer(modelRenderer('kubejs:block/warden_resonance_kinetic_input'))
+        if (isClient) inputBuilder.rotationRenderer(new $ModelRenderer(rl(SHAFT_MODEL)))
+        const inputBase = inputBuilder.build()
+        // Null would inherit the standalone housing. Only the static quads are replaced.
+        const assembled = $CreateMachineState.builder('formed')
+        assembled.renderer(() => Java.loadClass('com.lowdragmc.lowdraglib2.client.renderer.IRenderer').EMPTY)
+        const inputFormed = inputBase.addChild(assembled.build(inputBase))
+        // addChild(String) dispatches to CreateMachineState.newBuilder. Builder.child
+        // would yield plain machine states without the non-Flywheel rotation renderer.
+        inputFormed.addChild('working').addChild('waiting')
+        inputFormed.addChild('suspend')
+        kinetic.rootState(inputBase)
+        // Keep the recessed shaft pocket lit, including the walls behind the front rim.
         kinetic.blockProperties($BlockProperties.builder().destroyTime(3).explosionResistance(6).canOcclude(false).build())
         kinetic.machineSettings(() => $MachineSettings.builder().hasUI(false).build())
         kinetic.partSettings(() => $PartSettings.builder().enable(true).build())
-        // The model's shaft hole is on the north side, which is MBD2's FRONT; the back faces the jar and draws no shaft
+        // North is the input model's FRONT. The face towards the jar has no shaft.
         kinetic.kineticMachineSettings($KineticSettings.builder()
             .isGenerator(false)
             .torque(cfg.STRESS_PER_RPM)
@@ -191,12 +195,11 @@
                 output.capabilityIO().setAllIO($IO.OUT)
                 proxy.getProxyCapabilities().add(output)
             }
-            // Blocks that must face down (Mechanical Shrieker, Basic Spell Turret); the preview shows them facing down too
             // Explicit signature: Rhino cannot pick between the Map overload and the varargs overloads
-            const hiddenDown = id => {
+            const facingPart = (id, direction) => {
                 const facing = new $HashMap()
-                facing.put('facing', 'down')
-                return $Predicates['partialState(net.minecraft.world.level.block.Block,java.util.Map)'](blockOf(id), facing).proxyWhileFormed()
+                facing.put('facing', direction)
+                return $Predicates['partialState(net.minecraft.world.level.block.Block,java.util.Map)'](blockOf(id), facing)
             }
             pattern = $FactoryBlockPattern.start()
                 .aisle('BKB', 'GGG', 'GGG', 'GGG', 'CCC')
@@ -207,8 +210,8 @@
                 .where('C', hidden(cfg.CASING))
                 .where('G', hidden(cfg.GLASS))
                 .where('L', hidden(cfg.CALIBRATED_SENSOR))
-                .where('M', hiddenDown(cfg.SHRIEKER))
-                .where('T', hiddenDown(cfg.TURRET))
+                .where('M', facingPart(cfg.SHRIEKER, 'down').proxyWhileFormed())
+                .where('T', facingPart(cfg.TURRET, 'down').proxyWhileFormed())
                 // Containment Jar: the structure only checks the block; "holds a Warden" is checked by server_scripts/tech/warden_chamber.js before each batch.
                 // setNBT cannot be used: once formed this is a proxy block, and when MBD2 rechecks the structure (rejoining the world, nearby block changes) it reads the proxy block's own data,
                 // which never matches, so the structure breaks and the proxy positions are lost, and the proxy blocks cannot be restored when the controller is broken (tested 2026-11-18)
@@ -216,7 +219,8 @@
                 .where('J', $Predicates.blocks(blockOf(cfg.JAR)).proxyWhileFormed(proxy => {
                     proxy.setStateMachine(new $StateMachine(chamberStates(isClient ? jarRenderer : null, null, null)))
                 }))
-                .where('K', $Predicates.blocks(blockOf(cfg.KINETIC_INPUT_ID)))
+                // Keep K real. South is the outward face of the rear socket in the north-facing pattern.
+                .where('K', facingPart(cfg.KINETIC_INPUT_ID, 'south').rotateFollowController())
                 .where('@', $Predicates.controller($Predicates.blocks(blockOf(cfg.MACHINE_ID))))
                 .build()
             return pattern
